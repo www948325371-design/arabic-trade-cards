@@ -141592,11 +141592,11 @@ const TTS = {
     const text = this.cleanText(rawText);
     if (!this.supported) {
       App.toast('当前浏览器不支持语音朗读');
-      return;
+      return false;
     }
     if (!text) {
       App.toast('没有可朗读的阿语文本');
-      return;
+      return false;
     }
     await this.primeAudio();
     this.refreshVoices();
@@ -141606,15 +141606,20 @@ const TTS = {
     // 因此每轮都等待真实 onstart，而不是只看是否调用成功。
     for (let attempt = 0; attempt < 3; attempt++) {
       const result = await this.speakOnce(text, rate, register, attempt);
-      if (result.ok) return;
-      if (result.error === 'canceled' || result.error === 'interrupted') return;
+      if (result.ok) return true;
+      if (result.error === 'canceled' || result.error === 'interrupted') return false;
       await new Promise((r) => setTimeout(r, 180));
     }
 
     const diagnostic = this.diagnose();
-    App.toast(diagnostic.ok
-      ? '网页语音仍未出声，已保留系统朗读兜底；点“语音诊断”查看状态'
-      : '当前设备缺少阿拉伯语语音包，可在系统语言与语音设置中安装');
+    if (diagnostic.ok) {
+      // iOS 独立窗口可能静默结束 speechSynthesis。失败后直接进入已验证可发声的系统翻译页。
+      App.toast('网页语音未启动，正在打开系统朗读页');
+      setTimeout(() => this.openSystemReaderInApp(text), 250);
+    } else {
+      App.toast('当前设备缺少阿拉伯语语音包，可在系统语言与语音设置中安装');
+    }
+    return false;
   },
 
   async test() {
@@ -141630,13 +141635,21 @@ const TTS = {
     }
     await this.primeAudio();
     App.toast(`检测到 ${diagnostic.voices.length} 个阿语语音，正在测试`);
-    await this.speak('بِسْمِ اللَّهِ', 0.85, 'MSA');
-    if (!this.lastEvent.includes('onstart')) this.showDiagnostic();
+    const ok = await this.speak('بِسْمِ اللَّهِ', 0.85, 'MSA');
+    if (!ok) this.showDiagnostic();
   },
 
-  openSystemReader() {
-    const text = encodeURIComponent('بِسْمِ اللَّهِ');
+  openSystemReader(rawText = 'بِسْمِ اللَّهِ') {
+    const text = encodeURIComponent(this.cleanText(rawText));
     window.open(`https://translate.google.com/?sl=ar&tl=zh-CN&text=${text}&op=translate`, '_blank', 'noopener');
+  },
+
+  openSystemReaderInApp(rawText) {
+    // 独立窗口里 window.open 可能被拦截；用当前页跳转作为最后兜底。
+    const text = encodeURIComponent(this.cleanText(rawText));
+    const url = `https://translate.google.com/?sl=ar&tl=zh-CN&text=${text}&op=translate`;
+    const win = window.open(url, '_blank', 'noopener');
+    if (!win) window.location.href = url;
   },
 
   async systemTest() {
@@ -141658,7 +141671,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.1.8',
+  APP_VERSION: '14.1.9',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -142280,7 +142293,10 @@ const Chat = {
       };
       this.messages.push(msg);
       this.renderMessages();
-      if (msg.ar) TTS.speak(msg.ar, settings.ttsRate, msg.register);
+      if (msg.ar) {
+        const ok = await TTS.speak(msg.ar, settings.ttsRate, msg.register);
+        if (!ok && TTS.diagnose().ok) TTS.openSystemReaderInApp(msg.ar);
+      }
     } catch (e) {
       console.warn('对话服务不可用，进入离线词卡模式:', e);
       this.appendSystem('当前处于离线词卡模式：对话服务未配置或网络不可用；词卡复习与备份不受影响。');
@@ -142346,10 +142362,11 @@ const Chat = {
     }
     box.innerHTML = this.messages.map((m, i) => this.messageHtml(m, i)).join('');
     box.querySelectorAll('[data-speak]').forEach((btn) => {
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', async () => {
         const ar = btn.getAttribute('data-speak');
         const idx = Number(btn.getAttribute('data-index'));
-        TTS.speak(ar, Settings.get().ttsRate, this.messages[idx]?.register);
+        const ok = await TTS.speak(ar, Settings.get().ttsRate, this.messages[idx]?.register);
+        if (!ok && TTS.diagnose().ok) TTS.openSystemReaderInApp(ar);
       });
     });
     box.querySelectorAll('[data-save]').forEach((btn) => {
@@ -142592,10 +142609,16 @@ const Dictionaries = {
           <button class="btn-ghost" data-act="close">关闭</button>
         </div>
       </div>`;
-    modal.addEventListener('click', (e) => {
+    modal.addEventListener('click', async (e) => {
       if (e.target === modal || e.target.dataset.act === 'close') modal.remove();
-      if (e.target.dataset.act === 'tts') TTS.speak(w.ar, Settings.get().ttsRate, w.register);
-      if (e.target.dataset.act === 'tts-example') TTS.speak(w.example_ar, Settings.get().ttsRate, w.register);
+      if (e.target.dataset.act === 'tts') {
+        const ok = await TTS.speak(w.ar, Settings.get().ttsRate, w.register);
+        if (!ok && TTS.diagnose().ok) TTS.openSystemReaderInApp(w.ar);
+      }
+      if (e.target.dataset.act === 'tts-example') {
+        const ok = await TTS.speak(w.example_ar, Settings.get().ttsRate, w.register);
+        if (!ok && TTS.diagnose().ok) TTS.openSystemReaderInApp(w.example_ar);
+      }
       if (e.target.dataset.act === 'study') {
         modal.remove();
         location.hash = '#/cards';
@@ -142673,15 +142696,21 @@ const Cards = {
     document.getElementById('btn-vague').addEventListener('click', () => this.grade('vague'));
     document.getElementById('btn-know').addEventListener('click', () => this.grade('know'));
     document.getElementById('btn-mastered').addEventListener('click', () => this.grade('mastered'));
-    document.getElementById('btn-tts-card').addEventListener('click', (e) => {
+    document.getElementById('btn-tts-card').addEventListener('click', async (e) => {
       e.stopPropagation();
       const w = this.queue[this.index];
-      if (w) TTS.speak(w.ar, Settings.get().ttsRate, w.register);
+      if (w) {
+        const ok = await TTS.speak(w.ar, Settings.get().ttsRate, w.register);
+        if (!ok && TTS.diagnose().ok) TTS.openSystemReaderInApp(w.ar);
+      }
     });
-    document.getElementById('btn-tts-example').addEventListener('click', (e) => {
+    document.getElementById('btn-tts-example').addEventListener('click', async (e) => {
       e.stopPropagation();
       const w = this.queue[this.index];
-      if (w && w.example_ar) TTS.speak(w.example_ar, Settings.get().ttsRate, w.register);
+      if (w && w.example_ar) {
+        const ok = await TTS.speak(w.example_ar, Settings.get().ttsRate, w.register);
+        if (!ok && TTS.diagnose().ok) TTS.openSystemReaderInApp(w.example_ar);
+      }
     });
   },
 
