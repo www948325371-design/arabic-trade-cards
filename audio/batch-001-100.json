@@ -13,7 +13,14 @@
       "example_zh": "压铸机用于生产金属零件。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w2",
@@ -25,7 +32,14 @@
       "example_zh": "模具在注塑前预热。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w3",
@@ -37,7 +51,14 @@
       "example_zh": "注塑机高速运转。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w4",
@@ -49,7 +70,14 @@
       "example_zh": "工厂把产品出口到非洲市场。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w5",
@@ -61,7 +89,14 @@
       "example_zh": "每件产品包装前须检验。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w6",
@@ -73,7 +108,14 @@
       "example_zh": "我们在生产各阶段遵守质量标准。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w7",
@@ -85,7 +127,14 @@
       "example_zh": "大额订单前我们可先寄样品。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w8",
@@ -97,7 +146,14 @@
       "example_zh": "机器因电气故障停机。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w9",
@@ -109,7 +165,14 @@
       "example_zh": "我们提供售后维修保养服务。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w10",
@@ -121,7 +184,14 @@
       "example_zh": "该零件由增强塑料制成。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w11",
@@ -133,7 +203,14 @@
       "example_zh": "锌用于金属压铸。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w12",
@@ -145,7 +222,14 @@
       "example_zh": "这台机器降低能耗。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w13",
@@ -157,7 +241,14 @@
       "example_zh": "该灯具使用可充电电池。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w14",
@@ -169,7 +260,14 @@
       "example_zh": "自然光护眼。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w15",
@@ -181,7 +279,14 @@
       "example_zh": "我们供应街道与公园的照明系统。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w16",
@@ -193,7 +298,14 @@
       "example_zh": "检查灯具前切断电源。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w17",
@@ -205,7 +317,14 @@
       "example_zh": "电池可持续使用八小时。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w18",
@@ -217,7 +336,14 @@
       "example_zh": "我们在仓库前安装了射灯。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w19",
@@ -229,7 +355,14 @@
       "example_zh": "灯具多种颜色可选。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w20",
@@ -241,7 +374,14 @@
       "example_zh": "反光罩把光分配到房间各处。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w21",
@@ -253,7 +393,14 @@
       "example_zh": "报价含包装与运费。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w22",
@@ -265,7 +412,14 @@
       "example_zh": "我们已把报价单发到贵方邮箱。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w23",
@@ -277,7 +431,14 @@
       "example_zh": "我们在提货时支付一定比例货款。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w24",
@@ -289,7 +450,14 @@
       "example_zh": "发票随货同行。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w25",
@@ -301,7 +469,14 @@
       "example_zh": "银行汇款已于昨日完成。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w26",
@@ -313,7 +488,14 @@
       "example_zh": "大额订单我们给予折扣。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w27",
@@ -325,7 +507,14 @@
       "example_zh": "订单交期为三十天。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w28",
@@ -337,7 +526,14 @@
       "example_zh": "起订量是多少？",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w29",
@@ -349,7 +545,14 @@
       "example_zh": "审核条款后我们签署了协议。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w30",
@@ -361,7 +564,14 @@
       "example_zh": "银行费用由买方承担。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w31",
@@ -373,7 +583,14 @@
       "example_zh": "海运比空运便宜。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w32",
@@ -385,7 +602,14 @@
       "example_zh": "货物昨日抵达港口。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w33",
@@ -397,7 +621,14 @@
       "example_zh": "清关手续需两个工作日。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w34",
@@ -409,7 +640,14 @@
       "example_zh": "我们代贵方办理货物清关。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w35",
@@ -421,7 +659,14 @@
       "example_zh": "货物存放在港口附近的仓库。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w36",
@@ -433,7 +678,14 @@
       "example_zh": "集装箱抵达亚历山大港。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w37",
@@ -445,7 +697,14 @@
       "example_zh": "这辆卡车装载二十个集装箱。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w38",
@@ -457,7 +716,14 @@
       "example_zh": "我们用陆运把货物运到边境。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w39",
@@ -469,7 +735,14 @@
       "example_zh": "这批货我们需要一个整柜。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w40",
@@ -481,7 +754,14 @@
       "example_zh": "请保管收货凭证直到货物到达。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w41",
@@ -493,7 +773,14 @@
       "example_zh": "确认订单后交期为两周。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w42",
@@ -505,7 +792,14 @@
       "example_zh": "收货时查验货物，确认完好。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w43",
@@ -517,7 +811,14 @@
       "example_zh": "我们可以随下一批货寄送备件。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w44",
@@ -529,7 +830,14 @@
       "example_zh": "生产周期大约需要三周。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w45",
@@ -541,7 +849,14 @@
       "example_zh": "这台机器每小时的产能是多少？",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w46",
@@ -553,7 +868,14 @@
       "example_zh": "应根据所需压紧力选择机器。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w47",
@@ -565,7 +887,14 @@
       "example_zh": "检查照明前先更换损坏的灯泡。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w48",
@@ -577,7 +906,14 @@
       "example_zh": "灯座固定在墙面或灯杆上。",
       "register": "MSA",
       "scene": "灯具",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w49",
@@ -589,7 +925,14 @@
       "example_zh": "订单投产前先约定预付款。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w50",
@@ -601,7 +944,14 @@
       "example_zh": "请在报价单中说明付款条件。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w51",
@@ -613,7 +963,14 @@
       "example_zh": "价格谈妥后签订合同。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w52",
@@ -625,7 +982,14 @@
       "example_zh": "我们需要两周时间备货。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w53",
@@ -637,7 +1001,14 @@
       "example_zh": "正确包装能在运输途中保护货物。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w54",
@@ -649,7 +1020,14 @@
       "example_zh": "我们已把货运单据发给清关代理。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w55",
@@ -661,7 +1039,14 @@
       "example_zh": "货物由货轮运抵港口。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w56",
@@ -673,7 +1058,14 @@
       "example_zh": "收到规格后我们会发出报价单。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w57",
@@ -685,7 +1077,14 @@
       "example_zh": "签订合同前先讨论付款条件。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w58",
@@ -697,7 +1096,14 @@
       "example_zh": "回复贵方询盘，现将规格说明如下。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w59",
@@ -709,7 +1115,14 @@
       "example_zh": "保修覆盖一年的备件和人工。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w60",
@@ -721,7 +1134,14 @@
       "example_zh": "我们已把机器技术规格发给买方。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w61",
@@ -733,7 +1153,14 @@
       "example_zh": "我们开始谈判付款和交货条件。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w62",
@@ -745,7 +1172,14 @@
       "example_zh": "签约前需要书面批准。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w63",
@@ -757,7 +1191,14 @@
       "example_zh": "发货前核对备件库存。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w64",
@@ -769,7 +1210,14 @@
       "example_zh": "双方约定收到预付款后交货。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w65",
@@ -781,7 +1229,14 @@
       "example_zh": "买方承担其本国关税。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w66",
@@ -793,7 +1248,14 @@
       "example_zh": "我们在保证质量的同时提供有竞争力的价格。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w67",
@@ -805,7 +1267,14 @@
       "example_zh": "你可以在运行中检查机器性能。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w68",
@@ -817,7 +1286,14 @@
       "example_zh": "本报价有效期三十天。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w69",
@@ -829,7 +1305,14 @@
       "example_zh": "清单包含主机设备和辅件。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w70",
@@ -841,7 +1324,14 @@
       "example_zh": "货物可在清关前存入自贸区。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w71",
@@ -853,7 +1343,14 @@
       "example_zh": "我们公司从事向中东出口生产设备。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w72",
@@ -865,7 +1362,14 @@
       "example_zh": "客户想在下订单前参观工厂。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w73",
@@ -877,7 +1381,14 @@
       "example_zh": "我们正在北非市场寻找新的合作伙伴。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w74",
@@ -889,7 +1400,14 @@
       "example_zh": "这台机器需要每月定期保养。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w75",
@@ -901,7 +1419,14 @@
       "example_zh": "订舱前请按立方米计算货物体积。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w76",
@@ -913,7 +1438,14 @@
       "example_zh": "机器净重写在规格书中。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w77",
@@ -925,7 +1457,14 @@
       "example_zh": "生产前必须确认原材料质量。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w78",
@@ -937,7 +1476,14 @@
       "example_zh": "请把交货地址和电话号码发给我们。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w79",
@@ -949,7 +1495,14 @@
       "example_zh": "我们可以约一个视频会议时间。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w80",
@@ -961,7 +1514,14 @@
       "example_zh": "买方在确认订单前会先索要样品。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w81",
@@ -973,7 +1533,14 @@
       "example_zh": "熔炉使用天然气，将金属加热到高温。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w82",
@@ -985,7 +1552,14 @@
       "example_zh": "喷雾机安装在模具上，在生产过程中冷却产品。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w83",
@@ -997,7 +1571,14 @@
       "example_zh": "新设备有助于提升能源使用效率。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w84",
@@ -1009,7 +1590,14 @@
       "example_zh": "维修团队会接受安全操作机器的培训。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w85",
@@ -1021,7 +1609,14 @@
       "example_zh": "我们需要每台机器每小时的能耗数据。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w86",
@@ -1033,7 +1628,14 @@
       "example_zh": "供应商负责供应备件和维修件。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w87",
@@ -1045,7 +1647,14 @@
       "example_zh": "协议可以通过当地代理商签署。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w88",
@@ -1057,7 +1666,14 @@
       "example_zh": "佣金在收到约定款项后支付给代理商。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w89",
@@ -1069,7 +1685,14 @@
       "example_zh": "买方可要求随货物单据一并提供原产地证书。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w90",
@@ -1081,7 +1704,14 @@
       "example_zh": "运费取决于货物的体积和重量。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w91",
@@ -1093,7 +1723,14 @@
       "example_zh": "扣除运费后，报价仍须保留合理利润空间。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w92",
@@ -1105,7 +1742,14 @@
       "example_zh": "请核对合同中关于设备保修和交货期限的条款。",
       "register": "MSA",
       "scene": "报价付款",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w93",
@@ -1117,7 +1761,14 @@
       "example_zh": "产品必须符合要求的技术规格。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w94",
@@ -1129,7 +1780,14 @@
       "example_zh": "工厂使用原铝生产金属零件。",
       "register": "MSA",
       "scene": "设备",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w95",
@@ -1141,7 +1799,14 @@
       "example_zh": "向阿拉伯市场出口有助于扩大业务范围。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w96",
@@ -1153,7 +1818,14 @@
       "example_zh": "工厂从外部公司进口部分备件。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w97",
@@ -1165,7 +1837,14 @@
       "example_zh": "发货人的名称写在提单和单据信息中。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w98",
@@ -1177,7 +1856,14 @@
       "example_zh": "收货人地址必须与运输单据一致。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w99",
@@ -1189,7 +1875,14 @@
       "example_zh": "货代负责订舱、运输安排以及相关单据准备。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     },
     {
       "id": "w100",
@@ -1201,7 +1894,27 @@
       "example_zh": "清关代理负责准备报关单并办理进口清关手续。",
       "register": "MSA",
       "scene": "物流清关",
-      "status": "pending"
+      "status": "pending",
+      "word_audio_status": "missing",
+      "example_audio_status": "missing",
+      "word_audio_duration_ms": null,
+      "example_audio_duration_ms": null,
+      "word_audio_sha256": null,
+      "example_audio_sha256": null,
+      "review_status": "待人工抽查"
     }
-  ]
+  ],
+  "audio_spec": {
+    "format": "mp3",
+    "sample_rate": 44100,
+    "channels": "mono",
+    "bitrate_kbps": 96,
+    "language": "ar-SA / MSA",
+    "pronunciation": "保留元音符号；数字、货币、单位、型号、停顿按外贸场景朗读",
+    "naming": "words/<id>.mp3；examples/<id>-example.mp3",
+    "max_word_seconds": 5,
+    "max_example_seconds": 18,
+    "min_word_seconds": 0.45,
+    "min_example_seconds": 1.2
+  }
 }

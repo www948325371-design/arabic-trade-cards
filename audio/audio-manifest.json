@@ -1,0 +1,2710 @@
+{
+  "batch": 1,
+  "total": 100,
+  "ready_words": 0,
+  "ready_examples": 0,
+  "missing_words": 100,
+  "missing_examples": 100,
+  "items": [
+    {
+      "id": "w1",
+      "word": "صَبٌّ",
+      "example": "تُستخدم آلة الصب في إنتاج قطع الغيار المعدنية.",
+      "word_audio": "audio/words/w1.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w1-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w2",
+      "word": "قَالِبٌ",
+      "example": "يُسخَّن القالب قبل حقن البلاستيك.",
+      "word_audio": "audio/words/w2.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w2-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w3",
+      "word": "حَقْنٌ",
+      "example": "آلة حقن البلاستيك تعمل بسرعة عالية.",
+      "word_audio": "audio/words/w3.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w3-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w4",
+      "word": "مَصْنَعٌ",
+      "example": "المصنع يصدّر منتجاته إلى أسواق أفريقيا.",
+      "word_audio": "audio/words/w4.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w4-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w5",
+      "word": "مُنْتَجٌ",
+      "example": "يجب فحص كل منتج قبل التعبئة.",
+      "word_audio": "audio/words/w5.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w5-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w6",
+      "word": "جَوْدَةٌ",
+      "example": "نلتزم بمعايير الجودة في كل مرحلة من الإنتاج.",
+      "word_audio": "audio/words/w6.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w6-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w7",
+      "word": "عَيِّنَةٌ",
+      "example": "يمكننا إرسال عينة قبل الطلب الكبير.",
+      "word_audio": "audio/words/w7.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w7-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w8",
+      "word": "عُطْلٌ",
+      "example": "توقفت الآلة بسبب عطل كهربائي.",
+      "word_audio": "audio/words/w8.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w8-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w9",
+      "word": "صِيَانَةٌ",
+      "example": "نقدّم خدمات الصيانة بعد البيع.",
+      "word_audio": "audio/words/w9.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w9-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w10",
+      "word": "بِلَاسْتِيكٌ",
+      "example": "هذه القطعة مصنوعة من البلاستيك المقوّى.",
+      "word_audio": "audio/words/w10.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w10-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w11",
+      "word": "مَعْدِنٌ",
+      "example": "يُستخدم الزنك في صبّ المعادن.",
+      "word_audio": "audio/words/w11.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w11-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w12",
+      "word": "طَاقَةٌ",
+      "example": "تقلّل هذه الآلة من استهلاك الطاقة.",
+      "word_audio": "audio/words/w12.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w12-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w13",
+      "word": "مِصْبَاحٌ",
+      "example": "المصباح يعمل ببطارية قابلة للشحن.",
+      "word_audio": "audio/words/w13.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w13-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w14",
+      "word": "ضَوْءٌ",
+      "example": "يوفر الضوء الطبيعي راحة للعينين.",
+      "word_audio": "audio/words/w14.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w14-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w15",
+      "word": "إِنَارَةٌ",
+      "example": "نحن نوفر أنظمة إنارة للشوارع والحدائق.",
+      "word_audio": "audio/words/w15.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w15-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w16",
+      "word": "كَهْرَبَاءٌ",
+      "example": "افصل الكهرباء قبل فحص المصباح.",
+      "word_audio": "audio/words/w16.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w16-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w17",
+      "word": "بَطَّارِيَّةٌ",
+      "example": "تدوم البطارية ثماني ساعات متواصلة.",
+      "word_audio": "audio/words/w17.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w17-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w18",
+      "word": "كَشَّافٌ",
+      "example": "ركّبنا كشافات أمام المستودع.",
+      "word_audio": "audio/words/w18.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w18-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w19",
+      "word": "لَوْنٌ",
+      "example": "تتوفر الوحدات بألوان مختلفة.",
+      "word_audio": "audio/words/w19.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w19-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w20",
+      "word": "عَاكِسٌ",
+      "example": "العاكس يوزّع الضوء على مساحة الغرفة.",
+      "word_audio": "audio/words/w20.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w20-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w21",
+      "word": "سِعْرٌ",
+      "example": "السعر يشمل التغليف والشحن.",
+      "word_audio": "audio/words/w21.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w21-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w22",
+      "word": "عَرْضٌ",
+      "example": "أرسلنا عرض السعر إلى بريدكم الإلكتروني.",
+      "word_audio": "audio/words/w22.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w22-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w23",
+      "word": "دَفْعٌ",
+      "example": "ندفع نسبة مئوية عند استلام الطلب.",
+      "word_audio": "audio/words/w23.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w23-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w24",
+      "word": "فَاتُورَةٌ",
+      "example": "تُرفق الفاتورة مع الشحنة.",
+      "word_audio": "audio/words/w24.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w24-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w25",
+      "word": "تَحْوِيلٌ",
+      "example": "تم التحويل البنكي أمس.",
+      "word_audio": "audio/words/w25.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w25-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w26",
+      "word": "خَصْمٌ",
+      "example": "نمنح خصمًا على الطلبات الكبيرة.",
+      "word_audio": "audio/words/w26.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w26-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w27",
+      "word": "طَلَبٌ",
+      "example": "مدة تنفيذ الطلب ثلاثون يومًا.",
+      "word_audio": "audio/words/w27.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w27-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w28",
+      "word": "كَمِّيَّةٌ",
+      "example": "ما الحد الأدنى للكمية المطلوبة؟",
+      "word_audio": "audio/words/w28.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w28-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w29",
+      "word": "اِتِّفَاقِيَّةٌ",
+      "example": "وقّعنا الاتفاقية بعد مراجعة الشروط.",
+      "word_audio": "audio/words/w29.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w29-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w30",
+      "word": "رَسْمٌ",
+      "example": "الرسوم البنكية يتحملها المشتري.",
+      "word_audio": "audio/words/w30.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w30-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w31",
+      "word": "شَحْنٌ",
+      "example": "الشحن البحري أرخص من الشحن الجوي.",
+      "word_audio": "audio/words/w31.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w31-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w32",
+      "word": "شَحْنَةٌ",
+      "example": "وصلت الشحنة إلى الميناء أمس.",
+      "word_audio": "audio/words/w32.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w32-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w33",
+      "word": "جُمَارِكُ",
+      "example": "تستغرق إجراءات الجمارك يومين عمل.",
+      "word_audio": "audio/words/w33.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w33-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w34",
+      "word": "تَخْلِيصٌ",
+      "example": "نتولى التخليص الجمركي للبضاعة نيابة عنكم.",
+      "word_audio": "audio/words/w34.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w34-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w35",
+      "word": "مُسْتَوْدَعٌ",
+      "example": "البضاعة مخزنة في مستودع قريب من الميناء.",
+      "word_audio": "audio/words/w35.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w35-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w36",
+      "word": "مِينَاءٌ",
+      "example": "تصل الحاويات إلى ميناء الإسكندرية.",
+      "word_audio": "audio/words/w36.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w36-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w37",
+      "word": "شَاحِنَةٌ",
+      "example": "تحمل الشاحنة عشرين حاوية.",
+      "word_audio": "audio/words/w37.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w37-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w38",
+      "word": "نَقْلٌ",
+      "example": "ننقل البضاعة برًا إلى الحدود.",
+      "word_audio": "audio/words/w38.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w38-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w39",
+      "word": "حَاوِيَةٌ",
+      "example": "نحتاج حاوية واحدة كاملة لهذه الطلبية.",
+      "word_audio": "audio/words/w39.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w39-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w40",
+      "word": "وَصْلٌ",
+      "example": "احتفظ بوصل الاستلام حتى وصول البضاعة.",
+      "word_audio": "audio/words/w40.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w40-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w41",
+      "word": "مُدَّةٌ",
+      "example": "مدة التسليم بعد تأكيد الطلب أسبوعان.",
+      "word_audio": "audio/words/w41.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w41-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w42",
+      "word": "بَضَاعَةٌ",
+      "example": "افحص البضاعة عند الاستلام للتأكد من سلامتها.",
+      "word_audio": "audio/words/w42.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w42-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w43",
+      "word": "قِطْعَةُ غَيَارٍ",
+      "example": "يمكننا إرسال قطع الغيار مع الشحنة التالية.",
+      "word_audio": "audio/words/w43.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w43-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w44",
+      "word": "دَوْرَةُ الإِنْتَاجِ",
+      "example": "تستغرق دورة الإنتاج حوالي ثلاثة أسابيع.",
+      "word_audio": "audio/words/w44.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w44-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w45",
+      "word": "طَاقَةٌ اسْتِيعَابِيَّةٌ",
+      "example": "ما هي الطاقة الاستيعابية للآلة في الساعة؟",
+      "word_audio": "audio/words/w45.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w45-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w46",
+      "word": "قُوَّةُ الضَّغْطِ",
+      "example": "يجب اختيار الماكينة حسب قوة الضغط المطلوبة.",
+      "word_audio": "audio/words/w46.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w46-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w47",
+      "word": "لَمْبَةٌ",
+      "example": "استبدل اللمبة التالفة قبل فحص الإضاءة.",
+      "word_audio": "audio/words/w47.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w47-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w48",
+      "word": "قَاعِدَةُ المِصْبَاحِ",
+      "example": "تثبت قاعدة المصباح على الحائط أو العمود.",
+      "word_audio": "audio/words/w48.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w48-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w49",
+      "word": "دَفْعَةٌ مُقَدَّمَةٌ",
+      "example": "يتم الاتفاق على الدفعة المقدمة قبل إنتاج الطلبية.",
+      "word_audio": "audio/words/w49.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w49-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w50",
+      "word": "شَرْطٌ",
+      "example": "يرجى توضيح شروط الدفع في عرض السعر.",
+      "word_audio": "audio/words/w50.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w50-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w51",
+      "word": "عُقْدٌ",
+      "example": "بعد الاتفاق على السعر يتم توقيع العقد.",
+      "word_audio": "audio/words/w51.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w51-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w52",
+      "word": "مُهْلَةٌ",
+      "example": "نحتاج إلى مهلة أسبوعين لتجهيز الشحنة.",
+      "word_audio": "audio/words/w52.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w52-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w53",
+      "word": "تَغْلِيفٌ",
+      "example": "التغليف الصحيح يحمي البضاعة أثناء النقل.",
+      "word_audio": "audio/words/w53.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w53-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w54",
+      "word": "وَثِيقَةٌ",
+      "example": "أرسلنا وثائق الشحن إلى وكيل التخليص.",
+      "word_audio": "audio/words/w54.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w54-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w55",
+      "word": "بَاخِرَةٌ",
+      "example": "تصل الشحنة إلى الميناء بالباخرة.",
+      "word_audio": "audio/words/w55.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w55-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w56",
+      "word": "عَرْضُ السَّعْرِ",
+      "example": "سنرسل عرض السعر بعد استلام المواصفات.",
+      "word_audio": "audio/words/w56.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w56-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w57",
+      "word": "شُرُوطُ الدَّفْعِ",
+      "example": "ناقش شروط الدفع قبل إبرام العقد.",
+      "word_audio": "audio/words/w57.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w57-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w58",
+      "word": "اِسْتِعْلَامٌ",
+      "example": "رداً على استعلامكم، نرسل المواصفات التالية.",
+      "word_audio": "audio/words/w58.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w58-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w59",
+      "word": "ضَمَانٌ",
+      "example": "يُغَطِّي الضَّمَانُ قِطَعَ الغَيَارِ وَالعَمَالَةَ لِمُدَّةِ سَنَةٍ.",
+      "word_audio": "audio/words/w59.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w59-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w60",
+      "word": "مُوَاصَفَاتٌ",
+      "example": "أَرْسَلْنَا المُوَاصَفَاتِ الفَنِّيَّةَ لِلآلَةِ إِلَى المُشْتَرِي.",
+      "word_audio": "audio/words/w60.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w60-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w61",
+      "word": "تَفَاوُضٌ",
+      "example": "بَدَأْنَا التَّفَاوُضَ عَلَى شُرُوطِ الدَّفْعِ وَالتَّسْلِيمِ.",
+      "word_audio": "audio/words/w61.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w61-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w62",
+      "word": "مُوَافَقَةٌ",
+      "example": "نَحْتَاجُ إِلَى مُوَافَقَةٍ خَطِّيَّةٍ قَبْلَ تَوْقِيعِ العُقْدِ.",
+      "word_audio": "audio/words/w62.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w62-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w63",
+      "word": "مَخْزُونٌ",
+      "example": "تَحَقَّقْ مِنْ مَخْزُونِ قِطَعِ الغَيَارِ قَبْلَ الشَّحْنِ.",
+      "word_audio": "audio/words/w63.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w63-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w64",
+      "word": "تَسْلِيمٌ",
+      "example": "تَمَّ الاتِّفَاقُ عَلَى مَوْعِدِ التَّسْلِيمِ بَعْدَ اسْتِلَامِ الدَّفْعَةِ المُقَدَّمَةِ.",
+      "word_audio": "audio/words/w64.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w64-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w65",
+      "word": "رَسْمٌ جُمْرُوكِيٌّ",
+      "example": "يَتَحَمَّلُ المُشْتَرِي الرُّسُومَ الجُمْرُوكِيَّةَ فِي بَلَدِهِ.",
+      "word_audio": "audio/words/w65.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w65-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w66",
+      "word": "سَعْرٌ تَنَافُسِيٌّ",
+      "example": "نُقَدِّمُ سَعْراً تَنَافُسِيّاً مَعَ الحِفَاظِ عَلَى الجَوْدَةِ.",
+      "word_audio": "audio/words/w66.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w66-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w67",
+      "word": "أَدَاءٌ",
+      "example": "يُمْكِنُكَ فَحْصُ أَدَاءِ المَاكِينَةِ أَثْنَاءَ التَّشْغِيلِ.",
+      "word_audio": "audio/words/w67.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w67-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w68",
+      "word": "صَلَاحِيَّةٌ",
+      "example": "هَذَا العَرْضُ سَارِي الصَّلَاحِيَّةِ لِمُدَّةِ ثَلَاثِينَ يَوْماً.",
+      "word_audio": "audio/words/w68.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w68-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w69",
+      "word": "مُعَدَّاتٌ",
+      "example": "تَشْمُلُ القَائِمَةُ المُعَدَّاتِ الرَّئِيسِيَّةَ وَالمَلْحَقَاتِ.",
+      "word_audio": "audio/words/w69.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w69-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w70",
+      "word": "مَنْطِقَةٌ حُرَّةٌ",
+      "example": "يُمْكِنُ تَخْزِينُ البَضَائِعِ فِي المَنْطِقَةِ الحُرَّةِ قَبْلَ التَّخْلِيصِ.",
+      "word_audio": "audio/words/w70.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w70-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w71",
+      "word": "شَرِكَةٌ",
+      "example": "تعمل شركتنا في تصدير معدات الإنتاج إلى الشرق الأوسط.",
+      "word_audio": "audio/words/w71.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w71-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w72",
+      "word": "زَبُونٌ",
+      "example": "يرغب الزبون في زيارة المصنع قبل تقديم الطلب.",
+      "word_audio": "audio/words/w72.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w72-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w73",
+      "word": "سُوقٌ",
+      "example": "نبحث عن شركاء جدد في أسواق شمال أفريقيا.",
+      "word_audio": "audio/words/w73.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w73-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w74",
+      "word": "آَلَةٌ",
+      "example": "تحتاج هذه الآلة إلى صيانة دورية كل شهر.",
+      "word_audio": "audio/words/w74.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w74-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w75",
+      "word": "حَجْمٌ",
+      "example": "يرجى حساب حجم الشحنة بالأمتار المكعبة قبل الحجز.",
+      "word_audio": "audio/words/w75.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w75-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w76",
+      "word": "وَزْنٌ",
+      "example": "الوزن الصافي للآلة مذكور في ورقة المواصفات.",
+      "word_audio": "audio/words/w76.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w76-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w77",
+      "word": "مَادَّةٌ",
+      "example": "يجب التأكد من جودة المادة الخام قبل الإنتاج.",
+      "word_audio": "audio/words/w77.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w77-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w78",
+      "word": "عُنْوَانٌ",
+      "example": "أرسل لنا عنوان التسليم ورقم الهاتف.",
+      "word_audio": "audio/words/w78.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w78-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w79",
+      "word": "مَوْعِدٌ",
+      "example": "يمكننا تحديد موعد للاجتماع عبر مكالمة فيديو.",
+      "word_audio": "audio/words/w79.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w79-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w80",
+      "word": "مُشْتَرٍ",
+      "example": "سيطلب المشتري عينات قبل تأكيد الطلب.",
+      "word_audio": "audio/words/w80.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w80-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w81",
+      "word": "فُرْنٌ",
+      "example": "يعمل الفرن بالغاز الطبيعي ويسخن المعدن بدرجة حرارة عالية.",
+      "word_audio": "audio/words/w81.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w81-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w82",
+      "word": "رَشَّاشٌ",
+      "example": "يثبت الرشاش على القالب لتبريد المنتج أثناء الإنتاج.",
+      "word_audio": "audio/words/w82.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w82-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w83",
+      "word": "كَفَاءَةٌ",
+      "example": "تؤدي المعدات الجديدة إلى تحسين كفاءة استهلاك الطاقة.",
+      "word_audio": "audio/words/w83.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w83-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w84",
+      "word": "تَشْغِيلٌ",
+      "example": "يتم تدريب فريق الصيانة على تشغيل الآلة بأمان.",
+      "word_audio": "audio/words/w84.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w84-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w85",
+      "word": "اِسْتِهْلَاكُ الطَّاقَةِ",
+      "example": "نحتاج إلى بيانات استهلاك الطاقة لكل آلة في الساعة.",
+      "word_audio": "audio/words/w85.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w85-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w86",
+      "word": "مُورِّدٌ",
+      "example": "يتولى المورد توريد قطع الغيار وقطع الصيانة.",
+      "word_audio": "audio/words/w86.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w86-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w87",
+      "word": "وَكِيلٌ",
+      "example": "يمكن إبرام الاتفاق عن طريق الوكيل المحلي.",
+      "word_audio": "audio/words/w87.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w87-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w88",
+      "word": "عَمُولَةٌ",
+      "example": "تُدفع العمولة للوكيل بعد استلام الدفعة المتفق عليها.",
+      "word_audio": "audio/words/w88.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w88-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w89",
+      "word": "شَهَادَةُ المَنْشَأِ",
+      "example": "يجوز للمشتري طلب شهادة المنشأ مع مستندات الشحنة.",
+      "word_audio": "audio/words/w89.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w89-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w90",
+      "word": "تَكْلِفَةٌ",
+      "example": "تعتمد تكلفة الشحن على حجم البضاعة ووزنها.",
+      "word_audio": "audio/words/w90.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w90-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w91",
+      "word": "هَامِشُ الرِّبْحِ",
+      "example": "يجب أن يترك السعر هامش ربح معقول بعد تكاليف الشحن.",
+      "word_audio": "audio/words/w91.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w91-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w92",
+      "word": "بَنْدُ العَقْدِ",
+      "example": "راجع بند العقد المتعلق بضمان المعدات ومدة التسليم.",
+      "word_audio": "audio/words/w92.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w92-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w93",
+      "word": "مُطَابَقَةٌ",
+      "example": "يجب أن تكون المنتجات مطابقة للمواصفات المطلوبة.",
+      "word_audio": "audio/words/w93.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w93-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w94",
+      "word": "خَامٌ",
+      "example": "تستخدم المصانع الألمنيوم الخام في إنتاج القطع المعدنية.",
+      "word_audio": "audio/words/w94.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w94-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w95",
+      "word": "تَصْدِيرٌ",
+      "example": "يساعد التصدير إلى أسواق عربية على توسيع نطاق العمل.",
+      "word_audio": "audio/words/w95.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w95-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w96",
+      "word": "اِسْتِيرَادٌ",
+      "example": "يستورد المصنع بعض قطع الغيار من شركات خارجية.",
+      "word_audio": "audio/words/w96.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w96-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w97",
+      "word": "الشَّاحِن",
+      "example": "يُذكر اسم الشاحن في بوليصة الشحن وبيانات المستندات.",
+      "word_audio": "audio/words/w97.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w97-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w98",
+      "word": "المُرْسَلُ إِلَيْه",
+      "example": "يجب أن يتطابق عنوان المرسل إليه مع مستندات الشحن.",
+      "word_audio": "audio/words/w98.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w98-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w99",
+      "word": "وَكِيلُ الشَّحْن",
+      "example": "يرتب وكيل الشحن الحجز والنقل وإعداد المستندات مع الجهات المختصة.",
+      "word_audio": "audio/words/w99.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w99-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    },
+    {
+      "id": "w100",
+      "word": "المُخَلِّصُ الجُمْرُوكِي",
+      "example": "يتولى المخلص الجمركي إعداد البيان الجمركي وإجراءات التخليص للاستيراد.",
+      "word_audio": "audio/words/w100.mp3",
+      "word_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      },
+      "example_audio": "audio/examples/w100-example.mp3",
+      "example_result": {
+        "exists": false,
+        "status": "missing",
+        "duration_ms": null,
+        "sha256": null,
+        "size": 0,
+        "errors": [
+          "文件不存在"
+        ]
+      }
+    }
+  ]
+}
