@@ -142725,7 +142725,7 @@ const Stats = {
         checkedAt: '检查时间', error: '失败原因', at: '同步时间', count: '同步数量', added: '新增',
         updated: '更新', migrated: '保留进度', snapshot: '回滚快照'
       };
-      return `<div class="update-row"><span>${labels[k] || k}</span><span>${this.esc(String(v))}</span></div>`;
+      return `<div class="update-row"><span>${labels[k] || k}</span><span>${App.esc(String(v))}</span></div>`;
     }).join('');
     const renderDetail = (check, sync, err) => {
       detail.hidden = false;
@@ -142733,8 +142733,8 @@ const Stats = {
       const html = [];
       if (check) html.push(rows(check));
       if (sync) html.push(rows({ sync_added: sync.added, sync_updated: sync.updated, migrated: sync.migrated, total: sync.total }));
-      if (lastSync) html.push('<div class="update-row"><span>上次成功</span><span>' + this.esc(fmtTime(lastSync.at)) + '</span></div>');
-      if (err) html.push(`<div class="update-error">${this.esc(err.message || String(err))}</div>`);
+      if (lastSync) html.push('<div class="update-row"><span>上次成功</span><span>' + App.esc(fmtTime(lastSync.at)) + '</span></div>');
+      if (err) html.push(`<div class="update-error">${App.esc(err.message || String(err))}</div>`);
       detail.innerHTML = html.join('');
     };
     try {
