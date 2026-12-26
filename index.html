@@ -1127,7 +1127,11 @@ button:disabled { cursor: default; opacity: .55; }
         </div>
         <div class="setting-row">
           <label>语音测试</label>
-          <button class="btn secondary" id="test-tts" type="button">测试朗读</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button class="btn secondary" id="test-tts" type="button">测试朗读</button>
+            <button class="btn secondary" id="tts-diagnostic" type="button">语音诊断</button>
+            <button class="btn secondary" id="tts-system" type="button">系统朗读测试</button>
+          </div>
         </div>
         <div class="setting-row">
           <label for="set-online">在线对话模式</label>
@@ -141393,6 +141397,9 @@ const TTS = {
   supported: typeof window !== 'undefined' && 'speechSynthesis' in window,
   voices: [],
   lastDiagnostic: null,
+  lastEvent: '尚未朗读',
+  lastError: null,
+  lastUtterance: null,
   languageByRegister: {
     MSA: 'ar-SA',
     Egyptian: 'ar-EG',
@@ -141438,12 +141445,44 @@ const TTS = {
   diagnose() {
     this.refreshVoices();
     const ar = this.voices.filter((v) => (v.lang || '').toLowerCase().startsWith('ar'));
+    let state = 'unknown';
+    try {
+      state = `speaking=${speechSynthesis.speaking}, pending=${speechSynthesis.pending}, paused=${speechSynthesis.paused}`;
+    } catch (e) {}
     this.lastDiagnostic = {
       ok: ar.length > 0,
       reason: ar.length ? `已检测到 ${ar.length} 个阿拉伯语语音` : '未检测到阿拉伯语语音包',
+      state,
+      lastEvent: this.lastEvent,
+      lastError: this.lastError,
+      standalone: window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true,
       voices: ar.map((v) => ({ name: v.name, lang: v.lang, localService: v.localService }))
     };
     return this.lastDiagnostic;
+  },
+
+  diagnosticText() {
+    const d = this.diagnose();
+    const voices = d.voices.length
+      ? d.voices.map((v) => `${v.name}｜${v.lang}｜${v.localService ? '本地' : '在线'}`).join('\n')
+      : '无';
+    return [
+      `语音支持：${this.supported ? '是' : '否'}`,
+      `语音状态：${d.state}`,
+      `最近事件：${d.lastEvent}`,
+      `最近错误：${d.lastError || '无'}`,
+      `独立窗口：${d.standalone ? '是' : '否'}`,
+      `阿语语音：\n${voices}`,
+      `浏览器：${navigator.userAgent}`
+    ].join('\n');
+  },
+
+  async showDiagnostic() {
+    const text = this.diagnosticText();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try { await navigator.clipboard.writeText(text); } catch (e) {}
+    }
+    window.alert(text);
   },
 
   cleanText(text) {
@@ -141491,26 +141530,34 @@ const TTS = {
         let started = false;
         let finished = false;
         let watchdog = null;
+        this.lastUtterance = { text, lang: u.lang, voice: ar ? `${ar.name}｜${ar.lang}` : null, attempt };
+        this.lastEvent = `调用 speak，尝试 ${attempt + 1}`;
         const finish = (reason) => {
           if (finished) return;
           finished = true;
           clearTimeout(watchdog);
+          this.lastEvent = reason;
           if (!started) {
             const diagnostic = this.diagnose();
             const voiceInfo = diagnostic.voices.length
               ? diagnostic.voices.map((v) => `${v.name}(${v.lang})`).join('、')
               : '无';
             App.toast(diagnostic.ok
-              ? `语音已触发但无声。语音：${voiceInfo}；请检查媒体音量、静音开关、系统语音引擎，或改用 Chrome/Edge 打开`
+              ? `已调用但未出声：${reason}。语音：${voiceInfo}。点“语音诊断”查看详情`
               : '当前设备缺少阿拉伯语语音包，可在系统语言与语音设置中安装');
           }
         };
         u.onstart = () => {
           started = true;
+          this.lastEvent = 'onstart 已触发';
           clearTimeout(watchdog);
         };
+        u.onpause = () => { this.lastEvent = 'onpause'; };
+        u.onresume = () => { this.lastEvent = 'onresume'; };
         u.onerror = (e) => {
           const err = e && e.error ? e.error : 'unknown';
+          this.lastError = err;
+          this.lastEvent = `onerror:${err}`;
           if (err === 'canceled' || err === 'interrupted') return;
           finished = true;
           clearTimeout(watchdog);
@@ -141525,7 +141572,7 @@ const TTS = {
             App.toast(`朗读失败：${err}`);
           }
         };
-        u.onend = () => finish('end');
+        u.onend = () => finish('onend');
         speechSynthesis.speak(u);
         // 某些安卓浏览器不触发 onstart；若仍未开始，短暂等待后恢复/重试。
         watchdog = setTimeout(() => {
@@ -141537,7 +141584,7 @@ const TTS = {
                 return;
               }
             } catch (e) {}
-            finish('timeout');
+            finish('超时未开始');
           }
         }, 2200);
       } catch (e) {
@@ -141574,6 +141621,20 @@ const TTS = {
     }
     App.toast(`检测到 ${diagnostic.voices.length} 个阿语语音，正在测试`);
     this.speak('بِسْمِ اللَّهِ', 0.85, 'MSA');
+    setTimeout(() => {
+      if (!this.lastEvent.includes('onstart')) this.showDiagnostic();
+    }, 2600);
+  },
+
+  async systemTest() {
+    const text = 'بِسْمِ اللَّهِ';
+    const encoded = encodeURIComponent(text);
+    const urls = [
+      `https://translate.google.com/?sl=ar&tl=zh-CN&text=${encoded}&op=translate`,
+      `https://www.google.com/search?q=${encoded}+%D8%A7%D9%84%D9%86%D8%B7%D9%82+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A`
+    ];
+    window.open(urls[0], '_blank', 'noopener');
+    App.toast('已打开翻译页；点页面中的喇叭，测试系统/网页语音是否能出声');
   },
 
   stop() {
@@ -141584,7 +141645,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.1.5',
+  APP_VERSION: '14.1.6',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -142820,6 +142881,12 @@ const Stats = {
 
     const testTts = document.getElementById('test-tts');
     if (testTts) testTts.addEventListener('click', () => TTS.test());
+
+    const ttsDiagnostic = document.getElementById('tts-diagnostic');
+    if (ttsDiagnostic) ttsDiagnostic.addEventListener('click', () => TTS.showDiagnostic());
+
+    const ttsSystem = document.getElementById('tts-system');
+    if (ttsSystem) ttsSystem.addEventListener('click', () => TTS.systemTest());
 
     const online = document.getElementById('set-online');
     online.checked = Settings.get().onlineMode;
