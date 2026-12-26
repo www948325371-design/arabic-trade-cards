@@ -141507,9 +141507,9 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.1.0',
-  // 可在“偏好设置”里覆盖；也可直接改成固定的 https 词库地址。
-  UPDATE_ENDPOINT: 'data/lexicon.json',
+  APP_VERSION: '14.1.1',
+  // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
+  UPDATE_ENDPOINT: './lexicon.json',
 
   validateWord(w) {
     return w && typeof w.id === 'string' && w.id.length > 0 &&
@@ -141634,7 +141634,8 @@ const Backup = {
     const norm = (text) => App.normalizeText(text);
     const localIds = new Set(local.map((w) => w.id));
     const localAr = new Set(local.map((w) => norm(w.ar)));
-    const endpoint = (Settings.get().lexiconUrl || this.UPDATE_ENDPOINT || '').trim();
+    const savedEndpoint = (Settings.get().lexiconUrl || '').trim();
+    const endpoint = savedEndpoint || this.UPDATE_ENDPOINT;
     const checkedAt = new Date().toISOString();
     const result = {
       checkedAt,
@@ -141807,7 +141808,6 @@ const App = {
     this.applyTheme();
     TTS.init();
     this.route();
-    /* 单文件预览版不注册 Service Worker，避免缺少 sw.js。 */
     // 启动自动同步：仅在确有新增时提示，不打扰正常使用
     if (sync && sync.added > 0) {
       setTimeout(() => this.toast(`已自动同步 ${sync.added} 条新词`), 800);
@@ -141952,7 +141952,15 @@ window.App = App;
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('https')) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch((e) => console.warn('Service Worker 注册失败：', e));
+    navigator.serviceWorker.register('sw.js').then((reg) => {
+      reg.update().catch((e) => console.warn('Service Worker 更新检查失败：', e));
+    }).catch((e) => console.warn('Service Worker 注册失败：', e));
+  });
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!sessionStorage.getItem('arabic-sw-reloaded')) {
+      sessionStorage.setItem('arabic-sw-reloaded', '1');
+      location.reload();
+    }
   });
 }
 
@@ -142743,6 +142751,18 @@ const Stats = {
       const check = await Backup.checkForUpdates();
       const remote = check.remote || window.LEXICON_DATA;
       const sync = await App.ensureLexicon(remote);
+      Settings.set({
+        lastLexiconSync: {
+          at: new Date().toISOString(),
+          version: check.remoteVersion,
+          hash: check.remoteHash,
+          source: check.source,
+          added: sync.added,
+          updated: sync.updated,
+          migrated: sync.migrated,
+          total: sync.total
+        }
+      });
       await App.refreshWords();
       await this.refresh();
       const after = App.words.length;
@@ -142755,6 +142775,9 @@ const Stats = {
       } else {
         status.textContent = `词库已是最新（${source}）；本机 ${after} 条，远端 ${remoteCount} 条，复习进度已保留。`;
         App.toast('词库已是最新');
+      }
+      if (check.error) {
+        status.textContent += ` 注意：远程请求曾失败，本次使用${check.source === 'embedded' ? '内嵌' : '本机'}词库。`;
       }
       renderDetail(check, sync);
     } catch (err) {
