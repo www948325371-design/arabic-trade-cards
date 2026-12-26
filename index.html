@@ -818,7 +818,7 @@ button:disabled { cursor: default; opacity: .55; }
   display: flex;
   background: var(--surface);
   border-top: 1px solid var(--border);
-  padding: 6px 10px calc(6px + env(safe-area-inset-bottom));
+  padding: 5px 10px calc(4px + env(safe-area-inset-bottom));
   gap: 4px;
   box-shadow: 0 -6px 18px rgba(18, 55, 52, 0.08);
 }
@@ -827,17 +827,18 @@ button:disabled { cursor: default; opacity: .55; }
   min-width: 0;
   background: transparent;
   color: var(--muted);
-  padding: 7px 4px;
+  padding: 5px 4px;
   font-size: 11px;
   font-weight: 800;
+  line-height: 1.15;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 3px;
-  border-radius: 12px;
+  gap: 2px;
+  border-radius: 10px;
 }
-.nav-icon { width: 20px; height: 20px; line-height: 1; }
-.nav-icon svg { width: 20px; height: 20px; }
+.nav-icon { width: 17px; height: 17px; line-height: 1; }
+.nav-icon svg { width: 17px; height: 17px; }
 .bottom-nav button.active { color: var(--primary); background: var(--chip); }
 .bottom-nav button.active::before { display: none; }
 
@@ -141415,13 +141416,18 @@ const TTS = {
         speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(' ');
         u.volume = 0;
+        u.lang = 'ar-SA';
         speechSynthesis.speak(u);
       } catch (e) {}
-      document.removeEventListener('pointerdown', unlock);
-      document.removeEventListener('touchstart', unlock);
     };
-    document.addEventListener('pointerdown', unlock, { once: true, passive: true });
-    document.addEventListener('touchstart', unlock, { once: true, passive: true });
+    document.addEventListener('pointerdown', unlock, { passive: true });
+    document.addEventListener('touchstart', unlock, { passive: true });
+    // 安卓 Chrome 后台/锁屏后可能暂停语音队列，定时恢复。
+    setInterval(() => {
+      try {
+        if (speechSynthesis.speaking && speechSynthesis.paused) speechSynthesis.resume();
+      } catch (e) {}
+    }, 1000);
     this.diagnose();
   },
 
@@ -141468,13 +141474,15 @@ const TTS = {
       return;
     }
     this.refreshVoices();
-    const doSpeak = () => {
+    const doSpeak = (attempt = 0) => {
       try {
-        speechSynthesis.cancel();
+        // 不先 cancel：部分手机会在 cancel 后立即吞掉紧接着的 speak。
+        if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(text);
         u.lang = this.languageByRegister[register] || 'ar-SA';
         u.rate = Math.min(1.2, Math.max(0.5, Number(rate) || 0.9));
         u.pitch = 1;
+        u.volume = 1;
         const ar = this.pickVoice(register);
         if (ar) {
           u.voice = ar;
@@ -141482,34 +141490,56 @@ const TTS = {
         }
         let started = false;
         let finished = false;
-        const finish = () => {
+        let watchdog = null;
+        const finish = (reason) => {
           if (finished) return;
           finished = true;
+          clearTimeout(watchdog);
           if (!started) {
             const diagnostic = this.diagnose();
+            const voiceInfo = diagnostic.voices.length
+              ? diagnostic.voices.map((v) => `${v.name}(${v.lang})`).join('、')
+              : '无';
             App.toast(diagnostic.ok
-              ? '已调用朗读，但没有检测到声音；请检查媒体音量、静音开关或浏览器语音设置'
+              ? `语音已触发但无声。语音：${voiceInfo}；请检查媒体音量、静音开关、系统语音引擎，或改用 Chrome/Edge 打开`
               : '当前设备缺少阿拉伯语语音包，可在系统语言与语音设置中安装');
           }
         };
-        u.onstart = () => { started = true; };
+        u.onstart = () => {
+          started = true;
+          clearTimeout(watchdog);
+        };
         u.onerror = (e) => {
           const err = e && e.error ? e.error : 'unknown';
           if (err === 'canceled' || err === 'interrupted') return;
           finished = true;
+          clearTimeout(watchdog);
           this.lastDiagnostic = { ok: false, reason: `朗读失败：${err}` };
+          if ((err === 'language-unavailable' || err === 'voice-unavailable') && attempt < 2) {
+            setTimeout(() => doSpeak(attempt + 1), 350);
+            return;
+          }
           if (err === 'language-unavailable' || err === 'voice-unavailable') {
             App.toast('当前设备缺少可用的阿拉伯语语音包');
           } else {
             App.toast(`朗读失败：${err}`);
           }
         };
-        u.onend = finish;
+        u.onend = () => finish('end');
         speechSynthesis.speak(u);
-        // 部分移动浏览器会静默结束且不触发 onend；超时后给出可操作提示。
-        setTimeout(() => {
-          if (!started && !finished) finish();
-        }, 1800);
+        // 某些安卓浏览器不触发 onstart；若仍未开始，短暂等待后恢复/重试。
+        watchdog = setTimeout(() => {
+          if (!started && !finished) {
+            try {
+              if (speechSynthesis.paused) speechSynthesis.resume();
+              if (!speechSynthesis.speaking && !speechSynthesis.pending && attempt < 2) {
+                doSpeak(attempt + 1);
+                return;
+              }
+            } catch (e) {}
+            finish('timeout');
+          }
+        }, 2200);
       } catch (e) {
         App.toast('朗读失败：' + (e && e.message ? e.message : '语音不可用'));
       }
@@ -141554,7 +141584,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.1.4',
+  APP_VERSION: '14.1.5',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
