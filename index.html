@@ -141488,8 +141488,8 @@ const TTS = {
   resolveAudioUrl(word, kind = 'word') {
     if (!word) return '';
     const direct = kind === 'example'
-      ? (word.example_audio || word.exampleAudio || word.audio_example || word.example_audio_url)
-      : (word.word_audio || word.audio || word.audio_url || word.word_audio_url);
+      ? (word.example_audio || word.exampleAudio || word.audio_example || word.example_audio_url || word.example_ar_audio)
+      : (word.word_audio || word.audio || word.audio_url || word.word_audio_url || word.ar_audio);
     if (direct && String(direct).trim()) return String(direct).trim();
 
     const id = this.normalizeId(word.id);
@@ -141593,7 +141593,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.2.1',
+  APP_VERSION: '14.2.2',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 

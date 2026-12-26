@@ -46,7 +46,13 @@
       "ar_plain": "صب",
       "example_ar_plain": "تستخدم آلة الصب في إنتاج قطع الغيار المعدنية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w1.mp3",
+      "word_audio_duration_ms": 1656.0,
+      "word_audio_sha256": "d1b7000f1cee743ab18722421fa145c3a101ed8692efc624bed064da99eef364",
+      "example_audio": "audio/examples/w1-example.mp3",
+      "example_audio_duration_ms": 4632.0,
+      "example_audio_sha256": "18c19e535f7624ccfbd6e51c950699919f498e852a8973015e3ae0c85d1a4807"
     },
     {
       "id": "w2",
@@ -82,7 +88,13 @@
       "ar_plain": "قالب",
       "example_ar_plain": "يسخن القالب قبل حقن البلاستيك.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w2.mp3",
+      "word_audio_duration_ms": 1704.0,
+      "word_audio_sha256": "1d1a01d0e31f9dbfbb8f3e0d30e85ec724201ad551d241cf9825206a5a0fdec0",
+      "example_audio": "audio/examples/w2-example.mp3",
+      "example_audio_duration_ms": 3552.0,
+      "example_audio_sha256": "3ce9ccff1e6edc8679ab41f7862ff5aa05f4fa633a6c5207b76ed10e2928a463"
     },
     {
       "id": "w3",
@@ -118,7 +130,13 @@
       "ar_plain": "حقن",
       "example_ar_plain": "آلة حقن البلاستيك تعمل بسرعة عالية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w3.mp3",
+      "word_audio_duration_ms": 1632.0,
+      "word_audio_sha256": "0360e4ef8fe925a64e4f21377b11f3b7f2cebabe7ed2328bd4c074c5344f38b9",
+      "example_audio": "audio/examples/w3-example.mp3",
+      "example_audio_duration_ms": 4008.0,
+      "example_audio_sha256": "4533cf9f9091b017d8405e50a0f075a64245e27d72bd32b25b0a6df468a6ec4c"
     },
     {
       "id": "w4",
@@ -154,7 +172,13 @@
       "ar_plain": "مصنع",
       "example_ar_plain": "المصنع يصدر منتجاته إلى أسواق أفريقيا.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w4.mp3",
+      "word_audio_duration_ms": 1800.0,
+      "word_audio_sha256": "94d3aceb8abfb0cef361b2a349e9f86e8bea22d0882310e9763289765cab6d65",
+      "example_audio": "audio/examples/w4-example.mp3",
+      "example_audio_duration_ms": 4464.0,
+      "example_audio_sha256": "74b6181f849ceb6ce26525cd48e7bb134d17228f20ea5332a781f61806ad1a97"
     },
     {
       "id": "w5",
@@ -190,7 +214,13 @@
       "ar_plain": "منتج",
       "example_ar_plain": "يجب فحص كل منتج قبل التعبئة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w5.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "723ad59d192ea58e3ecc927962b9154199a4784501f923f9bc594416f10760ec",
+      "example_audio": "audio/examples/w5-example.mp3",
+      "example_audio_duration_ms": 3552.0,
+      "example_audio_sha256": "671087c4f4037d52f90a2b088b6d171ace48971ed9599b7a09be1bbf48ba804c"
     },
     {
       "id": "w6",
@@ -226,7 +256,13 @@
       "ar_plain": "جودة",
       "example_ar_plain": "نلتزم بمعايير الجودة في كل مرحلة من الإنتاج.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w6.mp3",
+      "word_audio_duration_ms": 1656.0,
+      "word_audio_sha256": "d6a2ee944bfed91ea360330727aaaaf134dc4ef67afd0d490c2fd9fd7d177fe0",
+      "example_audio": "audio/examples/w6-example.mp3",
+      "example_audio_duration_ms": 4920.0,
+      "example_audio_sha256": "c26d418072b1ec7a0200b2cca9c08f6844c12882709be48564289359be19ad02"
     },
     {
       "id": "w7",
@@ -262,7 +298,13 @@
       "ar_plain": "عينة",
       "example_ar_plain": "يمكننا إرسال عينة قبل الطلب الكبير.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w7.mp3",
+      "word_audio_duration_ms": 1776.0,
+      "word_audio_sha256": "64f0fbec4c272f7dec871016b88c6ba4dddfdd23e3575770e5a49b7ad899e304",
+      "example_audio": "audio/examples/w7-example.mp3",
+      "example_audio_duration_ms": 4056.0,
+      "example_audio_sha256": "b521b5a97378f2b096944559c3fe9a4df717e9f14ffaa01eedff4d66a3c789fb"
     },
     {
       "id": "w8",
@@ -298,7 +340,13 @@
       "ar_plain": "عطل",
       "example_ar_plain": "توقفت الآلة بسبب عطل كهربائي.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w8.mp3",
+      "word_audio_duration_ms": 1584.0,
+      "word_audio_sha256": "05e73ee103638a2ffcd152e03d806c924422fa9e72e8b543410c1654390dbae3",
+      "example_audio": "audio/examples/w8-example.mp3",
+      "example_audio_duration_ms": 3960.0,
+      "example_audio_sha256": "10d171c6f60b5a5f20d1f608ad79f9020d9bcc2c6b9fefe6f5946fe874a11b87"
     },
     {
       "id": "w9",
@@ -334,7 +382,13 @@
       "ar_plain": "صيانة",
       "example_ar_plain": "نقدم خدمات الصيانة بعد البيع.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w9.mp3",
+      "word_audio_duration_ms": 1848.0,
+      "word_audio_sha256": "8f3edf6f57a42b7a23b72b637e98ca8c0d93627e60fe37aa2a8f782010d60c92",
+      "example_audio": "audio/examples/w9-example.mp3",
+      "example_audio_duration_ms": 3504.0,
+      "example_audio_sha256": "3cc637490b86854de90ca5c529c578faf142d3a6e293520d8a8f1580ed8b633d"
     },
     {
       "id": "w10",
@@ -370,7 +424,13 @@
       "ar_plain": "بلاستيك",
       "example_ar_plain": "هذه القطعة مصنوعة من البلاستيك المقوى.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w10.mp3",
+      "word_audio_duration_ms": 1992.0,
+      "word_audio_sha256": "1f64c8587277b628c9ae8700a163c6b4b0a6d6ceae2fbe499f259e79b5d82333",
+      "example_audio": "audio/examples/w10-example.mp3",
+      "example_audio_duration_ms": 4248.0,
+      "example_audio_sha256": "0e01f211d0167dbe76147e0e8d545a4c06890cde2f22a7d9bc41b858c7afb5c5"
     },
     {
       "id": "w11",
@@ -406,7 +466,13 @@
       "ar_plain": "معدن",
       "example_ar_plain": "يستخدم الزنك في صب المعادن.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w11.mp3",
+      "word_audio_duration_ms": 1824.0,
+      "word_audio_sha256": "ec830e410f8200c2265fb9d20436edb53ce24ec1913f32e171dc79b9c9e09c15",
+      "example_audio": "audio/examples/w11-example.mp3",
+      "example_audio_duration_ms": 3384.0,
+      "example_audio_sha256": "676844b0905a82d6c700c4a97e41b5dbefe3feca43d707db9c50a38fde7a40a6"
     },
     {
       "id": "w12",
@@ -442,7 +508,13 @@
       "ar_plain": "طاقة",
       "example_ar_plain": "تقلل هذه الآلة من استهلاك الطاقة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w12.mp3",
+      "word_audio_duration_ms": 1536.0,
+      "word_audio_sha256": "cdc05ba425619d9d845f6f33f9070ee7777b82ad861c0962e073f6d243483174",
+      "example_audio": "audio/examples/w12-example.mp3",
+      "example_audio_duration_ms": 3744.0,
+      "example_audio_sha256": "5a803d869579e4d127029566c38863ef122d6c20d4ee8c59cf96bdb9a1714d6c"
     },
     {
       "id": "w13",
@@ -478,7 +550,13 @@
       "ar_plain": "مصباح",
       "example_ar_plain": "المصباح يعمل ببطارية قابلة للشحن.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w13.mp3",
+      "word_audio_duration_ms": 2064.0,
+      "word_audio_sha256": "bb16f33717f089fb6c00a500e3c764307872ce1cb2fc74c1eb2732588bb78b29",
+      "example_audio": "audio/examples/w13-example.mp3",
+      "example_audio_duration_ms": 4320.0,
+      "example_audio_sha256": "b75ea5b12e0736783c2339cb8a437279378c277a45845eb35a836ce6ab8d3e57"
     },
     {
       "id": "w14",
@@ -514,7 +592,13 @@
       "ar_plain": "ضوء",
       "example_ar_plain": "يوفر الضوء الطبيعي راحة للعينين.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w14.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "8b85ae493bd1f3b4a64d7c5909c41519049279386ef0dcdcfb2479d3bc7df539",
+      "example_audio": "audio/examples/w14-example.mp3",
+      "example_audio_duration_ms": 3792.0,
+      "example_audio_sha256": "83af31c7c01c54e9b2ce016aebc0c134cbd85cca850f48dc77ec0b5a33cb78ce"
     },
     {
       "id": "w15",
@@ -550,7 +634,13 @@
       "ar_plain": "إنارة",
       "example_ar_plain": "نحن نوفر أنظمة إنارة للشوارع والحدائق.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w15.mp3",
+      "word_audio_duration_ms": 1728.0,
+      "word_audio_sha256": "ba2dc53c1fe033ab2ce79a2d63decbeb1127c4f345843a8c0866d63ecd370dd7",
+      "example_audio": "audio/examples/w15-example.mp3",
+      "example_audio_duration_ms": 4584.0,
+      "example_audio_sha256": "a0caa91bdbbb7bdb4cf518c977e2ca60bb1dde3b59a43c7c286da10993c67c48"
     },
     {
       "id": "w16",
@@ -586,7 +676,13 @@
       "ar_plain": "كهرباء",
       "example_ar_plain": "افصل الكهرباء قبل فحص المصباح.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w16.mp3",
+      "word_audio_duration_ms": 1944.0,
+      "word_audio_sha256": "5f8eb80578959afa7f0cbf923a81f4e14d4f3ed543d86c2964c59dafc4fadde6",
+      "example_audio": "audio/examples/w16-example.mp3",
+      "example_audio_duration_ms": 3576.0,
+      "example_audio_sha256": "8ce68d584b9bd86f0b777e7732d2b543856388355e9e9fc50ea19109aa6d0d18"
     },
     {
       "id": "w17",
@@ -622,7 +718,13 @@
       "ar_plain": "بطارية",
       "example_ar_plain": "تدوم البطارية ثماني ساعات متواصلة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w17.mp3",
+      "word_audio_duration_ms": 2016.0,
+      "word_audio_sha256": "6a65bffa0c590ff0bb1df08de80471f242afcbc18ace2462feff927cd17707cf",
+      "example_audio": "audio/examples/w17-example.mp3",
+      "example_audio_duration_ms": 4176.0,
+      "example_audio_sha256": "9fe3b3caa58727c2f12ceeccd3be8bbaa8560efe384db3c79134177d09638c22"
     },
     {
       "id": "w18",
@@ -658,7 +760,13 @@
       "ar_plain": "كشاف",
       "example_ar_plain": "ركبنا كشافات أمام المستودع.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w18.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "b51d96b5284b840ef55256c271cda8970be40c2ee2252798c7bba501e7a59910",
+      "example_audio": "audio/examples/w18-example.mp3",
+      "example_audio_duration_ms": 3432.0,
+      "example_audio_sha256": "058c8445ec1d31e27d9029a299624cf7d8245e5e369e449b82aa14196b2b18e6"
     },
     {
       "id": "w19",
@@ -694,7 +802,13 @@
       "ar_plain": "لون",
       "example_ar_plain": "تتوفر الوحدات بألوان مختلفة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w19.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "6810e715be28343f0427849d3ee2e02a049810157c2bc023d2d507114d5468d0",
+      "example_audio": "audio/examples/w19-example.mp3",
+      "example_audio_duration_ms": 3576.0,
+      "example_audio_sha256": "7af682651187f53ab5de932b6fb13aa391a02fc5f299dc20fce10dcc5035976a"
     },
     {
       "id": "w20",
@@ -730,7 +844,13 @@
       "ar_plain": "عاكس",
       "example_ar_plain": "العاكس يوزع الضوء على مساحة الغرفة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w20.mp3",
+      "word_audio_duration_ms": 1800.0,
+      "word_audio_sha256": "d730a5e157bbe61ea8b28e5be6ffce07fb338812b5a40e98b21765b4da7deba2",
+      "example_audio": "audio/examples/w20-example.mp3",
+      "example_audio_duration_ms": 3864.0,
+      "example_audio_sha256": "2d6d33d100621e16bf618b0a3259bebf02c1359dd164015630ae251b0f10c95a"
     },
     {
       "id": "w21",
@@ -766,7 +886,13 @@
       "ar_plain": "سعر",
       "example_ar_plain": "السعر يشمل التغليف والشحن.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w21.mp3",
+      "word_audio_duration_ms": 1728.0,
+      "word_audio_sha256": "544aedffb784ff1ad8b34b8f1142fa70a9efbef4747b70edd2f8f05e4c3dcc7a",
+      "example_audio": "audio/examples/w21-example.mp3",
+      "example_audio_duration_ms": 3192.0,
+      "example_audio_sha256": "cdb667520cf896cc7279b1c9a62f35b0fe7c394e99ddd7634d521a9ba3017ec4"
     },
     {
       "id": "w22",
@@ -802,7 +928,13 @@
       "ar_plain": "عرض",
       "example_ar_plain": "أرسلنا عرض السعر إلى بريدكم الإلكتروني.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w22.mp3",
+      "word_audio_duration_ms": 1704.0,
+      "word_audio_sha256": "9e28a535d022cbd2d9c890d3010b7c337112b77139442f0d369d8d2f2b4d9a1e",
+      "example_audio": "audio/examples/w22-example.mp3",
+      "example_audio_duration_ms": 4128.0,
+      "example_audio_sha256": "bdeadec84909ff6459d07bbf23f39ab789c378d701a1784c7e2031ae5eef8216"
     },
     {
       "id": "w23",
@@ -838,7 +970,13 @@
       "ar_plain": "دفع",
       "example_ar_plain": "ندفع نسبة مئوية عند استلام الطلب.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w23.mp3",
+      "word_audio_duration_ms": 1728.0,
+      "word_audio_sha256": "da50ee0ee1e51f4e4e956931bea2029542398362fd8fc009a30e2cb0bcc58152",
+      "example_audio": "audio/examples/w23-example.mp3",
+      "example_audio_duration_ms": 4056.0,
+      "example_audio_sha256": "16d32c30d50426fb7b097695a6a8cb8d874fec6e564f9873ea666bc9a31d0052"
     },
     {
       "id": "w24",
@@ -874,7 +1012,13 @@
       "ar_plain": "فاتورة",
       "example_ar_plain": "ترفق الفاتورة مع الشحنة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w24.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "baf484e69f20a8eac41a256cb9c62a743bde136675bc0efcd2f00cd0e6b79137",
+      "example_audio": "audio/examples/w24-example.mp3",
+      "example_audio_duration_ms": 2856.0,
+      "example_audio_sha256": "0ed91b68e32abee6e7c6ac5dc02cd1c569c643cd159cb2fd838f6f0cb4480bc3"
     },
     {
       "id": "w25",
@@ -910,7 +1054,13 @@
       "ar_plain": "تحويل",
       "example_ar_plain": "تم التحويل البنكي أمس.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w25.mp3",
+      "word_audio_duration_ms": 1824.0,
+      "word_audio_sha256": "737bbe2cdab14c9ae33e1c8e5c8aae5b0b13e8a9e7e10e1381f7793ea53ec6cf",
+      "example_audio": "audio/examples/w25-example.mp3",
+      "example_audio_duration_ms": 2904.0,
+      "example_audio_sha256": "96954bf622d4fc13f88641fe1ed0331baccc555e75321706dba7553ae28b4d39"
     },
     {
       "id": "w26",
@@ -946,7 +1096,13 @@
       "ar_plain": "خصم",
       "example_ar_plain": "نمنح خصما على الطلبات الكبيرة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w26.mp3",
+      "word_audio_duration_ms": 1656.0,
+      "word_audio_sha256": "f40e70545a8d1f51ea41c77f722663f22cf8b4fc8b9b9e234a9fa38edb9007bc",
+      "example_audio": "audio/examples/w26-example.mp3",
+      "example_audio_duration_ms": 3432.0,
+      "example_audio_sha256": "7a22727a3941b90d5631ce7c9921307015b92479abbdd9303d1566e113c85727"
     },
     {
       "id": "w27",
@@ -982,7 +1138,13 @@
       "ar_plain": "طلب",
       "example_ar_plain": "مدة تنفيذ الطلب ثلاثون يوما.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w27.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "ec4b7397592424c255e8d19c9f148eb62dca3747a620fd71b99fead7d005fbf8",
+      "example_audio": "audio/examples/w27-example.mp3",
+      "example_audio_duration_ms": 3624.0,
+      "example_audio_sha256": "01f0995dcb8478ffc4c84ff6b1daf8bff1b8ed7b5952251b20f799bc32b1963e"
     },
     {
       "id": "w28",
@@ -1018,7 +1180,13 @@
       "ar_plain": "كمية",
       "example_ar_plain": "ما الحد الأدنى للكمية المطلوبة؟",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w28.mp3",
+      "word_audio_duration_ms": 1704.0,
+      "word_audio_sha256": "c4f6897eb352c4ee6fe0b968a86cf576913d3d4a481200f6004bfc9a79e2ef1d",
+      "example_audio": "audio/examples/w28-example.mp3",
+      "example_audio_duration_ms": 3264.0,
+      "example_audio_sha256": "5b76a615e1eaa58e7452609c6652616d6b204e7d903ec418ec5f9a9c02f110a3"
     },
     {
       "id": "w29",
@@ -1054,7 +1222,13 @@
       "ar_plain": "اتفاقية",
       "example_ar_plain": "وقعنا الاتفاقية بعد مراجعة الشروط.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w29.mp3",
+      "word_audio_duration_ms": 2064.0,
+      "word_audio_sha256": "04c7e49653d75ec7a38f6d06b19b9108a2a5425393d545a6c58735076ac59806",
+      "example_audio": "audio/examples/w29-example.mp3",
+      "example_audio_duration_ms": 4056.0,
+      "example_audio_sha256": "c208e1e987e076ea96fa1dfad0e6570ebc18e03c52af4c13a15f4b6649ff3e05"
     },
     {
       "id": "w30",
@@ -1090,7 +1264,13 @@
       "ar_plain": "رسم",
       "example_ar_plain": "الرسوم البنكية يتحملها المشتري.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w30.mp3",
+      "word_audio_duration_ms": 1632.0,
+      "word_audio_sha256": "427098b7e3e27894149671701ca47d2094e14c4c0a7a94f7190f4aa9e0d065a2",
+      "example_audio": "audio/examples/w30-example.mp3",
+      "example_audio_duration_ms": 3720.0,
+      "example_audio_sha256": "502a82eb246575bba36202527cadf43478a9836c00f73f5ed324834fd5572909"
     },
     {
       "id": "w31",
@@ -1126,7 +1306,13 @@
       "ar_plain": "شحن",
       "example_ar_plain": "الشحن البحري أرخص من الشحن الجوي.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w31.mp3",
+      "word_audio_duration_ms": 1680.0,
+      "word_audio_sha256": "44f8805e73ee87c288409fb799a7962ebaead6744e5db099777ed8c7a592b40d",
+      "example_audio": "audio/examples/w31-example.mp3",
+      "example_audio_duration_ms": 3696.0,
+      "example_audio_sha256": "637cada172a630322e6c345b6b36078d48212dd03474e64c92234ae75ac85538"
     },
     {
       "id": "w32",
@@ -1162,7 +1348,13 @@
       "ar_plain": "شحنة",
       "example_ar_plain": "وصلت الشحنة إلى الميناء أمس.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w32.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "aa4b5a7a2d35fc955bd02087d9c92a2d5a2cda78fe6244c811b046a44c604a99",
+      "example_audio": "audio/examples/w32-example.mp3",
+      "example_audio_duration_ms": 3408.0,
+      "example_audio_sha256": "a64d8474e2bf5b8d37f71c67c8a7c34d2887ed36c26160a9081caad23f1afc77"
     },
     {
       "id": "w33",
@@ -1198,7 +1390,13 @@
       "ar_plain": "جمارك",
       "example_ar_plain": "تستغرق إجراءات الجمارك يومين عمل.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w33.mp3",
+      "word_audio_duration_ms": 1920.0,
+      "word_audio_sha256": "719e98a7390e530188e878b5859842c23e9bfa3f312e2ed4f2e32eed6a616c64",
+      "example_audio": "audio/examples/w33-example.mp3",
+      "example_audio_duration_ms": 3936.0,
+      "example_audio_sha256": "4559eb2f5e1856fb116d4c47f6b1d56e79cf5f9030f19201bd36b5785874797c"
     },
     {
       "id": "w34",
@@ -1234,7 +1432,13 @@
       "ar_plain": "تخليص",
       "example_ar_plain": "نتولى التخليص الجمركي للبضاعة نيابة عنكم.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w34.mp3",
+      "word_audio_duration_ms": 1896.0,
+      "word_audio_sha256": "943c2401e80ee4d3e6c7287c241fd266aa817546e7ae7e1fc8cea18024ea35dd",
+      "example_audio": "audio/examples/w34-example.mp3",
+      "example_audio_duration_ms": 4656.0,
+      "example_audio_sha256": "e4a5d4c90e0234a256c0c069212b2a80cc0cb751ccfb345b1af7ca7a15bfc947"
     },
     {
       "id": "w35",
@@ -1270,7 +1474,13 @@
       "ar_plain": "مستودع",
       "example_ar_plain": "البضاعة مخزنة في مستودع قريب من الميناء.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w35.mp3",
+      "word_audio_duration_ms": 1968.0,
+      "word_audio_sha256": "bd23e8d750881c8cf21e34db3fa349ea3dde763ad11c8acd4afc4dd24cf8d441",
+      "example_audio": "audio/examples/w35-example.mp3",
+      "example_audio_duration_ms": 4704.0,
+      "example_audio_sha256": "c0543bc118b668df05e5da866ad978e6a2a953a05276cc5595121790ea8b392b"
     },
     {
       "id": "w36",
@@ -1306,7 +1516,13 @@
       "ar_plain": "ميناء",
       "example_ar_plain": "تصل الحاويات إلى ميناء الإسكندرية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w36.mp3",
+      "word_audio_duration_ms": 1944.0,
+      "word_audio_sha256": "fb94489c6ddf831ea14fdd1885ef5adf4e3bbac73ffb42f3800ef7d817361745",
+      "example_audio": "audio/examples/w36-example.mp3",
+      "example_audio_duration_ms": 3624.0,
+      "example_audio_sha256": "041fd2236608972393cdfe0bc43ab9c734f4019528df0c08ef491503cfafa09f"
     },
     {
       "id": "w37",
@@ -1342,7 +1558,13 @@
       "ar_plain": "شاحنة",
       "example_ar_plain": "تحمل الشاحنة عشرين حاوية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w37.mp3",
+      "word_audio_duration_ms": 1824.0,
+      "word_audio_sha256": "68fb25752521cdda2ce4353ce8259d204648e9f7f389709690ce8f0607c3e683",
+      "example_audio": "audio/examples/w37-example.mp3",
+      "example_audio_duration_ms": 3192.0,
+      "example_audio_sha256": "d9c0d57613b2559309833d6ab84bceb371f6e23543b125daf54a6f65429058f1"
     },
     {
       "id": "w38",
@@ -1378,7 +1600,13 @@
       "ar_plain": "نقل",
       "example_ar_plain": "ننقل البضاعة برا إلى الحدود.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w38.mp3",
+      "word_audio_duration_ms": 1536.0,
+      "word_audio_sha256": "7b748080052ff70c2190c5de4886b7722b43261ee91a3736657b6204b0b47e63",
+      "example_audio": "audio/examples/w38-example.mp3",
+      "example_audio_duration_ms": 3408.0,
+      "example_audio_sha256": "5deb3fc8f1a47a595234c0ba5e665fa66d5134ad44b46578dbbb8104285df5de"
     },
     {
       "id": "w39",
@@ -1414,7 +1642,13 @@
       "ar_plain": "حاوية",
       "example_ar_plain": "نحتاج حاوية واحدة كاملة لهذه الطلبية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w39.mp3",
+      "word_audio_duration_ms": 1728.0,
+      "word_audio_sha256": "d8ec4902316d9e56b5f9944db544cbdceaa03723efdf25e92b4f8ab9fdfdc826",
+      "example_audio": "audio/examples/w39-example.mp3",
+      "example_audio_duration_ms": 4800.0,
+      "example_audio_sha256": "7edb652eb3ce0bcbe4f0f9f91ba64ac95152e0484876473c76131258962341c4"
     },
     {
       "id": "w40",
@@ -1450,7 +1684,13 @@
       "ar_plain": "وصل",
       "example_ar_plain": "احتفظ بوصل الاستلام حتى وصول البضاعة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w40.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "6d68652c4ae9799a79a04fc3dfd3b7409a5cff8513d59522f2ac4d595079d1cb",
+      "example_audio": "audio/examples/w40-example.mp3",
+      "example_audio_duration_ms": 4080.0,
+      "example_audio_sha256": "c64d656c50e4f2f5b6daf4aaa24e51e70a97603631c45b9abd280aac7f46028a"
     },
     {
       "id": "w41",
@@ -1486,7 +1726,13 @@
       "ar_plain": "مدة",
       "example_ar_plain": "مدة التسليم بعد تأكيد الطلب أسبوعان.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w41.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "22d1e2ff166e1e0fadc9ec404dd1c5b3d93669fe98bcbe1e670cce98b56a719a",
+      "example_audio": "audio/examples/w41-example.mp3",
+      "example_audio_duration_ms": 4032.0,
+      "example_audio_sha256": "935f038bf802360e7f79ba8b18220ae799ca623ba844ea4f4eac3888dcbac518"
     },
     {
       "id": "w42",
@@ -1522,7 +1768,13 @@
       "ar_plain": "بضاعة",
       "example_ar_plain": "افحص البضاعة عند الاستلام للتأكد من سلامتها.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w42.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "81a47808a3386ff63849fa9f6dd8a2bb9d9cbfc6990709f87e96ed1169f64074",
+      "example_audio": "audio/examples/w42-example.mp3",
+      "example_audio_duration_ms": 4656.0,
+      "example_audio_sha256": "538cd39ffd696cb97bb55a61593f1fae9d425d4ab690b6a8f1c49e4dba3928ae"
     },
     {
       "id": "w43",
@@ -1558,7 +1810,13 @@
       "ar_plain": "قطعة غيار",
       "example_ar_plain": "يمكننا إرسال قطع الغيار مع الشحنة التالية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w43.mp3",
+      "word_audio_duration_ms": 2160.0,
+      "word_audio_sha256": "a34ac805678414086bfb42108173cd61428530192ccc79dd97c05987f691b887",
+      "example_audio": "audio/examples/w43-example.mp3",
+      "example_audio_duration_ms": 4368.0,
+      "example_audio_sha256": "0dac5b110d483fa1628cb01d6ac7fa2e21212afeb7cc3f840cbd2524139d5d79"
     },
     {
       "id": "w44",
@@ -1594,7 +1852,13 @@
       "ar_plain": "دورة الإنتاج",
       "example_ar_plain": "تستغرق دورة الإنتاج حوالي ثلاثة أسابيع.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w44.mp3",
+      "word_audio_duration_ms": 2472.0,
+      "word_audio_sha256": "827efb52a0447e42c260420e53487b1e4a4cfe96d9d3932e69aab3f8c1fa768b",
+      "example_audio": "audio/examples/w44-example.mp3",
+      "example_audio_duration_ms": 4464.0,
+      "example_audio_sha256": "c9058f4ccf24d459946c60f5ed74ea3346fa05bb5d3382813198f1c01a91d9aa"
     },
     {
       "id": "w45",
@@ -1630,7 +1894,13 @@
       "ar_plain": "طاقة استيعابية",
       "example_ar_plain": "ما هي الطاقة الاستيعابية للآلة في الساعة؟",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w45.mp3",
+      "word_audio_duration_ms": 2568.0,
+      "word_audio_sha256": "f2a935a1d750d3b77eb92f7d7666144688b4dc3bcc6b0ecf421f62bb235317b0",
+      "example_audio": "audio/examples/w45-example.mp3",
+      "example_audio_duration_ms": 3984.0,
+      "example_audio_sha256": "71c28796e7367c77f2922c839a36fe0a74377e365e93c02882a9445c8d812926"
     },
     {
       "id": "w46",
@@ -1666,7 +1936,13 @@
       "ar_plain": "قوة الضغط",
       "example_ar_plain": "يجب اختيار الماكينة حسب قوة الضغط المطلوبة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w46.mp3",
+      "word_audio_duration_ms": 2016.0,
+      "word_audio_sha256": "a81a7526f4d105312422faff9922b18556d1a4cd5ed13154062a60879b6661ce",
+      "example_audio": "audio/examples/w46-example.mp3",
+      "example_audio_duration_ms": 4320.0,
+      "example_audio_sha256": "0e57e91ea660dab3a2c8fe596ab624870853693d6bd83382a0ad6489633b850f"
     },
     {
       "id": "w47",
@@ -1702,7 +1978,13 @@
       "ar_plain": "لمبة",
       "example_ar_plain": "استبدل اللمبة التالفة قبل فحص الإضاءة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w47.mp3",
+      "word_audio_duration_ms": 1632.0,
+      "word_audio_sha256": "6c84ec7373efe168f5a3a9d55fc36a05d463992863279d5106a1b7a579aae19c",
+      "example_audio": "audio/examples/w47-example.mp3",
+      "example_audio_duration_ms": 3912.0,
+      "example_audio_sha256": "5cdafc51ebb59bd2c298a8942037ea06bd19502230a257f6f7ab21810143d36c"
     },
     {
       "id": "w48",
@@ -1738,7 +2020,13 @@
       "ar_plain": "قاعدة المصباح",
       "example_ar_plain": "تثبت قاعدة المصباح على الحائط أو العمود.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w48.mp3",
+      "word_audio_duration_ms": 2544.0,
+      "word_audio_sha256": "b3f7a57bd2b07e2d408628251ecdeebaa97fad508002a1023d236849848b26fc",
+      "example_audio": "audio/examples/w48-example.mp3",
+      "example_audio_duration_ms": 4344.0,
+      "example_audio_sha256": "9960947c08c69d3c774e655d127f67e0d3a0c62cc2de628831f454d43ca7a3ab"
     },
     {
       "id": "w49",
@@ -1774,7 +2062,13 @@
       "ar_plain": "دفعة مقدمة",
       "example_ar_plain": "يتم الاتفاق على الدفعة المقدمة قبل إنتاج الطلبية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w49.mp3",
+      "word_audio_duration_ms": 2472.0,
+      "word_audio_sha256": "f678dfd2f50a493f1d7ade08ae56feb533bda8570d2cad68ddbc7a22d6d096ff",
+      "example_audio": "audio/examples/w49-example.mp3",
+      "example_audio_duration_ms": 4824.0,
+      "example_audio_sha256": "701acc4717a160fbc1c1441c9ed07817958cb8bd83896f3cc0c995518d997387"
     },
     {
       "id": "w50",
@@ -1810,7 +2104,13 @@
       "ar_plain": "شرط",
       "example_ar_plain": "يرجى توضيح شروط الدفع في عرض السعر.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w50.mp3",
+      "word_audio_duration_ms": 1680.0,
+      "word_audio_sha256": "31ee979e08665042199bb31d187272ac76084c6dec6a529f4f8ec4cf1e2fa0ef",
+      "example_audio": "audio/examples/w50-example.mp3",
+      "example_audio_duration_ms": 3864.0,
+      "example_audio_sha256": "707dceaef36c698757da69909de2b7d0562297dcf10185ba56a634fc402c0df2"
     },
     {
       "id": "w51",
@@ -1846,7 +2146,13 @@
       "ar_plain": "عقد",
       "example_ar_plain": "بعد الاتفاق على السعر يتم توقيع العقد.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w51.mp3",
+      "word_audio_duration_ms": 1656.0,
+      "word_audio_sha256": "95f8bda63ed5d7dbabe0b166dfd1e372aa3b1b38938d4978b55b38a1a26aeca8",
+      "example_audio": "audio/examples/w51-example.mp3",
+      "example_audio_duration_ms": 4128.0,
+      "example_audio_sha256": "7636c0d855717de7fbf0cd932887633710736c94bc582ac7e58ba579b8ecfd5b"
     },
     {
       "id": "w52",
@@ -1882,7 +2188,13 @@
       "ar_plain": "مهلة",
       "example_ar_plain": "نحتاج إلى مهلة أسبوعين لتجهيز الشحنة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w52.mp3",
+      "word_audio_duration_ms": 1632.0,
+      "word_audio_sha256": "5649e252e620132d2d3a7fe8c59b09d6aef51774d75d7fbb61578c5e858f8274",
+      "example_audio": "audio/examples/w52-example.mp3",
+      "example_audio_duration_ms": 4176.0,
+      "example_audio_sha256": "5b133e678615794f0adb0f37517ed9d21078e7ffd90f68b23dbc73bf13083dbe"
     },
     {
       "id": "w53",
@@ -1918,7 +2230,13 @@
       "ar_plain": "تغليف",
       "example_ar_plain": "التغليف الصحيح يحمي البضاعة أثناء النقل.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w53.mp3",
+      "word_audio_duration_ms": 1800.0,
+      "word_audio_sha256": "b5ef40079614b17c11e0506434b53767c1e5ed126c5715e93202d3c66500744e",
+      "example_audio": "audio/examples/w53-example.mp3",
+      "example_audio_duration_ms": 4080.0,
+      "example_audio_sha256": "217f96cc614c18545d01c7d5f7eab164ec357626e63c68fb75b0f0ac08547772"
     },
     {
       "id": "w54",
@@ -1954,7 +2272,13 @@
       "ar_plain": "وثيقة",
       "example_ar_plain": "أرسلنا وثائق الشحن إلى وكيل التخليص.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w54.mp3",
+      "word_audio_duration_ms": 1848.0,
+      "word_audio_sha256": "213d90bf40ac662c61209abfb9c7ea1a93bce0581d23fa020dc33861037c2d67",
+      "example_audio": "audio/examples/w54-example.mp3",
+      "example_audio_duration_ms": 4008.0,
+      "example_audio_sha256": "392289f77384ec9b319cecfdcc2183ba727797d0ce59bd96a25637caad28d609"
     },
     {
       "id": "w55",
@@ -1990,7 +2314,13 @@
       "ar_plain": "باخرة",
       "example_ar_plain": "تصل الشحنة إلى الميناء بالباخرة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w55.mp3",
+      "word_audio_duration_ms": 1800.0,
+      "word_audio_sha256": "1e1ac2c750c755d171df80688a9f6595eceadc13a618e09260c32fe7623f79b4",
+      "example_audio": "audio/examples/w55-example.mp3",
+      "example_audio_duration_ms": 3336.0,
+      "example_audio_sha256": "f135078c8e375c535453bdf0aa574bdd45f78d3933aa7c2447588017b4f344e1"
     },
     {
       "id": "w56",
@@ -2026,7 +2356,13 @@
       "ar_plain": "عرض السعر",
       "example_ar_plain": "سنرسل عرض السعر بعد استلام المواصفات.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w56.mp3",
+      "word_audio_duration_ms": 2160.0,
+      "word_audio_sha256": "f641d21b923f053b9058da7c573cbb1e663941e7e2d21f7b197e19fcaa37e473",
+      "example_audio": "audio/examples/w56-example.mp3",
+      "example_audio_duration_ms": 4104.0,
+      "example_audio_sha256": "cb5ec878a73698225c555e48934b85098ae78f5d40a741565fb4b4b9a3ac3220"
     },
     {
       "id": "w57",
@@ -2062,7 +2398,13 @@
       "ar_plain": "شروط الدفع",
       "example_ar_plain": "ناقش شروط الدفع قبل إبرام العقد.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w57.mp3",
+      "word_audio_duration_ms": 2280.0,
+      "word_audio_sha256": "9e7a6a3124f38c7ab4b93cb5ccde36e02ff1ab18dcdc87e09595ff2b0724105d",
+      "example_audio": "audio/examples/w57-example.mp3",
+      "example_audio_duration_ms": 3696.0,
+      "example_audio_sha256": "e15a5dea89f51d0c21aa4c65f2d33679434a29acc3157f00c4674b125b51c15d"
     },
     {
       "id": "w58",
@@ -2098,7 +2440,13 @@
       "ar_plain": "استعلام",
       "example_ar_plain": "ردا على استعلامكم، نرسل المواصفات التالية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w58.mp3",
+      "word_audio_duration_ms": 1944.0,
+      "word_audio_sha256": "4366f550bf2b90a481cea9013b2415866e5e9f009e631244f317db26e824cc78",
+      "example_audio": "audio/examples/w58-example.mp3",
+      "example_audio_duration_ms": 4728.0,
+      "example_audio_sha256": "d668a17d7c28a3bbb9fd9715ef2788d993736e38aee5ba4c3092c8df737ab04e"
     },
     {
       "id": "w59",
@@ -2134,7 +2482,13 @@
       "ar_plain": "ضمان",
       "example_ar_plain": "يغطي الضمان قطع الغيار والعمالة لمدة سنة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w59.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "741e49f3b5c6d7c859380774058d98a88fec2c349566bc81b4378025307b7811",
+      "example_audio": "audio/examples/w59-example.mp3",
+      "example_audio_duration_ms": 4536.0,
+      "example_audio_sha256": "022a2a5b732af91824a22a3ed2bab8bd00fa02096442a8b29208f9a63f059e45"
     },
     {
       "id": "w60",
@@ -2170,7 +2524,13 @@
       "ar_plain": "مواصفات",
       "example_ar_plain": "أرسلنا المواصفات الفنية للآلة إلى المشتري.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w60.mp3",
+      "word_audio_duration_ms": 2136.0,
+      "word_audio_sha256": "68364546d6ca250c1a965b05c40c68d3155a82a241393c4ada877f17b90e2313",
+      "example_audio": "audio/examples/w60-example.mp3",
+      "example_audio_duration_ms": 4392.0,
+      "example_audio_sha256": "50c9eaf1e80af879858e64718ce575e508c7a3ba1c8f9a7ddd0db40de397492a"
     },
     {
       "id": "w61",
@@ -2206,7 +2566,13 @@
       "ar_plain": "تفاوض",
       "example_ar_plain": "بدأنا التفاوض على شروط الدفع والتسليم.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w61.mp3",
+      "word_audio_duration_ms": 1824.0,
+      "word_audio_sha256": "85fc744072da17c4bc8b6d947a9a02c015a8066b9d7c5a04379e02bd5feacbdd",
+      "example_audio": "audio/examples/w61-example.mp3",
+      "example_audio_duration_ms": 3984.0,
+      "example_audio_sha256": "8198dcbcd37e80ed9e0291c022d522eba6b3d9062d35883b068a7a89b0f86462"
     },
     {
       "id": "w62",
@@ -2242,7 +2608,13 @@
       "ar_plain": "موافقة",
       "example_ar_plain": "نحتاج إلى موافقة خطية قبل توقيع العقد.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w62.mp3",
+      "word_audio_duration_ms": 1896.0,
+      "word_audio_sha256": "5af4fb4445c6d9171b09fd2d495401bd43c3d6f95d92c97663bde839873282e7",
+      "example_audio": "audio/examples/w62-example.mp3",
+      "example_audio_duration_ms": 4608.0,
+      "example_audio_sha256": "937e1c3ddb9c1dc2fab4515a3ef9a9c83277f006fb4ca3b65667200b9a53f98a"
     },
     {
       "id": "w63",
@@ -2278,7 +2650,13 @@
       "ar_plain": "مخزون",
       "example_ar_plain": "تحقق من مخزون قطع الغيار قبل الشحن.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w63.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "2a934a25f4faecf4d2df43e999dc4b18c90e33f83c5aa149a52acdc392b8861f",
+      "example_audio": "audio/examples/w63-example.mp3",
+      "example_audio_duration_ms": 4032.0,
+      "example_audio_sha256": "6e5532a43a6447c77b71cfa6f76b2578dcf17291980cacc37abf9fa814477eee"
     },
     {
       "id": "w64",
@@ -2314,7 +2692,13 @@
       "ar_plain": "تسليم",
       "example_ar_plain": "تم الاتفاق على موعد التسليم بعد استلام الدفعة المقدمة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w64.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "a053eb906efe7a300e90277416fd79493bf8384f26665c2a7f7628416e1b67b4",
+      "example_audio": "audio/examples/w64-example.mp3",
+      "example_audio_duration_ms": 4920.0,
+      "example_audio_sha256": "b588d824ad43e5c011ce0e9d16a833503fd6337e1d8e9ff57263844f2cc4220b"
     },
     {
       "id": "w65",
@@ -2350,7 +2734,13 @@
       "ar_plain": "رسم جمروكي",
       "example_ar_plain": "يتحمل المشتري الرسوم الجمروكية في بلده.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w65.mp3",
+      "word_audio_duration_ms": 2424.0,
+      "word_audio_sha256": "c6251bae34d66636ce3c5c2287ac822d0a0e3e1ea13446d1a0548c07a68cf6f6",
+      "example_audio": "audio/examples/w65-example.mp3",
+      "example_audio_duration_ms": 4176.0,
+      "example_audio_sha256": "fca08341f964066a6f7ff9db07d07e677d08ce30818db282f3772dddc1c8f067"
     },
     {
       "id": "w66",
@@ -2386,7 +2776,13 @@
       "ar_plain": "سعر تنافسي",
       "example_ar_plain": "نقدم سعرا تنافسيا مع الحفاظ على الجودة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w66.mp3",
+      "word_audio_duration_ms": 2352.0,
+      "word_audio_sha256": "a5610ebd1b382e4aef7b7eb5801b97b7de92d59af2ce22dddcc2bf7952ecb281",
+      "example_audio": "audio/examples/w66-example.mp3",
+      "example_audio_duration_ms": 4320.0,
+      "example_audio_sha256": "bdb67f8c0a6757773af3c6e143d601e7b01f1095104f4f08ca1348b2090ae19c"
     },
     {
       "id": "w67",
@@ -2422,7 +2818,13 @@
       "ar_plain": "أداء",
       "example_ar_plain": "يمكنك فحص أداء الماكينة أثناء التشغيل.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w67.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "1d18b31597078d3f3fe9ced0384a02b88c8db49af0249618f4660115307a36c3",
+      "example_audio": "audio/examples/w67-example.mp3",
+      "example_audio_duration_ms": 4104.0,
+      "example_audio_sha256": "d6e7f32f782ab3e35a5561257f4da99d47a3328d38dd3d57386c02d8682acf78"
     },
     {
       "id": "w68",
@@ -2458,7 +2860,13 @@
       "ar_plain": "صلاحية",
       "example_ar_plain": "هذا العرض ساري الصلاحية لمدة ثلاثين يوما.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w68.mp3",
+      "word_audio_duration_ms": 1992.0,
+      "word_audio_sha256": "74a18cdba7deeab0fe963cc8254a8459548c6ddacdf7f25be9da180ac81bb3f5",
+      "example_audio": "audio/examples/w68-example.mp3",
+      "example_audio_duration_ms": 4512.0,
+      "example_audio_sha256": "f18b6d69caa9df5fad39984b9b62365ff4668998b214f3001d2dfac164022cfe"
     },
     {
       "id": "w69",
@@ -2494,7 +2902,13 @@
       "ar_plain": "معدات",
       "example_ar_plain": "تشمل القائمة المعدات الرئيسية والملحقات.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w69.mp3",
+      "word_audio_duration_ms": 2016.0,
+      "word_audio_sha256": "fb69b588ab8d07c52a5761cf4f9bd3e207a3f90fc07076c83130732a929222f3",
+      "example_audio": "audio/examples/w69-example.mp3",
+      "example_audio_duration_ms": 4344.0,
+      "example_audio_sha256": "45a7aaa4164855bf84367b90ba14d008345a75886dc66ed974f14909a51e1a2b"
     },
     {
       "id": "w70",
@@ -2530,7 +2944,13 @@
       "ar_plain": "منطقة حرة",
       "example_ar_plain": "يمكن تخزين البضائع في المنطقة الحرة قبل التخليص.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w70.mp3",
+      "word_audio_duration_ms": 2328.0,
+      "word_audio_sha256": "623aca4f3dc2dd0f9f6525ebfb29c3274f99c55cff4f9f997618d228aa03ebf4",
+      "example_audio": "audio/examples/w70-example.mp3",
+      "example_audio_duration_ms": 4992.0,
+      "example_audio_sha256": "d8863361b581e111ef003f2617205a0a0920bce334bfb66ddbbe82f59f0a5468"
     },
     {
       "id": "w71",
@@ -2566,7 +2986,13 @@
       "ar_plain": "شركة",
       "example_ar_plain": "تعمل شركتنا في تصدير معدات الإنتاج إلى الشرق الأوسط.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w71.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "a74901f4797847fae2ae3a7322313c3a5e6c89c915932fc7b6abfd43794e65c3",
+      "example_audio": "audio/examples/w71-example.mp3",
+      "example_audio_duration_ms": 5016.0,
+      "example_audio_sha256": "6fa48aef8b8960233a3719952b517dd3ac6638ec04a0b60f251266cb8fed4a54"
     },
     {
       "id": "w72",
@@ -2602,7 +3028,13 @@
       "ar_plain": "زبون",
       "example_ar_plain": "يرغب الزبون في زيارة المصنع قبل تقديم الطلب.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w72.mp3",
+      "word_audio_duration_ms": 1776.0,
+      "word_audio_sha256": "36bae147767b0f6f088d8cdd24636db6f18562559114f2dd55fdc7e43cb8da34",
+      "example_audio": "audio/examples/w72-example.mp3",
+      "example_audio_duration_ms": 4584.0,
+      "example_audio_sha256": "5392157851f89efc9b37cdda9c2e0f42a0c41c7dd9ff3f717118d7123a62f426"
     },
     {
       "id": "w73",
@@ -2638,7 +3070,13 @@
       "ar_plain": "سوق",
       "example_ar_plain": "نبحث عن شركاء جدد في أسواق شمال أفريقيا.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w73.mp3",
+      "word_audio_duration_ms": 1680.0,
+      "word_audio_sha256": "331f1006dea2f5d85aa4544849e769348cd13051a70d4f5d59e2c12639647cad",
+      "example_audio": "audio/examples/w73-example.mp3",
+      "example_audio_duration_ms": 4632.0,
+      "example_audio_sha256": "34ca279a93b60f2573c2a6cb572d53776a9606389cd2f3d0c379b8b26b034e6b"
     },
     {
       "id": "w74",
@@ -2674,7 +3112,13 @@
       "ar_plain": "آلة",
       "example_ar_plain": "تحتاج هذه الآلة إلى صيانة دورية كل شهر.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w74.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "b8f40934f7aab3219f323d63a15d43a2af42b1b472e661f61b6d9a9741c3e749",
+      "example_audio": "audio/examples/w74-example.mp3",
+      "example_audio_duration_ms": 4728.0,
+      "example_audio_sha256": "d072dc5bda2e70dafedf10d961f056dcbb2cb4c3e30e6affdc261c9b42ea4f70"
     },
     {
       "id": "w75",
@@ -2710,7 +3154,13 @@
       "ar_plain": "حجم",
       "example_ar_plain": "يرجى حساب حجم الشحنة بالأمتار المكعبة قبل الحجز.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w75.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "9bad42a758fa755b4c1670af694c144d3331c78f9dc50f374dd6a54863554bc0",
+      "example_audio": "audio/examples/w75-example.mp3",
+      "example_audio_duration_ms": 5064.0,
+      "example_audio_sha256": "9e81f32c96f54e7fa36a6c7f90312574dbc1f97a1d5c96805203cac2b0610687"
     },
     {
       "id": "w76",
@@ -2746,7 +3196,13 @@
       "ar_plain": "وزن",
       "example_ar_plain": "الوزن الصافي للآلة مذكور في ورقة المواصفات.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w76.mp3",
+      "word_audio_duration_ms": 1632.0,
+      "word_audio_sha256": "37441de70296b07b16e4ebf4f5157c7c2adb0d0d6c7c3ff543871992bbed7f1f",
+      "example_audio": "audio/examples/w76-example.mp3",
+      "example_audio_duration_ms": 4728.0,
+      "example_audio_sha256": "c180595bad0ec544c50b3fb3944680951163bb65c1a249bb847e3982e912dae1"
     },
     {
       "id": "w77",
@@ -2782,7 +3238,13 @@
       "ar_plain": "مادة",
       "example_ar_plain": "يجب التأكد من جودة المادة الخام قبل الإنتاج.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w77.mp3",
+      "word_audio_duration_ms": 1680.0,
+      "word_audio_sha256": "a35f9b7255255dc939f6804a6d6c7eb742a37c13858678b4207880288a6d447b",
+      "example_audio": "audio/examples/w77-example.mp3",
+      "example_audio_duration_ms": 4584.0,
+      "example_audio_sha256": "60e741f1c7f6e5563f47102ed642c83047ee326e6808f5fd0b25ed2dd8f35d47"
     },
     {
       "id": "w78",
@@ -2818,7 +3280,13 @@
       "ar_plain": "عنوان",
       "example_ar_plain": "أرسل لنا عنوان التسليم ورقم الهاتف.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w78.mp3",
+      "word_audio_duration_ms": 1824.0,
+      "word_audio_sha256": "29387dc9efb45d09917e352d0ef144cc2e878a8ae94b3b33417557ac172929e5",
+      "example_audio": "audio/examples/w78-example.mp3",
+      "example_audio_duration_ms": 3768.0,
+      "example_audio_sha256": "64349456c5d09d65ec16d86d1e67ab66ddad1b54ffeeb7478909e71fa3868298"
     },
     {
       "id": "w79",
@@ -2854,7 +3322,13 @@
       "ar_plain": "موعد",
       "example_ar_plain": "يمكننا تحديد موعد للاجتماع عبر مكالمة فيديو.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w79.mp3",
+      "word_audio_duration_ms": 1872.0,
+      "word_audio_sha256": "e1a5575109b66a5b1f143b1a3de12bce8c15dabc26888439bce348fdb40982ad",
+      "example_audio": "audio/examples/w79-example.mp3",
+      "example_audio_duration_ms": 4896.0,
+      "example_audio_sha256": "f866667aea298cfa6cafa1cc8860e6b8999be55b4e8e654b39d1d3465f80bacb"
     },
     {
       "id": "w80",
@@ -2890,7 +3364,13 @@
       "ar_plain": "مشتر",
       "example_ar_plain": "سيطلب المشتري عينات قبل تأكيد الطلب.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w80.mp3",
+      "word_audio_duration_ms": 1728.0,
+      "word_audio_sha256": "75ae0e9d9716e30e6270ada07065cae56b9bd635727330dca7139a9c441c6f0e",
+      "example_audio": "audio/examples/w80-example.mp3",
+      "example_audio_duration_ms": 4248.0,
+      "example_audio_sha256": "bba7d7a14a245309f1fa42b031ac74954d86f2eeef9f0a4d1a5171eae5bd800d"
     },
     {
       "id": "w81",
@@ -2926,7 +3406,13 @@
       "ar_plain": "فرن",
       "example_ar_plain": "يعمل الفرن بالغاز الطبيعي ويسخن المعدن بدرجة حرارة عالية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w81.mp3",
+      "word_audio_duration_ms": 1608.0,
+      "word_audio_sha256": "d3468e8b383e0349beb3f01c164b7b8ed51485c9a703ed5e2965903d61965dc7",
+      "example_audio": "audio/examples/w81-example.mp3",
+      "example_audio_duration_ms": 5808.0,
+      "example_audio_sha256": "9c3250bd7564e4c4067efcdbdec1e9dfcf2b85df05e3db8ea2aa848115902756"
     },
     {
       "id": "w82",
@@ -2962,7 +3448,13 @@
       "ar_plain": "رشاش",
       "example_ar_plain": "يثبت الرشاش على القالب لتبريد المنتج أثناء الإنتاج.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w82.mp3",
+      "word_audio_duration_ms": 1800.0,
+      "word_audio_sha256": "eed0ec237f365b8a477dfbe632fb94e66f5c54205875810af63234e328b8193c",
+      "example_audio": "audio/examples/w82-example.mp3",
+      "example_audio_duration_ms": 4896.0,
+      "example_audio_sha256": "9ff6ede5d3afd2535cf63c3cbfe41a3143c2a444846ae7ec973d89b4ee2698a9"
     },
     {
       "id": "w83",
@@ -2998,7 +3490,13 @@
       "ar_plain": "كفاءة",
       "example_ar_plain": "تؤدي المعدات الجديدة إلى تحسين كفاءة استهلاك الطاقة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w83.mp3",
+      "word_audio_duration_ms": 1728.0,
+      "word_audio_sha256": "2afb53deb9cb78165da11029de435b04ad14d595bd9e4d5582e52b634b5c0f2f",
+      "example_audio": "audio/examples/w83-example.mp3",
+      "example_audio_duration_ms": 5040.0,
+      "example_audio_sha256": "34a39af5d21f4d7e69bf927689109b75888f196ce694da0580edbb15cd78b70a"
     },
     {
       "id": "w84",
@@ -3034,7 +3532,13 @@
       "ar_plain": "تشغيل",
       "example_ar_plain": "يتم تدريب فريق الصيانة على تشغيل الآلة بأمان.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w84.mp3",
+      "word_audio_duration_ms": 1800.0,
+      "word_audio_sha256": "22579fbf156ead8f4bc55c82d789a02ed7039cf267acfec8b459afb45c7aeceb",
+      "example_audio": "audio/examples/w84-example.mp3",
+      "example_audio_duration_ms": 4896.0,
+      "example_audio_sha256": "a4bb466760fec63c0e2fe4f8e8d84c6b95e86166933aa7cc4e4abdabc283b55d"
     },
     {
       "id": "w85",
@@ -3070,7 +3574,13 @@
       "ar_plain": "استهلاك الطاقة",
       "example_ar_plain": "نحتاج إلى بيانات استهلاك الطاقة لكل آلة في الساعة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w85.mp3",
+      "word_audio_duration_ms": 2376.0,
+      "word_audio_sha256": "fafb95574f11b13c708d6c6b50eebcbb1163ac2984332e19de27f27ed75540b7",
+      "example_audio": "audio/examples/w85-example.mp3",
+      "example_audio_duration_ms": 4896.0,
+      "example_audio_sha256": "0a2d316ecfaf6e785f761348524e7a787a0ad292dc4ed7c1fe10c2014dbd75e9"
     },
     {
       "id": "w86",
@@ -3106,7 +3616,13 @@
       "ar_plain": "مورد",
       "example_ar_plain": "يتولى المورد توريد قطع الغيار وقطع الصيانة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w86.mp3",
+      "word_audio_duration_ms": 1800.0,
+      "word_audio_sha256": "52b4a5aa447cf9d1c964ddb23a7d390f651ef912db9fa4c57ddcdc7d4de9e5bd",
+      "example_audio": "audio/examples/w86-example.mp3",
+      "example_audio_duration_ms": 4512.0,
+      "example_audio_sha256": "aa99237b7cfe878e4c9470ef1463ffd022af7070f1ecf16f7dcc8027a55465e4"
     },
     {
       "id": "w87",
@@ -3142,7 +3658,13 @@
       "ar_plain": "وكيل",
       "example_ar_plain": "يمكن إبرام الاتفاق عن طريق الوكيل المحلي.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w87.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "e83cd07a9c4778bf841ce66dd8cc051267aa5a39ea791a5d968ffaf52f601f10",
+      "example_audio": "audio/examples/w87-example.mp3",
+      "example_audio_duration_ms": 4344.0,
+      "example_audio_sha256": "7ff23af5f43c1cc482616774dbc8f81ab6d61db14e95ae0ec31a258a900551f2"
     },
     {
       "id": "w88",
@@ -3178,7 +3700,13 @@
       "ar_plain": "عمولة",
       "example_ar_plain": "تدفع العمولة للوكيل بعد استلام الدفعة المتفق عليها.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w88.mp3",
+      "word_audio_duration_ms": 1752.0,
+      "word_audio_sha256": "23d6ce398bc8f33dbf8a960fccfd39cd1b91982d11a8fec609c1fb6d36a2a564",
+      "example_audio": "audio/examples/w88-example.mp3",
+      "example_audio_duration_ms": 5064.0,
+      "example_audio_sha256": "3cde8e76f8cd9fbfc4633dd22718b2ecbfa033c95e634e0c4620f074fe897146"
     },
     {
       "id": "w89",
@@ -3214,7 +3742,13 @@
       "ar_plain": "شهادة المنشأ",
       "example_ar_plain": "يجوز للمشتري طلب شهادة المنشأ مع مستندات الشحنة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w89.mp3",
+      "word_audio_duration_ms": 2352.0,
+      "word_audio_sha256": "f9a16b03ef2201193d1e7562b6cd74b259f7840d24be27f1ac32b854e2fcb5a7",
+      "example_audio": "audio/examples/w89-example.mp3",
+      "example_audio_duration_ms": 5136.0,
+      "example_audio_sha256": "0ddd258f8da651ac296cdd5c4ad088ddde9f2d3ec886cc05d81c7815b9880953"
     },
     {
       "id": "w90",
@@ -3250,7 +3784,13 @@
       "ar_plain": "تكلفة",
       "example_ar_plain": "تعتمد تكلفة الشحن على حجم البضاعة ووزنها.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w90.mp3",
+      "word_audio_duration_ms": 1728.0,
+      "word_audio_sha256": "d4e3c0869a4106da48bd7606a3efd0873361fd24bb86e6596f9e06f9fc90d8b1",
+      "example_audio": "audio/examples/w90-example.mp3",
+      "example_audio_duration_ms": 4536.0,
+      "example_audio_sha256": "c648ecc347a545dde88194d32b457165c7e2b17d5cf0a20cf072b71d3f15b245"
     },
     {
       "id": "w91",
@@ -3286,7 +3826,13 @@
       "ar_plain": "هامش الربح",
       "example_ar_plain": "يجب أن يترك السعر هامش ربح معقول بعد تكاليف الشحن.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w91.mp3",
+      "word_audio_duration_ms": 2184.0,
+      "word_audio_sha256": "651dd3082c45538950c52f9deb286b7f78b349f98cc3fdeb650bad6bdb8c11c2",
+      "example_audio": "audio/examples/w91-example.mp3",
+      "example_audio_duration_ms": 5232.0,
+      "example_audio_sha256": "73d88f73544d2aa2a4d9d7f506f15733b040e9293c1ee27c1d99a795337fa990"
     },
     {
       "id": "w92",
@@ -3322,7 +3868,13 @@
       "ar_plain": "بند العقد",
       "example_ar_plain": "راجع بند العقد المتعلق بضمان المعدات ومدة التسليم.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w92.mp3",
+      "word_audio_duration_ms": 2016.0,
+      "word_audio_sha256": "8537956ca4f58155535282c9eb891f8910c086afe0d88841fdc70e8c9dba5bbc",
+      "example_audio": "audio/examples/w92-example.mp3",
+      "example_audio_duration_ms": 5232.0,
+      "example_audio_sha256": "84c2ccf60bcca6d9f63ee56cd6863f8c49efa8628b12ae5190712da5aeaec3a0"
     },
     {
       "id": "w93",
@@ -3358,7 +3910,13 @@
       "ar_plain": "مطابقة",
       "example_ar_plain": "يجب أن تكون المنتجات مطابقة للمواصفات المطلوبة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w93.mp3",
+      "word_audio_duration_ms": 1896.0,
+      "word_audio_sha256": "dfe46c0978bdf946976197ea75957dbc6d2f9bb587b87532e10f6d36c6a25d82",
+      "example_audio": "audio/examples/w93-example.mp3",
+      "example_audio_duration_ms": 4992.0,
+      "example_audio_sha256": "26a99e4f18b3b7875d88bbb3b41e7c92bdfae9df900f352c44c4610e09d4a59d"
     },
     {
       "id": "w94",
@@ -3394,7 +3952,13 @@
       "ar_plain": "خام",
       "example_ar_plain": "تستخدم المصانع الألمنيوم الخام في إنتاج القطع المعدنية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w94.mp3",
+      "word_audio_duration_ms": 1584.0,
+      "word_audio_sha256": "dae534cb463f4dec5d40929c0bbc92c459b3b3efae03912640e6974a2cd158ea",
+      "example_audio": "audio/examples/w94-example.mp3",
+      "example_audio_duration_ms": 5208.0,
+      "example_audio_sha256": "27420f81b8e41a03c71a24681542f2ed0f673abad3d6576b5a9c5fee5fcd3098"
     },
     {
       "id": "w95",
@@ -3430,7 +3994,13 @@
       "ar_plain": "تصدير",
       "example_ar_plain": "يساعد التصدير إلى أسواق عربية على توسيع نطاق العمل.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w95.mp3",
+      "word_audio_duration_ms": 1800.0,
+      "word_audio_sha256": "8341596d25955f5a191acad6596f507c4e5694c1460c9b47e540d5c19f63a053",
+      "example_audio": "audio/examples/w95-example.mp3",
+      "example_audio_duration_ms": 5544.0,
+      "example_audio_sha256": "dbd61ec0eab6988e63cd8673f1f12c2aedd8e04e7f5efe507632529e56624434"
     },
     {
       "id": "w96",
@@ -3466,7 +4036,13 @@
       "ar_plain": "استيراد",
       "example_ar_plain": "يستورد المصنع بعض قطع الغيار من شركات خارجية.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w96.mp3",
+      "word_audio_duration_ms": 1992.0,
+      "word_audio_sha256": "3f984ac0e02eb4276b8af6f830703d34477a28a525cad5d4a40726decec605be",
+      "example_audio": "audio/examples/w96-example.mp3",
+      "example_audio_duration_ms": 4944.0,
+      "example_audio_sha256": "fc45d92fa5372c4ac923c6e55784e6373462a893ffd3e9db1972145d3346f912"
     },
     {
       "id": "w97",
@@ -3502,7 +4078,13 @@
       "ar_plain": "الشاحن",
       "example_ar_plain": "يذكر اسم الشاحن في بوليصة الشحن وبيانات المستندات.",
       "vocalization_status": "full",
-      "example_vocalization_status": "full"
+      "example_vocalization_status": "full",
+      "word_audio": "audio/words/w97.mp3",
+      "word_audio_duration_ms": 1944.0,
+      "word_audio_sha256": "2bf01e58c17a9fbb16dcc58b573b0da3ff73a86725dc0aa027eb4d4ee76bb44f",
+      "example_audio": "audio/examples/w97-example.mp3",
+      "example_audio_duration_ms": 5016.0,
+      "example_audio_sha256": "8b4a76be7e4de08cc8efc8bd8ccdd0dd4d69a5b569f576a553ba454cfa3d5983"
     },
     {
       "id": "w98",
@@ -3538,7 +4120,13 @@
       "ar_plain": "المرسل إليه",
       "example_ar_plain": "يجب أن يتطابق عنوان المرسل إليه مع مستندات الشحن.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w98.mp3",
+      "word_audio_duration_ms": 2184.0,
+      "word_audio_sha256": "a82e6839a78c90e5523a7cbbc96e142ea21fc9676a08710b5c54511539e16b87",
+      "example_audio": "audio/examples/w98-example.mp3",
+      "example_audio_duration_ms": 5160.0,
+      "example_audio_sha256": "0273b83be51507573f0235b7e9a80437bb9981635455e50494e574e36dca4324"
     },
     {
       "id": "w99",
@@ -3574,7 +4162,13 @@
       "ar_plain": "وكيل الشحن",
       "example_ar_plain": "يرتب وكيل الشحن الحجز والنقل وإعداد المستندات مع الجهات المختصة.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w99.mp3",
+      "word_audio_duration_ms": 2208.0,
+      "word_audio_sha256": "38a560dd0dfc9f72360b1d443c4fec7ac323101da615f55a0dd2783bf56ee8dc",
+      "example_audio": "audio/examples/w99-example.mp3",
+      "example_audio_duration_ms": 5976.0,
+      "example_audio_sha256": "21a74735bfe67396228c998765791b6909e8f6c09b43fb52569bbbba36921907"
     },
     {
       "id": "w100",
@@ -3610,7 +4204,13 @@
       "ar_plain": "المخلص الجمروكي",
       "example_ar_plain": "يتولى المخلص الجمركي إعداد البيان الجمركي وإجراءات التخليص للاستيراد.",
       "vocalization_status": "full",
-      "example_vocalization_status": "partial"
+      "example_vocalization_status": "partial",
+      "word_audio": "audio/words/w100.mp3",
+      "word_audio_duration_ms": 2688.0,
+      "word_audio_sha256": "6931be2ba5d4c935a5ad4e59fdc74cb88226ccaaa2781878d9fac483d86189fa",
+      "example_audio": "audio/examples/w100-example.mp3",
+      "example_audio_duration_ms": 6576.0,
+      "example_audio_sha256": "29a389e25cf121916f7ca950cdf957c4fbb5b5019d4c4f6ef6379205c17076fc"
     },
     {
       "id": "w101",
@@ -140019,5 +140619,5 @@
     ]
   },
   "updated_at": "2026-12-27T00:55:00+02:00",
-  "app_version": "14.2.1"
+  "app_version": "14.2.2"
 }
