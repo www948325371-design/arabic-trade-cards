@@ -153,7 +153,7 @@ button, select, input, textarea { font: inherit; }
   max-width: 480px;
   min-height: 0;
   margin: 0 auto;
-  padding: 10px 14px calc(96px + env(safe-area-inset-bottom));
+  padding: 10px 14px calc(128px + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
   overflow-y: auto;
@@ -757,7 +757,9 @@ button:disabled { cursor: default; opacity: .55; }
 .stats-panel[open] > .setting-row,
 .stats-panel[open] > .level-list,
 .stats-panel[open] > .update-meta { margin-bottom: 15px; }
-.stats-panel:last-child { margin-bottom: 72px; }
+.stats-panel:last-child { margin-bottom: 36px; }
+.view:last-child { padding-bottom: 24px; }
+#update-detail { max-height: 42vh; overflow-y: auto; overscroll-behavior: contain; }
 .setting-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; direction: ltr; }
 .setting-row label { flex: 1; min-width: 0; font-size: 13px; direction: ltr; text-align: left; font-weight: 700; white-space: nowrap; }
 .setting-row select { width: auto; min-width: 118px; flex: 0 0 auto; }
@@ -814,12 +816,14 @@ button:disabled { cursor: default; opacity: .55; }
   right: 10px;
   z-index: 30;
   display: flex;
-  background: var(--surface);
+  background: color-mix(in srgb, var(--surface) 96%, #ffffff);
   border: 1px solid var(--border);
   border-radius: 18px;
   padding: 6px;
   gap: 4px;
-  box-shadow: 0 4px 14px rgba(18, 55, 52, 0.12);
+  box-shadow: 0 8px 24px rgba(18, 55, 52, 0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 .bottom-nav button {
   flex: 1;
@@ -141461,10 +141465,22 @@ const TTS = {
           u.lang = ar.lang || u.lang;
         }
         let started = false;
+        let finished = false;
+        const finish = () => {
+          if (finished) return;
+          finished = true;
+          if (!started) {
+            const diagnostic = this.diagnose();
+            App.toast(diagnostic.ok
+              ? '已调用朗读，但没有检测到声音；请检查媒体音量、静音开关或浏览器语音设置'
+              : '当前设备缺少阿拉伯语语音包，可在系统语言与语音设置中安装');
+          }
+        };
         u.onstart = () => { started = true; };
         u.onerror = (e) => {
           const err = e && e.error ? e.error : 'unknown';
           if (err === 'canceled' || err === 'interrupted') return;
+          finished = true;
           this.lastDiagnostic = { ok: false, reason: `朗读失败：${err}` };
           if (err === 'language-unavailable' || err === 'voice-unavailable') {
             App.toast('当前设备缺少可用的阿拉伯语语音包');
@@ -141472,12 +141488,12 @@ const TTS = {
             App.toast(`朗读失败：${err}`);
           }
         };
-        u.onend = () => {
-          if (!started && !this.pickVoice(register)) {
-            App.toast('语音已结束但未发声，请检查系统阿拉伯语语音包或媒体音量');
-          }
-        };
+        u.onend = finish;
         speechSynthesis.speak(u);
+        // 部分移动浏览器会静默结束且不触发 onend；超时后给出可操作提示。
+        setTimeout(() => {
+          if (!started && !finished) finish();
+        }, 1800);
       } catch (e) {
         App.toast('朗读失败：' + (e && e.message ? e.message : '语音不可用'));
       }
@@ -141507,7 +141523,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.1.1',
+  APP_VERSION: '14.1.2',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -141746,6 +141762,13 @@ const Backup = {
     const json = JSON.parse(text);
     const words = Array.isArray(json) ? json : (Array.isArray(json.words) ? json.words : json.entries || []);
     const result = await this.mergeImportedWords(words);
+    if (Array.isArray(json.dictionaries)) {
+      const existing = new Map(((window.LEXICON_DATA && window.LEXICON_DATA.dictionaries) || []).map((d) => [String(d.id), d]));
+      json.dictionaries.forEach((d) => {
+        if (d && d.id) existing.set(String(d.id), Object.assign({}, existing.get(String(d.id)), d));
+      });
+      if (window.LEXICON_DATA) window.LEXICON_DATA.dictionaries = [...existing.values()];
+    }
     if (json.settings && typeof json.settings === 'object') {
       Settings.save(Object.assign({}, Settings.defaults, json.settings));
     }
@@ -142242,13 +142265,21 @@ const Dictionaries = {
   _bound: false,
 
   meta() {
-    const d = (window.LEXICON_DATA && window.LEXICON_DATA.dictionaries) || [];
-    // 若旧版没有 dictionaries 元数据，用词条反推一本默认词典
-    if (!d.length) {
-      const ids = [...new Set(App.words.map((w) => w.dictionary_id).filter(Boolean))];
-      return ids.map((id) => ({ id, name: id, description: '', language_pair: 'zh-ar' }));
-    }
-    return d;
+    const source = (window.LEXICON_DATA && window.LEXICON_DATA.dictionaries) || [];
+    const known = new Map(source.map((d) => [String(d.id), d]));
+    // 元数据缺失、导入词典未带元数据时，用词条反推并合并，避免词典入口消失。
+    const ids = [...new Set(App.words.map((w) => w.dictionary_id || 'zh-ar-classified').filter(Boolean))];
+    ids.forEach((id) => {
+      if (!known.has(id)) {
+        known.set(id, {
+          id,
+          name: id === 'zh-ar-classified' ? '汉语阿拉伯语常用词分类词典' : id,
+          description: '由本机词条自动识别。',
+          language_pair: 'zh-ar'
+        });
+      }
+    });
+    return [...known.values()];
   },
 
   wordsOf(dictId) {
@@ -142257,6 +142288,11 @@ const Dictionaries = {
 
   render() {
     this.bindOnce();
+    const metas = this.meta();
+    if (this.currentId && !metas.some((m) => m.id === this.currentId)) {
+      this.currentId = null;
+      this.page = 0;
+    }
     if (this.currentId) this.renderDetail();
     else this.renderGrid();
   },
