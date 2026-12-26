@@ -1,4 +1,4 @@
-const CACHE = 'arabic-trade-cards-v70';
+const CACHE = 'arabic-trade-cards-v71';
 const CORE = [
   './index.html',
   './lexicon.json',
@@ -6,6 +6,7 @@ const CORE = [
   './icon-192.png',
   './icon-512.png'
 ];
+const AUDIO_PREFIX = './audio/';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -41,6 +42,23 @@ self.addEventListener('fetch', (event) => {
           return res;
         })
         .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
+    );
+    return;
+  }
+
+  // 音频：首次在线获取并缓存，之后优先缓存，避免重复下载；离线仍可播放。
+  if (url.pathname.includes('/audio/') && /\.(mp3|m4a|aac|wav|ogg)$/i.test(url.pathname)) {
+    event.respondWith(
+      caches.match(req).then((cached) => {
+        if (cached) return cached;
+        return fetch(req).then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((cache) => cache.put(req, copy)).catch(() => {});
+          }
+          return res;
+        }).catch(() => caches.match(req));
+      })
     );
     return;
   }
