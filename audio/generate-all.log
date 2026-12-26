@@ -1,0 +1,5 @@
+词条：3994，待检查音频：7988
+音色：ar-SA-HamedNeural；单词语速：-5%；例句语速：+0%
+并发：4；强制覆盖：否
+完成：成功/已存在 7987，失败 1，失败清单：/home/user/Doubao/chats/38461975088847874/github-pages/audio/generation-failures.json
+ERROR audio/examples/w3524-example.mp3: edge-tts 生成失败：The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
