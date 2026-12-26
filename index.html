@@ -141502,7 +141502,20 @@ const TTS = {
     return arVoices.find((v) => lang(v).startsWith('ar-sa')) || arVoices[0];
   },
 
-  speak(rawText, rate, register) {
+  primeAudio() {
+    // iOS 独立窗口里，先建立音频会话，再让语音引擎发声。
+    try {
+      if (!this.audioContext) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) this.audioContext = new Ctx();
+      }
+      if (this.audioContext && this.audioContext.state === 'suspended') {
+        this.audioContext.resume().catch(() => {});
+      }
+    } catch (e) {}
+  },
+
+  speak(rawText, rate, register, options = {}) {
     const text = this.cleanText(rawText);
     if (!this.supported) {
       App.toast('当前浏览器不支持语音朗读');
@@ -141512,38 +141525,44 @@ const TTS = {
       App.toast('没有可朗读的阿语文本');
       return;
     }
+    this.primeAudio();
     this.refreshVoices();
     const doSpeak = (attempt = 0) => {
       try {
-        // 不先 cancel：部分手机会在 cancel 后立即吞掉紧接着的 speak。
+        // 只在队列确实存在时取消，避免 iOS 在 cancel 后吞掉紧接着的 utterance。
         if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(text);
-        u.lang = this.languageByRegister[register] || 'ar-SA';
+        const lang = this.languageByRegister[register] || 'ar-SA';
+        u.lang = lang;
         u.rate = Math.min(1.2, Math.max(0.5, Number(rate) || 0.9));
         u.pitch = 1;
         u.volume = 1;
         const ar = this.pickVoice(register);
-        if (ar) {
+        // iOS 上显式指定重复的 Majed 语音可能导致立即 onend 但无声；
+        // 首次尝试只给 lang，让系统自行选择。失败后再尝试显式 voice。
+        if (ar && attempt >= 1 && !options.forceLangOnly) {
           u.voice = ar;
-          u.lang = ar.lang || u.lang;
+          u.lang = ar.lang || lang;
         }
         let started = false;
         let finished = false;
         let watchdog = null;
-        this.lastUtterance = { text, lang: u.lang, voice: ar ? `${ar.name}｜${ar.lang}` : null, attempt };
+        this.lastUtterance = { text, lang: u.lang, voice: u.voice ? `${u.voice.name}｜${u.voice.lang}` : '系统自动选择', attempt };
         this.lastEvent = `调用 speak，尝试 ${attempt + 1}`;
         const finish = (reason) => {
           if (finished) return;
           finished = true;
           clearTimeout(watchdog);
           this.lastEvent = reason;
+          if (!started && attempt === 0 && !options.forceLangOnly) {
+            // 第一次没有真正开始，立刻用显式语音再试一次。
+            doSpeak(1);
+            return;
+          }
           if (!started) {
             const diagnostic = this.diagnose();
-            const voiceInfo = diagnostic.voices.length
-              ? diagnostic.voices.map((v) => `${v.name}(${v.lang})`).join('、')
-              : '无';
             App.toast(diagnostic.ok
-              ? `已调用但未出声：${reason}。语音：${voiceInfo}。点“语音诊断”查看详情`
+              ? `已触发但未出声：${reason}。点“语音诊断”查看详情`
               : '当前设备缺少阿拉伯语语音包，可在系统语言与语音设置中安装');
           }
         };
@@ -141563,7 +141582,7 @@ const TTS = {
           clearTimeout(watchdog);
           this.lastDiagnostic = { ok: false, reason: `朗读失败：${err}` };
           if ((err === 'language-unavailable' || err === 'voice-unavailable') && attempt < 2) {
-            setTimeout(() => doSpeak(attempt + 1), 350);
+            setTimeout(() => doSpeak(attempt + 1), 250);
             return;
           }
           if (err === 'language-unavailable' || err === 'voice-unavailable') {
@@ -141574,7 +141593,6 @@ const TTS = {
         };
         u.onend = () => finish('onend');
         speechSynthesis.speak(u);
-        // 某些安卓浏览器不触发 onstart；若仍未开始，短暂等待后恢复/重试。
         watchdog = setTimeout(() => {
           if (!started && !finished) {
             try {
@@ -141619,7 +141637,9 @@ const TTS = {
       App.toast(diagnostic.reason + '；请在系统设置安装阿拉伯语语音包');
       return;
     }
+    this.primeAudio();
     App.toast(`检测到 ${diagnostic.voices.length} 个阿语语音，正在测试`);
+    // 测试按钮本身就是用户手势，直接同步调用，避免异步等待导致 iOS 丢失激活状态。
     this.speak('بِسْمِ اللَّهِ', 0.85, 'MSA');
     setTimeout(() => {
       if (!this.lastEvent.includes('onstart')) this.showDiagnostic();
@@ -141645,7 +141665,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.1.6',
+  APP_VERSION: '14.1.7',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
