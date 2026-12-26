@@ -1086,6 +1086,7 @@ button:disabled { cursor: default; opacity: .55; }
         <div id="update-detail" class="update-detail" hidden></div>
         <div class="panel-actions">
           <button id="btn-check-update" class="btn-primary">检查更新</button>
+          <button id="btn-reload-app" class="btn-secondary" hidden>刷新应用</button>
           <button id="btn-lexicon-import" class="btn-secondary">导入词典文件</button>
         </div>
         <input type="file" id="lexicon-file" accept="application/json,.json" hidden>
@@ -141523,7 +141524,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.1.2',
+  APP_VERSION: '14.1.3',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -141661,6 +141662,9 @@ const Backup = {
       remoteUpdatedAt: null,
       remoteHash: null,
       localVersion: this.APP_VERSION,
+      appRemoteVersion: null,
+      appUpdateAvailable: false,
+      appUpdateError: null,
       localCount: local.length,
       remoteCount: 0,
       newCount: 0,
@@ -141688,6 +141692,36 @@ const Backup = {
       } finally { clearTimeout(timer); }
     };
 
+    const compareVersion = (a, b) => {
+      const pa = String(a || '0').replace(/^v/i, '').split(/[.-]/).map((x) => parseInt(x, 10) || 0);
+      const pb = String(b || '0').replace(/^v/i, '').split(/[.-]/).map((x) => parseInt(x, 10) || 0);
+      const n = Math.max(pa.length, pb.length);
+      for (let i = 0; i < n; i++) {
+        const x = pa[i] || 0;
+        const y = pb[i] || 0;
+        if (x !== y) return x > y ? 1 : -1;
+      }
+      return 0;
+    };
+
+    const checkAppVersion = async () => {
+      try {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 8000);
+        try {
+          const res = await fetch('./lexicon.json', { cache: 'no-store', signal: controller.signal });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = await res.json();
+          const remoteVersion = data.app_version || data.appVersion || null;
+          result.appRemoteVersion = remoteVersion;
+          result.appUpdateAvailable = Boolean(remoteVersion && compareVersion(remoteVersion, this.APP_VERSION) > 0);
+        } finally { clearTimeout(timer); }
+      } catch (e) {
+        result.appUpdateError = e.name === 'AbortError' ? '应用版本检查超时' : (e.message || String(e));
+      }
+    };
+
+    await checkAppVersion();
     try {
       if (endpoint) {
         try {
@@ -142650,6 +142684,24 @@ const Stats = {
       document.getElementById('import-file').click();
     });
     document.getElementById('btn-check-update').addEventListener('click', () => this.checkUpdate());
+    document.getElementById('btn-reload-app').addEventListener('click', async () => {
+      const button = document.getElementById('btn-reload-app');
+      button.disabled = true;
+      button.textContent = '正在刷新…';
+      try {
+        if ('serviceWorker' in navigator) {
+          const registrations = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(registrations.map((r) => r.update().catch(() => null)));
+        }
+        const cacheNames = await caches.keys();
+        await Promise.all(cacheNames.map((name) => caches.delete(name)));
+        location.reload();
+      } catch (e) {
+        button.disabled = false;
+        button.textContent = '刷新应用';
+        App.toast('刷新失败，请手动关闭页面后重新打开');
+      }
+    });
     document.getElementById('btn-lexicon-import').addEventListener('click', () => {
       document.getElementById('lexicon-file').click();
     });
@@ -142753,7 +142805,9 @@ const Stats = {
     const status = document.getElementById('update-status');
     const detail = document.getElementById('update-detail');
     const button = document.getElementById('btn-check-update');
+    const reloadButton = document.getElementById('btn-reload-app');
     button.disabled = true;
+    reloadButton.hidden = true;
     status.textContent = '正在核对本机词库与最新词库…';
     detail.hidden = true;
     detail.innerHTML = '';
@@ -142764,8 +142818,9 @@ const Stats = {
     };
     const rows = (obj) => Object.entries(obj || {}).filter(([, v]) => v !== null && v !== undefined && v !== '').map(([k, v]) => {
       const labels = {
-        source: '来源', remoteVersion: '远端版本', remoteUpdatedAt: '远端发布', remoteHash: '哈希',
-        localVersion: '应用版本', localCount: '本机词条', remoteCount: '远端词条', newCount: '新增候选',
+        source: '来源', remoteVersion: '词库版本', remoteUpdatedAt: '远端发布', remoteHash: '哈希',
+        localVersion: '本机应用', appRemoteVersion: '远端应用', appUpdateAvailable: '应用可更新',
+        appUpdateError: '应用检查失败', localCount: '本机词条', remoteCount: '远端词条', newCount: '新增候选',
         checkedAt: '检查时间', error: '失败原因', at: '同步时间', count: '同步数量', added: '新增',
         updated: '更新', migrated: '保留进度', snapshot: '回滚快照'
       };
@@ -142815,7 +142870,16 @@ const Stats = {
       if (check.error) {
         status.textContent += ` 注意：远程请求曾失败，本次使用${check.source === 'embedded' ? '内嵌' : '本机'}词库。`;
       }
+      if (check.appUpdateAvailable) {
+        status.textContent += ` 检测到应用新版本 ${check.appRemoteVersion}，点击下方“刷新应用”后生效。`;
+      } else if (check.appRemoteVersion) {
+        status.textContent += ` 应用已是最新（${check.appRemoteVersion}）。`;
+      }
       renderDetail(check, sync);
+      if (check.appUpdateAvailable) {
+        reloadButton.hidden = false;
+        reloadButton.textContent = `刷新到 ${check.appRemoteVersion}`;
+      }
     } catch (err) {
       console.error(err);
       status.textContent = '检查更新失败：' + err.message + '；离线时可先使用本机词库。';
