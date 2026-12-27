@@ -1,4 +1,4 @@
-const CACHE = 'arabic-trade-cards-v73';
+const CACHE = 'arabic-trade-cards-v74';
 const CORE = [
   './index.html',
   './lexicon.json',
@@ -46,20 +46,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 音频：首次在线获取并缓存，之后优先缓存，避免重复下载；离线仍可播放。
+  // 音频不写入 Cache Storage：全量音频约 128MB，持续缓存容易触发 iPhone 配额限制。
+  // 在线时直接播放；本机已下载的词库/进度不受影响。
   if (url.pathname.includes('/audio/') && /\.(mp3|m4a|aac|wav|ogg)$/i.test(url.pathname)) {
-    event.respondWith(
-      caches.match(req).then((cached) => {
-        if (cached) return cached;
-        return fetch(req).then((res) => {
-          if (res && res.ok) {
-            const copy = res.clone();
-            caches.open(CACHE).then((cache) => cache.put(req, copy)).catch(() => {});
-          }
-          return res;
-        }).catch(() => caches.match(req));
-      })
-    );
+    event.respondWith(fetch(req, { cache: 'no-store' }).catch(() => caches.match(req)));
     return;
   }
 

@@ -141377,7 +141377,15 @@ const Settings = {
     }
   },
 
-  save(s) { localStorage.setItem(this.KEY, JSON.stringify(s)); },
+  save(s) {
+    try {
+      localStorage.setItem(this.KEY, JSON.stringify(s));
+      return true;
+    } catch (e) {
+      console.warn('设置保存失败，可能是本地存储配额已满：', e);
+      return false;
+    }
+  },
 
   get() { return this.load(); },
 
@@ -141593,7 +141601,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.2.2',
+  APP_VERSION: '14.2.3',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -141824,7 +141832,11 @@ const Backup = {
       }
       throw new Error(result.error || '未配置可用的远程词库地址，且本地没有内嵌词库');
     } finally {
-      Settings.set({ lastLexiconCheck: result });
+      try {
+        Settings.set({ lastLexiconCheck: result });
+      } catch (saveErr) {
+        console.warn('检查结果写入设置失败，不影响本次词库检查：', saveErr);
+      }
     }
   },
 
@@ -141836,28 +141848,14 @@ const Backup = {
   },
 
   async createSyncSnapshot(reason = 'before-sync') {
-    try {
-      const data = await this.exportData();
-      data.snapshot_reason = reason;
-      data.snapshot_at = new Date().toISOString();
-      const key = `sync-snapshot-${Date.now()}`;
-      localStorage.setItem(key, JSON.stringify(data));
-      const keys = Object.keys(localStorage).filter((k) => k.startsWith('sync-snapshot-')).sort();
-      while (keys.length > 3) {
-        localStorage.removeItem(keys.shift());
-      }
-      return { key, count: data.words.length };
-    } catch (e) {
-      console.warn('同步前快照失败：', e);
-      return null;
-    }
+    // 不再把完整词库、对话和日志写入 localStorage。
+    // IndexedDB 的 replaceAll 本身在同一事务内完成 clear + put；失败时原数据会随事务回滚。
+    // 完整备份仍由用户手动导出为 JSON 文件，避免同步快照再次撑爆手机存储。
+    return null;
   },
 
   async restoreSnapshot(key) {
-    const raw = localStorage.getItem(key);
-    if (!raw) throw new Error('找不到同步前快照');
-    const data = JSON.parse(raw);
-    return this.importData(data);
+    throw new Error('已停用 localStorage 全量快照；请使用手动导出的备份文件恢复');
   },
 
   async importLexiconFile(file) {
@@ -141959,7 +141957,7 @@ const App = {
       return { added: entries.length, updated: 0, total: entries.length, firstRun: true };
     }
 
-    const snapshot = await Backup.createSyncSnapshot('before-ensure-lexicon');
+    const snapshot = null;
 
     const norm = (t) => App.normalizeText(t);
     // 进度索引：优先 id，其次 词典+归一化阿语（避免不同 id 但同词的进度丢失）
@@ -142003,10 +142001,7 @@ const App = {
       this.words = finalWords;
       return { added, updated, migrated, total: finalWords.length, firstRun: false, snapshot };
     } catch (err) {
-      if (snapshot) {
-        try { await Backup.restoreSnapshot(snapshot.key); }
-        catch (restoreErr) { console.error('启动词库回滚失败', restoreErr); }
-      }
+      console.error('词库写入失败，IndexedDB 事务应已回滚，保留原数据：', err);
       throw err;
     }
   },
@@ -142970,8 +142965,12 @@ const Stats = {
       }
     } catch (err) {
       console.error(err);
-      status.textContent = '检查更新失败：' + err.message + '；离线时可先使用本机词库。';
-      App.toast('检查更新失败：' + err.message);
+      const quota = /quota|storage|QuotaExceeded/i.test(err.message || '') || err.name === 'QuotaExceededError';
+      const message = quota
+        ? '浏览器本地存储已满，词库写入未完成；本机已有词库仍可使用。请先导出备份，再清理站点数据后重试。'
+        : '检查更新失败：' + err.message + '；离线时可先使用本机词库。';
+      status.textContent = message;
+      App.toast(message);
       renderDetail(Settings.get().lastLexiconCheck, null, err);
     } finally {
       button.disabled = false;

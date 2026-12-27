@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 LEXICON = ROOT / "lexicon.json"
 MANIFEST = ROOT / "audio" / "audio-manifest.json"
-APP_VERSION = "14.2.2"
+APP_VERSION = "14.2.3"
 
 
 def sha256(path: Path) -> str:
