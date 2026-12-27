@@ -863,6 +863,42 @@ button:disabled { cursor: default; opacity: .55; }
 }
 .toast.show { opacity: 1; }
 
+/* 商务深度 */
+.business-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; position: sticky; top: 0; z-index: 5; padding: 4px 0; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); }
+.business-tab { min-height: 38px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); color: var(--muted); font-size: 12.5px; font-weight: 800; }
+.business-tab.active { color: #fff; background: var(--primary); border-color: var(--primary); }
+.business-panel { display: flex; flex-direction: column; gap: 10px; }
+.business-panel.hidden { display: none; }
+.distinction-list, .root-list { display: flex; flex-direction: column; gap: 10px; }
+.distinction-card, .root-card, .analyzer-section { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.distinction-head, .root-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.distinction-title, .root-title { margin: 0; font-size: 15.5px; line-height: 1.45; }
+.distinction-domain, .root-domain { flex: 0 0 auto; font-size: 11px; font-weight: 800; color: var(--accent); background: var(--soft); border-radius: 999px; padding: 4px 8px; }
+.distinction-rows { display: flex; flex-direction: column; gap: 8px; }
+.distinction-row { border-top: 1px dashed var(--border); padding-top: 9px; display: grid; grid-template-columns: minmax(112px, 0.8fr) minmax(0, 1.2fr); gap: 8px 12px; }
+.distinction-word { font-size: 17px; font-weight: 900; direction: rtl; text-align: right; line-height: 1.6; }
+.distinction-word small { display: block; margin-top: 2px; font-size: 11.5px; color: var(--muted); font-weight: 700; direction: ltr; text-align: left; }
+.distinction-body { font-size: 13px; line-height: 1.65; color: var(--text); }
+.distinction-body b { color: var(--primary); }
+.example-line { margin-top: 5px; padding: 8px 10px; border-radius: 10px; background: var(--soft); direction: rtl; text-align: right; font-size: 13px; line-height: 1.7; }
+.root-words { display: flex; flex-wrap: wrap; gap: 7px; }
+.root-chip { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; padding: 6px 10px; font-size: 13px; font-weight: 800; direction: rtl; }
+.root-chip small { color: var(--muted); font-weight: 700; margin-inline-start: 5px; }
+.root-note { font-size: 13px; line-height: 1.7; color: var(--muted); }
+.analyzer-result { display: flex; flex-direction: column; gap: 10px; }
+.analyzer-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.analyzer-stat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px; text-align: center; }
+.analyzer-stat strong { display: block; font-size: 20px; color: var(--primary); }
+.analyzer-stat span { font-size: 11.5px; color: var(--muted); font-weight: 800; }
+.analyzer-tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.analyzer-tag { border-radius: 999px; padding: 5px 9px; font-size: 12px; font-weight: 800; background: var(--soft); color: var(--accent); }
+.analyzer-tag.risk { background: #fff1f0; color: #b42318; }
+.analyzer-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.analyzer-table th, .analyzer-table td { border-bottom: 1px solid var(--border); padding: 8px 6px; text-align: left; vertical-align: top; line-height: 1.55; }
+.analyzer-table th { color: var(--muted); font-size: 11.5px; }
+.analyzer-table td.ar { direction: rtl; text-align: right; font-weight: 800; }
+.analyzer-advice { font-size: 13px; line-height: 1.75; }
+
 @media (max-width: 380px) {
   .app-main { padding-inline: 11px; }
   .review-strip { gap: 8px; padding: 11px; }
@@ -1037,6 +1073,54 @@ button:disabled { cursor: default; opacity: .55; }
       </div>
     </section>
 
+    <!-- 商务深度页 -->
+    <section id="business" class="view">
+      <div class="dict-head">
+        <h2>商务深度</h2>
+        <p class="panel-hint">面向外贸谈判、合同、报价、物流与索赔：辨析近义表达，按词根扩展，并本地拆解客户原文。</p>
+      </div>
+
+      <div class="business-tabs" role="tablist" aria-label="商务深度模块">
+        <button class="business-tab active" data-business-tab="distinctions" type="button" role="tab">近义词辨析</button>
+        <button class="business-tab" data-business-tab="roots" type="button" role="tab">词根词族</button>
+        <button class="business-tab" data-business-tab="analyzer" type="button" role="tab">原文拆解</button>
+      </div>
+
+      <div id="business-distinctions" class="business-panel">
+        <div class="dict-toolbar">
+          <input id="distinction-search" dir="auto" type="search" placeholder="搜索中文、阿语、英文或业务场景" aria-label="搜索近义词辨析">
+          <select id="distinction-domain" aria-label="按业务领域筛选">
+            <option value="all">全部领域</option>
+          </select>
+        </div>
+        <div id="distinction-list" class="distinction-list"></div>
+      </div>
+
+      <div id="business-roots" class="business-panel hidden">
+        <div class="dict-toolbar">
+          <input id="root-search" dir="auto" type="search" placeholder="输入词根、阿语词或中文含义" aria-label="搜索词根词族">
+          <select id="root-domain" aria-label="按业务领域筛选">
+            <option value="all">全部领域</option>
+          </select>
+        </div>
+        <div id="root-summary" class="panel-hint"></div>
+        <div id="root-list" class="root-list"></div>
+      </div>
+
+      <div id="business-analyzer" class="business-panel hidden">
+        <div class="panel">
+          <label class="field-label" for="analyzer-input">粘贴客户阿语原文</label>
+          <textarea id="analyzer-input" dir="rtl" rows="7" placeholder="例如：نرجو تأجيل موعد التسليم بسبب تأخر وصول المواد الخام، مع احتفاظنا بحق المطالبة بالتعويض."></textarea>
+          <div class="panel-actions">
+            <button id="btn-analyze" class="btn-primary" type="button">本地拆解</button>
+            <button id="btn-analyze-clear" class="btn-secondary" type="button">清空</button>
+          </div>
+          <p class="panel-hint">当前为离线规则分析：识别业务术语、词根、动作意图、风险信号和可替换表达；不联网、不调用翻译接口。</p>
+        </div>
+        <div id="analyzer-result" class="analyzer-result" hidden></div>
+      </div>
+    </section>
+
     <!-- 统计页 -->
     <section id="stats" class="view">
       <div class="stat-grid">
@@ -1162,6 +1246,10 @@ button:disabled { cursor: default; opacity: .55; }
     <button data-href="#/cards" class="active">
       <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="12" height="14" rx="2"/><rect x="3" y="7" width="12" height="14" rx="2"/></svg>
       <span>词卡</span>
+    </button>
+    <button data-href="#/business">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M15 10h.01"/></svg>
+      <span>深度</span>
     </button>
     <button data-href="#/stats">
       <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V9M15 20v-3M20 20H4"/></svg>
@@ -141601,7 +141689,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.2.3',
+  APP_VERSION: '14.3.0',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -142026,6 +142114,7 @@ const App = {
     });
     if (target === 'cards') Cards.render();
     else if (target === 'dictionaries') Dictionaries.render();
+    else if (target === 'business') Business.render();
     else if (target === 'stats') Stats.render();
     else Chat.render();
   },
@@ -142070,6 +142159,429 @@ const App = {
 };
 
 window.App = App;
+
+/* business.js */
+const Business = {
+  distinctions: [
+    {
+      domain: '报价',
+      title: '报价、单价、总价与优惠',
+      rows: [
+        { ar: 'عرض السعر', en: 'price offer / quotation', zh: '报价单、报价行为；偏正式商务文件。', use: '适合邮件标题、PI 与报价有效期。', example: 'نرسل لكم عرض السعر النهائي خلال 24 ساعة.' },
+        { ar: 'عرض الأسعار', en: 'price list / quotation', zh: '价格表或报价清单；复数概念更常见。', use: '适合多型号、多规格的价格表。', example: 'يرجى مراجعة عرض الأسعار المرفق.' },
+        { ar: 'سعر الوحدة', en: 'unit price', zh: '单价，强调每一件/每一套的价格。', use: '报价表中与数量、折扣、币种并列。', example: 'سعر الوحدة شامل التغليف ولا يشمل الشحن.' },
+        { ar: 'السعر الإجمالي', en: 'total price', zh: '总价，通常是数量乘单价后的金额。', use: '不要与“总金额”的合同口径混用。', example: 'السعر الإجمالي للطلب هو 12,500 دولار.' },
+        { ar: 'خصم', en: 'discount', zh: '折扣、减让；可指数量折扣或谈判让利。', use: '明确折扣比例、适用数量和有效期。', example: 'يمكننا منح خصم 5% عند تجاوز الكمية المذكورة.' },
+        { ar: 'تخفيض', en: 'reduction / price cut', zh: '降价、下调；更强调价格被压低的结果。', use: '谈判中避免把“申请降价”写成无条件要求。', example: 'نأمل في تخفيض إضافي بسبب حجم الطلب.' }
+      ]
+    },
+    {
+      domain: '付款',
+      title: '付款方式、定金、尾款与账期',
+      rows: [
+        { ar: 'دفعة مقدمة', en: 'advance payment / deposit', zh: '预付款、定金；是否可退取决于合同条款。', use: 'PI 中应写清比例、到账时间和订单生效条件。', example: 'يبدأ الإنتاج بعد استلام دفعة مقدمة بنسبة 30%.' },
+        { ar: 'الدفعة الأخيرة', en: 'final payment / balance', zh: '尾款、最后一笔款；常指发货前或见单支付。', use: '与“尾款到账后放单”的风控条款配合。', example: 'يُدفع المبلغ المتبقي قبل إصدار وثائق الشحن.' },
+        { ar: 'اعتماد مستندي', en: 'letter of credit / L/C', zh: '信用证；强调银行信用和单据相符。', use: '必须核对交单期、有效期、装期和软条款。', example: 'نقبل الاعتماد المستندي القابل للإلغاء؟ لا، نفضل اعتمادًا غير قابل للإلغاء.' },
+        { ar: 'تحويل برقي', en: 'telegraphic transfer / T/T', zh: '电汇；外贸最常见的付款方式之一。', use: '写清费用承担、到账银行和水单确认。', example: 'يتم التحويل البرقي بالدولار الأمريكي إلى الحساب المرفق.' },
+        { ar: 'آجل', en: 'credit period / deferred payment', zh: '账期、延期付款；风险高于即期付款。', use: '必须明确天数、起算日、逾期利息和担保。', example: 'نطلب سداد المبلغ خلال 30 يومًا من تاريخ الفاتورة.' },
+        { ar: 'مستحق', en: 'due / payable', zh: '到期应付；可用于发票、汇票和账期。', use: '“مستحق الدفع”比单纯“يجب الدفع”更书面。', example: 'المبلغ المستحق قبل الشحن هو 70% من قيمة الطلب.' }
+      ]
+    },
+    {
+      domain: '交期',
+      title: '交期、生产周期、发货与延期',
+      rows: [
+        { ar: 'مدة التسليم', en: 'delivery time', zh: '交货期；可能指工厂交货、港交或到港，需写清贸易术语。', use: '不要只写“30 天”，要写起算点和交货地点。', example: 'مدة التسليم 35 يومًا بعد استلام الدفعة المقدمة وتأكيد العينات.' },
+        { ar: 'مهلة الإنتاج', en: 'lead time / production period', zh: '生产周期；从订单确认到可出货的时间。', use: '适合解释排产、备料、检验和包装所需时间。', example: 'مهلة الإنتاج تشمل التجميع والفحص النهائي والتغليف.' },
+        { ar: 'موعد الشحن', en: 'shipment date', zh: '装运日期、船期；不等于客户收到货的日期。', use: '与“预计到港日”分开写，避免承诺错误。', example: 'من المتوقع أن يكون موعد الشحن في نهاية الأسبوع القادم.' },
+        { ar: 'تأخير التسليم', en: 'delivery delay', zh: '交货延误；中性描述事实。', use: '通知客户时应同时给原因、影响和新计划。', example: 'نأسف لتأخير التسليم بسبب تأخر وصول المواد الخام.' },
+        { ar: 'تأجيل', en: 'postponement / deferral', zh: '推迟、延期；可指双方协商后的调整。', use: '若为客户原因，应保留书面确认和费用责任。', example: 'نرجو تأجيل موعد الشحن حتى استلام تأكيد التغليف النهائي.' },
+        { ar: 'مستعجل', en: 'urgent / expedited', zh: '紧急、加急；常伴随额外成本和排产风险。', use: '回复时应说明是否可插单、费用和新交期。', example: 'يمكننا محاولة التسليم المستعجل، لكن ذلك يتطلب تأكيد التكلفة الإضافية.' }
+      ]
+    },
+    {
+      domain: '索赔',
+      title: '质量异议、索赔、补偿与责任限制',
+      rows: [
+        { ar: 'مطالبة', en: 'claim', zh: '索赔、主张权利；可指质量、短装、延误等正式要求。', use: '索赔函应写明订单号、批次、证据、金额和期限。', example: 'يرجى تقديم المطالبة خلال 15 يومًا من استلام البضاعة.' },
+        { ar: 'شكوى', en: 'complaint', zh: '投诉；语气更偏客户不满，不一定构成法律索赔。', use: '先区分“投诉”与“正式索赔”，避免过早承认责任。', example: 'تلقينا شكوى بخصوص اثنتين من العينات، وسنراجعها بالصور والفيديو.' },
+        { ar: 'تعويض', en: 'compensation', zh: '赔偿、补偿；通常对应实际损失或约定责任。', use: '必须核对合同责任上限、免责事项和举证要求。', example: 'أي تعويض يجب أن يكون مدعومًا بفواتير وأدلة واضحة.' },
+        { ar: 'إرجاع', en: 'return', zh: '退货；可能涉及运费、检验、重新包装和残值。', use: '先确认是退货、换货、补货还是折价处理。', example: 'لا يمكن قبول الإرجاع قبل فحص المنتجات وتحديد سبب العيب.' },
+        { ar: 'استبدال', en: 'replacement', zh: '换货、替换；强调以合格产品替换问题产品。', use: '写清替换数量、运费承担、交期和旧品处理。', example: 'سنرسل وحدات بديلة بعد تأكيد العدد وسبب العيب.' },
+        { ar: 'مسؤولية', en: 'liability', zh: '责任；合同中常与“责任上限”“间接损失”一起出现。', use: '谈判时重点看是否排除间接损失、利润损失和第三方索赔。', example: 'تقتصر المسؤولية على قيمة البضاعة المعيبة ما لم ينص العقد على خلاف ذلك.' }
+      ]
+    },
+    {
+      domain: '物流',
+      title: '装运、清关、运费、提单与仓储',
+      rows: [
+        { ar: 'شحن', en: 'shipping / shipment', zh: '装运、运输；可作动作或货物批次。', use: '区分“已发货”“已装船”“已到港”，不要混用。', example: 'تم تسليم الشحنة إلى وكيل الشحن وسيتم إصدار بوليصة الشحن قريبًا.' },
+        { ar: 'بوليصة الشحن', en: 'bill of lading / B/L', zh: '提单；物权凭证和运输合同证明。', use: '核对收货人、通知方、唛头、件数、重量和运费条款。', example: 'يرجى مراجعة بوليصة الشحن قبل إصدار النسخة الأصلية.' },
+        { ar: 'تخليص جمركي', en: 'customs clearance', zh: '清关；涉及进口许可、关税、检验和单证。', use: '不要承诺“包清关”，除非明确包含当地税费和责任。', example: 'يتحمل المشتري رسوم التخليص الجمركي والضرائب المحلية وفق شروط التسليم.' },
+        { ar: 'رسوم الشحن', en: 'freight charges', zh: '运费；可分预付、到付、空运、海运和附加费。', use: '报价中写清贸易术语，避免目的港费用争议。', example: 'رسوم الشحن مدفوعة مسبقًا، بينما تُدفع رسوم الميناء في الوجهة.' },
+        { ar: 'تخزين', en: 'storage / warehousing', zh: '仓储；可能产生滞港、堆存和仓租费用。', use: '客户延迟提货时，应明确免费期和逾期费用。', example: 'تبدأ رسوم التخزين بعد انتهاء فترة التخزين المجانية.' },
+        { ar: 'تسليم', en: 'delivery', zh: '交付；在贸易术语中可能指货物风险转移点。', use: 'FOB、CIF、DDP 等术语决定风险、运费和清关责任。', example: 'يتم التسليم وفق شرط FOB، وتنتقل المخاطر عند تحميل البضاعة على السفينة.' }
+      ]
+    }
+  ],
+
+  roots: [
+    {
+      root: 'ع-ر-ض',
+      meaning: '展示、提出、报价；与“报价、展品、建议”相关。',
+      words: [
+        { ar: 'عرض', zh: '展示；报价；提议' },
+        { ar: 'عرض السعر', zh: '报价' },
+        { ar: 'معرض', zh: '展览会；展厅' },
+        { ar: 'عارض', zh: '参展商；展示者' },
+        { ar: 'معروض', zh: '已展示的；展品' },
+        { ar: 'استعراض', zh: '审阅；展示；回顾' }
+      ],
+      note: '外贸场景中，عرض 既可指“报价”，也可指“展会展示”。看到 معرض 优先判断为展会或展厅。'
+    },
+    {
+      root: 'س-ع-ر',
+      meaning: '价格、费率、定价；与单价、报价、汇率相关。',
+      words: [
+        { ar: 'سعر', zh: '价格；单价' },
+        { ar: 'أسعار', zh: '价格（复数）' },
+        { ar: 'تسعير', zh: '定价；报价核算' },
+        { ar: 'مسعر', zh: '已定价的；报价单' },
+        { ar: 'سعر الصرف', zh: '汇率' },
+        { ar: 'سعر الوحدة', zh: '单价' }
+      ],
+      note: 'تسعير 是“定价/核价”动作，不只是报一个数字；谈判前要确认成本、利润、退税、运费和汇率假设。'
+    },
+    {
+      root: 'د-ف-ع',
+      meaning: '支付、付款、推进；与定金、尾款、电汇相关。',
+      words: [
+        { ar: 'دفع', zh: '支付；付款' },
+        { ar: 'دفعة', zh: '一笔款；批次' },
+        { ar: 'دفعة مقدمة', zh: '预付款/定金' },
+        { ar: 'الدفعة الأخيرة', zh: '尾款' },
+        { ar: 'مدفوع', zh: '已支付的' },
+        { ar: 'دفع مسبق', zh: '预付' }
+      ],
+      note: 'دفعة 同时可表示“一批货”，所以要结合 دفعة مقدمة、دفعة الشحن 等组合判断。'
+    },
+    {
+      root: 'ش-ح-ن',
+      meaning: '装载、运输、发货；与船期、提单、运费相关。',
+      words: [
+        { ar: 'شحن', zh: '装运；运输；运费' },
+        { ar: 'شحنة', zh: '货物批次；装运货物' },
+        { ar: 'شاحن', zh: '发货人；充电器' },
+        { ar: 'مشحون', zh: '已装运的；已充电的' },
+        { ar: 'بوليصة الشحن', zh: '提单' },
+        { ar: 'موعد الشحن', zh: '装运日期' }
+      ],
+      note: '在灯具外贸里，شاحن 还可能是“充电器”；合同语境中通常是发货人，需看上下文。'
+    },
+    {
+      root: 'ت-س-ل-م',
+      meaning: '接收、交付、移交；与交货、签收、风险转移相关。',
+      words: [
+        { ar: 'تسليم', zh: '交付；交货；签收' },
+        { ar: 'تسلم', zh: '收到；接管' },
+        { ar: 'مستلم', zh: '收货人；接收方' },
+        { ar: 'تسليم البضاعة', zh: '交货' },
+        { ar: 'إيصال التسليم', zh: '交货凭证/签收单' },
+        { ar: 'موعد التسليم', zh: '交货期' }
+      ],
+      note: 'تسليم 是“交付”，تسلم 是“收到”。客户说“已收到”时，要确认是收到货物、文件还是款项。'
+    },
+    {
+      root: 'ت-أ-خ-ر',
+      meaning: '延迟、落后、逾期；与交期、付款、清关相关。',
+      words: [
+        { ar: 'تأخير', zh: '延迟；延误' },
+        { ar: 'متأخر', zh: '迟到的；逾期的' },
+        { ar: 'تأخر التسليم', zh: '交货延误' },
+        { ar: 'تأخر الدفع', zh: '付款延迟' },
+        { ar: 'تأجيل', zh: '推迟；延期' },
+        { ar: 'مهلة', zh: '期限；宽限期' }
+      ],
+      note: 'تأخير 多为事实性延误，تأجيل 是主动推迟。若客户要求延期，应同时确认新日期、费用和责任。'
+    },
+    {
+      root: 'م-ط-ل-ب',
+      meaning: '要求、请求、索赔；与订单、投诉、赔偿相关。',
+      words: [
+        { ar: 'مطلب', zh: '要求；诉求' },
+        { ar: 'مطالبة', zh: '索赔；主张权利' },
+        { ar: 'مطالب', zh: '要求的；索赔方' },
+        { ar: 'طلب', zh: '订单；请求' },
+        { ar: 'طالب', zh: '要求者；申请人' },
+        { ar: 'طلب شراء', zh: '采购订单' }
+      ],
+      note: 'طلب 常指订单或请求，مطالبة 更偏正式索赔。回复时要区分“客户希望”与“合同权利主张”。'
+    },
+    {
+      root: 'ض-م-ن',
+      meaning: '保证、担保、保修；与质量、售后、违约责任相关。',
+      words: [
+        { ar: 'ضمان', zh: '保证；保修；担保' },
+        { ar: 'مضمون', zh: '有保证的；内容确定的' },
+        { ar: 'ضمان الجودة', zh: '质量保证' },
+        { ar: 'فترة الضمان', zh: '保修期' },
+        { ar: 'ضمان الأداء', zh: '履约保证' },
+        { ar: 'كفالة', zh: '担保；保证' }
+      ],
+      note: 'ضمان 既可能是产品保修，也可能是履约担保。合同中要写清保修范围、期限、除外责任和索赔流程。'
+    },
+    {
+      root: 'ج-م-ر-ك',
+      meaning: '海关、关税、清关；与进口许可和税费相关。',
+      words: [
+        { ar: 'جمارك', zh: '海关' },
+        { ar: 'جمركي', zh: '海关的；关税的' },
+        { ar: 'تخليص جمركي', zh: '清关' },
+        { ar: 'رسوم جمركية', zh: '关税' },
+        { ar: 'إعفاء جمركي', zh: '关税豁免' },
+        { ar: 'بيان جمركي', zh: '报关单' }
+      ],
+      note: '清关不只是“报关”，还可能涉及认证、检验、许可证、关税和目的港费用，不能笼统承诺。'
+    },
+    {
+      root: 'ع-ق-د',
+      meaning: '合同、约定、绑定；与条款、违约、有效期相关。',
+      words: [
+        { ar: 'عقد', zh: '合同；协议；签订' },
+        { ar: 'تعاقد', zh: '签约；订立合同' },
+        { ar: 'تعاقدي', zh: '合同的；契约的' },
+        { ar: 'شروط العقد', zh: '合同条款' },
+        { ar: 'إنهاء العقد', zh: '终止合同' },
+        { ar: 'خرق العقد', zh: '违约' }
+      ],
+      note: 'عقد 作名词是合同，作动词是“签订/缔结”。看到“خرق العقد”要立即进入违约责任和证据核对。'
+    }
+  ],
+
+  analyzerTerms: [
+    { pattern: /عرض السعر|عرض الأسعار|سعر الوحدة|السعر الإجمالي|خصم|تخفيض|تسعير|سعر الصرف/, label: '报价/价格', category: '报价' },
+    { pattern: /دفعة مقدمة|الدفعة الأخيرة|تحويل برقي|اعتماد مستندي|آجل|مستحق|دفع|سداد/, label: '付款/账期', category: '付款' },
+    { pattern: /مدة التسليم|مهلة الإنتاج|موعد الشحن|تأخير|تأجيل|مستعجل|تسليم|شحن/, label: '交期/物流', category: '交期物流' },
+    { pattern: /مطالبة|شكوى|تعويض|إرجاع|استبدال|مسؤولية|ضمان|عيب|تلف|نقص/, label: '索赔/质量', category: '索赔售后' },
+    { pattern: /جمارك|تخليص|بوليصة|رسوم الشحن|تخزين|ميناء|حاوية/, label: '清关/运输', category: '物流清关' },
+    { pattern: /عقد|شروط|اتفاق|التزام|خرق|إنهاء|تعديل|إلغاء|قانون|محكمة/, label: '合同/法律', category: '合同条款' }
+  ],
+
+  riskPatterns: [
+    { pattern: /مطالبة|تعويض|مسؤولية|خرق|إلغاء|إنهاء|غرامة|عقوبة|محكمة|تحكيم/, level: '高', label: '法律责任或索赔信号', advice: '先固定合同条款、订单确认、邮件、验货报告和物流凭证；不要在未核实责任前承认赔偿。' },
+    { pattern: /تأخير|تأجيل|متأخر|عدم التزام|لم يتم|لم يصل|نقص|تلف|عيب/, level: '中', label: '履约异常信号', advice: '要求客户提供批次号、数量、照片/视频、包装状态和时间线；同时给出新的可执行计划。' },
+    { pattern: /آجل|بعد الاستلام|عند وصول|بدون دفعة|تأجيل الدفع|الدفع لاحق/, level: '中', label: '付款条件变化', advice: '核对账期起算日、逾期利息、担保方式、放单条件和客户信用额度；必要时要求预付款或信用证。' },
+    { pattern: /جمارك|رسوم|ضريبة|تخليص|تصريح|شهادة/, level: '中', label: '目的国合规/费用', advice: '确认进口许可、认证、关税、清关代理和目的港费用由谁承担，避免把 DDP 与 DAP/FOB 混写。' }
+  ],
+
+  intentPatterns: [
+    { pattern: /نرجو|يرجى|من فضلك|نطلب|نأمل|نريد|هل يمكن|إمكانية/, label: '请求/协商' },
+    { pattern: /نؤكد|نقر|نوافق|موافقة|تأكيد|تم الاتفاق/, label: '确认/承诺' },
+    { pattern: /نرفض|لا يمكن|غير مقبول|غير ممكن|لن نستطيع/, label: '拒绝/限制' },
+    { pattern: /نعتذر|آسف|للأسف|نأسف/, label: '致歉/解释' },
+    { pattern: /مطالبة|نطالب|تعويض|استبدال|إرجاع/, label: '主张权利' },
+    { pattern: /استفسار|هل|ما هو|متى|كم|كيف|أين/, label: '询问信息' }
+  ],
+
+  render() {
+    this.bindOnce();
+    this.fillFilters();
+    this.renderDistinctions();
+    this.renderRoots();
+  },
+
+  bindOnce() {
+    if (this._bound) return;
+    this._bound = true;
+    document.querySelectorAll('.business-tab').forEach((tab) => {
+      tab.addEventListener('click', () => this.switchTab(tab.dataset.businessTab));
+    });
+    document.getElementById('distinction-search').addEventListener('input', () => this.renderDistinctions());
+    document.getElementById('distinction-domain').addEventListener('change', () => this.renderDistinctions());
+    document.getElementById('root-search').addEventListener('input', () => this.renderRoots());
+    document.getElementById('root-domain').addEventListener('change', () => this.renderRoots());
+    document.getElementById('btn-analyze').addEventListener('click', () => this.analyze());
+    document.getElementById('btn-analyze-clear').addEventListener('click', () => {
+      document.getElementById('analyzer-input').value = '';
+      document.getElementById('analyzer-result').hidden = true;
+      document.getElementById('analyzer-result').innerHTML = '';
+    });
+  },
+
+  switchTab(name) {
+    document.querySelectorAll('.business-tab').forEach((tab) => tab.classList.toggle('active', tab.dataset.businessTab === name));
+    document.querySelectorAll('.business-panel').forEach((panel) => panel.classList.toggle('hidden', panel.id !== `business-${name}`));
+  },
+
+  fillFilters() {
+    const domains = ['报价', '付款', '交期', '索赔', '物流'];
+    const dSel = document.getElementById('distinction-domain');
+    const rSel = document.getElementById('root-domain');
+    if (dSel.options.length <= 1) domains.forEach((d) => dSel.add(new Option(d, d)));
+    if (rSel.options.length <= 1) ['报价', '付款', '交期', '索赔', '物流', '合同', '通用'].forEach((d) => rSel.add(new Option(d, d)));
+  },
+
+  norm(text) {
+    return App.normalizeText(text);
+  },
+
+  renderDistinctions() {
+    const q = this.norm(document.getElementById('distinction-search').value);
+    const domain = document.getElementById('distinction-domain').value;
+    const list = document.getElementById('distinction-list');
+    const items = this.distinctions.filter((group) => {
+      if (domain !== 'all' && group.domain !== domain) return false;
+      if (!q) return true;
+      const hay = this.norm(JSON.stringify(group));
+      return hay.includes(q);
+    });
+    if (!items.length) {
+      list.innerHTML = `<div class="empty-hint"><p>没有匹配的辨析项。</p></div>`;
+      return;
+    }
+    list.innerHTML = items.map((group) => `
+      <article class="distinction-card">
+        <div class="distinction-head">
+          <h3 class="distinction-title">${App.esc(group.title)}</h3>
+          <span class="distinction-domain">${App.esc(group.domain)}</span>
+        </div>
+        <div class="distinction-rows">
+          ${group.rows.map((row) => `
+            <div class="distinction-row">
+              <div class="distinction-word">${App.esc(row.ar)}<small>${App.esc(row.en)}</small></div>
+              <div class="distinction-body">
+                <b>区别：</b>${App.esc(row.zh)}<br>
+                <b>用法：</b>${App.esc(row.use)}
+                <div class="example-line">${App.esc(row.example)}</div>
+              </div>
+            </div>`).join('')}
+        </div>
+      </article>`).join('');
+  },
+
+  renderRoots() {
+    const q = this.norm(document.getElementById('root-search').value);
+    const domain = document.getElementById('root-domain').value;
+    const list = document.getElementById('root-list');
+    const summary = document.getElementById('root-summary');
+    const items = this.roots.filter((root) => {
+      if (domain !== 'all' && !this.rootMatchesDomain(root, domain)) return false;
+      if (!q) return true;
+      return this.norm(JSON.stringify(root)).includes(q);
+    });
+    summary.textContent = `共 ${items.length} 个词根族；点击词族可快速建立“词根—词义—外贸场景”的记忆网络。`;
+    if (!items.length) {
+      list.innerHTML = `<div class="empty-hint"><p>没有匹配的词根。</p></div>`;
+      return;
+    }
+    list.innerHTML = items.map((root) => `
+      <article class="root-card">
+        <div class="root-head">
+          <h3 class="root-title">${App.esc(root.root)} <span style="font-size:12px;color:var(--muted);font-weight:700">${App.esc(root.meaning)}</span></h3>
+          <span class="root-domain">词族</span>
+        </div>
+        <div class="root-words">
+          ${root.words.map((w) => `<span class="root-chip">${App.esc(w.ar)}<small>${App.esc(w.zh)}</small></span>`).join('')}
+        </div>
+        <p class="root-note">${App.esc(root.note)}</p>
+      </article>`).join('');
+  },
+
+  rootMatchesDomain(root, domain) {
+    const text = JSON.stringify(root);
+    const map = {
+      '报价': ['عرض', 'سعر', 'تسعير', 'خصم'],
+      '付款': ['دفع', 'سداد', 'آجل', 'مستحق'],
+      '交期': ['تسليم', 'تأخير', 'تأجيل', 'مهلة'],
+      '索赔': ['مطالبة', 'ضمان', 'تعويض', 'إرجاع', 'استبدال'],
+      '物流': ['شحن', 'جمارك', 'بوليصة', 'تخزين'],
+      '合同': ['عقد', 'التزام', 'خرق', 'إنهاء'],
+      '通用': []
+    };
+    const keys = map[domain] || [];
+    return !keys.length || keys.some((k) => this.norm(text).includes(this.norm(k)));
+  },
+
+  analyze() {
+    const input = document.getElementById('analyzer-input');
+    const result = document.getElementById('analyzer-result');
+    const raw = input.value.trim();
+    if (!raw) {
+      App.toast('请先粘贴客户原文');
+      return;
+    }
+    const text = this.norm(raw);
+    const terms = this.analyzerTerms.filter((item) => item.pattern.test(text));
+    const risks = this.riskPatterns.filter((item) => item.pattern.test(text));
+    const intents = this.intentPatterns.filter((item) => item.pattern.test(text));
+    const tokens = this.extractTokens(raw);
+    const keyTokens = tokens.filter((t) => this.isBusinessToken(t, text)).slice(0, 18);
+    const advice = this.buildAdvice(terms, risks, intents);
+
+    result.hidden = false;
+    result.innerHTML = `
+      <div class="analyzer-summary">
+        <div class="analyzer-stat"><strong>${terms.length}</strong><span>业务术语</span></div>
+        <div class="analyzer-stat"><strong>${risks.length}</strong><span>风险信号</span></div>
+        <div class="analyzer-stat"><strong>${intents.length}</strong><span>表达意图</span></div>
+      </div>
+      <section class="analyzer-section">
+        <h3 class="root-title">意图判断</h3>
+        <div class="analyzer-tag-row">${intents.length ? intents.map((i) => `<span class="analyzer-tag">${App.esc(i.label)}</span>`).join('') : '<span class="analyzer-tag">未识别到明确意图</span>'}</div>
+      </section>
+      <section class="analyzer-section">
+        <h3 class="root-title">业务术语</h3>
+        ${terms.length ? `<div class="analyzer-tag-row">${terms.map((t) => `<span class="analyzer-tag">${App.esc(t.label)}</span>`).join('')}</div>` : '<p class="root-note">未匹配到内置商务术语，可补充客户原文中的专业词。</p>'}
+      </section>
+      <section class="analyzer-section">
+        <h3 class="root-title">风险与处理建议</h3>
+        ${risks.length ? risks.map((r) => `<div><span class="analyzer-tag risk">${App.esc(r.level)}风险 · ${App.esc(r.label)}</span><p class="analyzer-advice">${App.esc(r.advice)}</p></div>`).join('') : '<p class="root-note">未发现明显高风险词，但仍需结合合同、订单、付款和交货条款判断。</p>'}
+      </section>
+      <section class="analyzer-section">
+        <h3 class="root-title">关键词候选</h3>
+        <div class="root-words">${keyTokens.length ? keyTokens.map((t) => `<span class="root-chip">${App.esc(t)}</span>`).join('') : '<span class="root-note">未提取到足够关键词。</span>'}</div>
+      </section>
+      <section class="analyzer-section">
+        <h3 class="root-title">建议回复结构</h3>
+        <p class="analyzer-advice">${App.esc(advice)}</p>
+      </section>
+      <section class="analyzer-section">
+        <h3 class="root-title">原文词项（前 30 个）</h3>
+        <div style="overflow-x:auto"><table class="analyzer-table"><thead><tr><th>阿语词项</th><th>出现次数</th></tr></thead><tbody>${this.tokenCounts(raw).slice(0, 30).map(([w, c]) => `<tr><td class="ar">${App.esc(w)}</td><td>${c}</td></tr>`).join('')}</tbody></table></div>
+      </section>`;
+  },
+
+  extractTokens(raw) {
+    return String(raw).match(/[؀-ۿ]+/g) || [];
+  },
+
+  tokenCounts(raw) {
+    const stop = new Set(['من','في','على','إلى','عن','مع','هذا','هذه','ذلك','تلك','التي','الذي','الذين','نحن','أنتم','هم','هو','هي','كان','يكون','قد','لقد','سوف','سيتم','تم','كما','أي','أو','و','ثم','لأن','إذا','عند','بعد','قبل','خلال','بين','حتى','مثل','غير','كل','بعض','نرجو','يرجى','نطلب','نأمل']);
+    const map = new Map();
+    this.extractTokens(raw).forEach((word) => {
+      const clean = word.replace(/^[ال]+/, '');
+      if (clean.length < 2 || stop.has(word) || stop.has(clean)) return;
+      map.set(word, (map.get(word) || 0) + 1);
+    });
+    return [...map.entries()].sort((a, b) => b[1] - a[1]);
+  },
+
+  isBusinessToken(token, normalized) {
+    return this.analyzerTerms.some((item) => item.pattern.test(normalized)) || this.riskPatterns.some((item) => item.pattern.test(normalized));
+  },
+
+  buildAdvice(terms, risks, intents) {
+    const parts = [];
+    if (intents.some((i) => i.label.includes('请求'))) parts.push('先确认客户诉求、截止时间和是否需要书面回复。');
+    if (terms.some((t) => t.category === '报价')) parts.push('报价回复中写清单价、数量、币种、贸易术语、有效期、付款方式和交期起算点。');
+    if (terms.some((t) => t.category === '付款')) parts.push('涉及付款变化时，不要只口头同意；应确认比例、账期起算日、逾期责任、放单条件和担保。');
+    if (terms.some((t) => t.category === '交期物流')) parts.push('交期异常要给出原因、新日期、影响范围、补救措施和费用承担，避免只说“尽快”。');
+    if (terms.some((t) => t.category === '索赔售后')) parts.push('质量或索赔问题先要求批次号、数量、照片视频、包装与物流证据，再判断责任和处理方式。');
+    if (risks.some((r) => r.level === '高')) parts.push('存在法律责任信号时，应保留全部书面证据并核对合同责任上限、异议期限、适用法律和争议解决条款。');
+    if (!parts.length) parts.push('先提炼客户的核心诉求、时间节点、金额/数量和责任边界，再给出可执行的书面回复。');
+    return parts.join(' ');
+  }
+};
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('https')) {
   window.addEventListener('load', () => {
