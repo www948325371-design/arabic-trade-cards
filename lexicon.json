@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "dictionaries": [
     {
       "id": "zh-ar-classified",
@@ -62328,23 +62328,24 @@
     },
     {
       "id": "w1446",
-      "ar": "آلة动力",
+      "ar": "آلة القدرة",
       "translit": "alat quwa",
       "root": "ق-و-ة",
       "pos": "名词短语",
       "gender": "fem",
       "plural": "—",
-      "meaning_zh": "动力机器",
+      "meaning_zh": "动力机；动力装置",
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
-        "قوة"
+        "القدرة",
+        "توليد الطاقة"
       ],
-      "example_ar": "تُستخدم الآلة لتوليد القوة.",
-      "example_zh": "动力机器。",
+      "example_ar": "تُستخدم آلة القدرة لتوليد الطاقة.",
+      "example_zh": "动力机用于产生动力。",
       "level": "C1",
       "scene": "工业",
-      "note": "原书阿语为图片，按中文词目补标准语；电气术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；“动力机器”可指动力机或动力装置，阿语采用更常用的 آلة القدرة。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -62356,16 +62357,16 @@
         "grade": null
       },
       "dictionary_id": "zh-ar-classified",
-      "ar_plain": "آلة动力",
-      "example_ar_plain": "تستخدم الآلة لتوليد القوة.",
+      "ar_plain": "آلة القدرة",
+      "example_ar_plain": "تستخدم آلة القدرة لتوليد الطاقة.",
       "vocalization_status": "partial",
       "example_vocalization_status": "full",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 1608.0,
-      "word_audio_sha256": "b8f40934f7aab3219f323d63a15d43a2af42b1b472e661f61b6d9a9741c3e749",
+      "word_audio_duration_ms": 2040,
+      "word_audio_sha256": "325ed3f64788812b97408a656e9828184fae966b67f27098b70a7daba01b86b1",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 3216.0,
-      "example_audio_sha256": "051f0b2e396f91e3f7782742fa0c21ad7127805c36efa937ac1f3f7f713187b2",
+      "example_audio_duration_ms": 3816,
+      "example_audio_sha256": "74a60850507087e917952833b3a4e4fe4f3ad5d279d3b3551e261930e31dc5c9",
       "word_audio": "audio/words/w1446.mp3",
       "example_audio": "audio/examples/w1446-example.mp3"
     },
@@ -64705,11 +64706,11 @@
       "collocations": [
         "ميزون"
       ],
-      "example_ar": "ال介子 جسيم دون ذري.",
-      "example_zh": "介子。",
+      "example_ar": "الميزون جسيم دون ذري.",
+      "example_zh": "介子是一种亚原子粒子。",
       "level": "C2",
       "scene": "工业",
-      "note": "原书阿语为图片，按中文词目补标准语；电气术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；介子为 ميزون，例句中的中文残留已清理。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -64722,15 +64723,15 @@
       },
       "dictionary_id": "zh-ar-classified",
       "ar_plain": "ميزون",
-      "example_ar_plain": "ال介子 جسيم دون ذري.",
+      "example_ar_plain": "الميزون جسيم دون ذري.",
       "vocalization_status": "partial",
       "example_vocalization_status": "partial",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 1776.0,
+      "word_audio_duration_ms": 1776,
       "word_audio_sha256": "762e9dcd3f01957ddc3f34e1fe4c554a37702154b4fdf2328a8d69519d8c325d",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2448.0,
-      "example_audio_sha256": "3368f7a5e70d2533bd25d63d09ced75dd3bc28b5c68e5cb93fbd774f03aa3526",
+      "example_audio_duration_ms": 2616,
+      "example_audio_sha256": "129874df40daea46e3a1b4ac72d10040a6e536280a605ada1304a1e6bc8edb79",
       "word_audio": "audio/words/w1501.mp3",
       "example_audio": "audio/examples/w1501-example.mp3"
     },
@@ -90026,17 +90027,17 @@
       "pos": "名词短语",
       "gender": "masc",
       "plural": "أجهزة",
-      "meaning_zh": "地仪",
+      "meaning_zh": "倾角仪；测斜仪",
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
         "ميل"
       ],
       "example_ar": "يقيس الميل.",
-      "example_zh": "地仪。",
+      "example_zh": "倾角仪用于测量倾斜度。",
       "level": "C2",
       "scene": "工业",
-      "note": "原书阿语为图片，按中文词目补标准语；机械加工术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；“地仪”疑为旧译或误识，现代机械/测量术语采用“倾角仪/测斜仪”。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -90053,10 +90054,10 @@
       "vocalization_status": "partial",
       "example_vocalization_status": "partial",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 2736.0,
+      "word_audio_duration_ms": 2736,
       "word_audio_sha256": "bd9fbb10f4c728869b3888c4c508b0ed31b33636286fc17eaf502eb29c52bf6d",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2064.0,
+      "example_audio_duration_ms": 2064,
       "example_audio_sha256": "0826830295a581504d87a10699b179b89f082145b0258d4068dd514569aa1384",
       "word_audio": "audio/words/w2090.mp3",
       "example_audio": "audio/examples/w2090-example.mp3"
@@ -104861,17 +104862,17 @@
       "pos": "名词",
       "gender": "masc",
       "plural": "—",
-      "meaning_zh": "石炭胺",
+      "meaning_zh": "苯胺（旧译：石炭胺）",
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
         "صبغة"
       ],
       "example_ar": "مادة كيميائية.",
-      "example_zh": "石炭胺。",
+      "example_zh": "苯胺是一种化学物质。",
       "level": "C2",
       "scene": "工业",
-      "note": "原书阿语为图片，按中文词目补标准语；化工术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；现代规范名为苯胺，旧译“石炭胺”仅作溯源保留。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -104888,10 +104889,10 @@
       "vocalization_status": "partial",
       "example_vocalization_status": "partial",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 1824.0,
+      "word_audio_duration_ms": 1824,
       "word_audio_sha256": "ac8ebd0a35894155985730dbee48cf4a7f8b35f8c384f811aad939b54b64dc8a",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2424.0,
+      "example_audio_duration_ms": 2424,
       "example_audio_sha256": "3b12a9475e6fcebbf2749db1635e0848b946d48b0ea2bf01704ac96a2322d6ec",
       "word_audio": "audio/words/w2435.mp3",
       "example_audio": "audio/examples/w2435-example.mp3"
@@ -112605,13 +112606,14 @@
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
-        "铅锤"
+        "شاقول",
+        "خيط الشاقول"
       ],
       "example_ar": "يحدد العمودية.",
-      "example_zh": "铅锤。",
+      "example_zh": "铅锤用于确定垂直度。",
       "level": "C2",
       "scene": "建筑",
-      "note": "原书阿语为图片，按中文词目补标准语；建筑术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；شاقول 可指铅锤、铅垂线或铅垂仪。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -112628,10 +112630,10 @@
       "vocalization_status": "partial",
       "example_vocalization_status": "partial",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 1848.0,
+      "word_audio_duration_ms": 1848,
       "word_audio_sha256": "a432af8a65095f6bcfa82e06896b707c08e27d9bbd161e46fbab83577cac5cec",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2352.0,
+      "example_audio_duration_ms": 2352,
       "example_audio_sha256": "0249b136475ff25e38ca3a2a7090b5162509bbd9e07d3663a381685965bfc1f5",
       "word_audio": "audio/words/w2615.mp3",
       "example_audio": "audio/examples/w2615-example.mp3"
@@ -117464,13 +117466,14 @@
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
-        "预制"
+        "مكوّن مسبق الصنع",
+        "مكوّنات جاهزة للتركيب"
       ],
       "example_ar": "تُصنع في المصنع.",
       "example_zh": "预制构件。",
       "level": "B2",
       "scene": "建筑/木材",
-      "note": "原书阿语为图片，按中文词目补标准语；建筑与木材术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；预制构件采用 مكونات مسبقة الصنع。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -117487,10 +117490,10 @@
       "vocalization_status": "partial",
       "example_vocalization_status": "full",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 3168.0,
+      "word_audio_duration_ms": 3168,
       "word_audio_sha256": "ca1b9fe4112af37b18c0e39162aae11a623b4784f502ebdf6ea556ba8bc25374",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2280.0,
+      "example_audio_duration_ms": 2280,
       "example_audio_sha256": "e91b241c550d6f25639bead1454f070bae4ef9ef155f636e22a6ed7b94116a72",
       "word_audio": "audio/words/w2728.mp3",
       "example_audio": "audio/examples/w2728-example.mp3"
@@ -117507,13 +117510,14 @@
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
-        "预制"
+        "جزء مسبق الصنع",
+        "أجزاء جاهزة للتركيب"
       ],
       "example_ar": "جاهزة للتركيب.",
       "example_zh": "预制部件。",
       "level": "C2",
       "scene": "建筑/木材",
-      "note": "原书阿语为图片，按中文词目补标准语；建筑与木材术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；预制部件采用 أجزاء مسبقة الصنع。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -117530,10 +117534,10 @@
       "vocalization_status": "partial",
       "example_vocalization_status": "partial",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 2760.0,
+      "word_audio_duration_ms": 2760,
       "word_audio_sha256": "dc8ca559897a48b2dc2528d67ce72a433ce7890c2c21b564802c61066b0eadd0",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2592.0,
+      "example_audio_duration_ms": 2592,
       "example_audio_sha256": "77d5ea00480f12cba2263a7ff35def07bbc52b7a8604bcb979815ea31c3acba3",
       "word_audio": "audio/words/w2729.mp3",
       "example_audio": "audio/examples/w2729-example.mp3"
@@ -125931,17 +125935,17 @@
       "pos": "名词短语",
       "gender": "fem",
       "plural": "آلات",
-      "meaning_zh": "童布、登布机",
+      "meaning_zh": "童布、登布机（旧译待核）",
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
         "قماش"
       ],
       "example_ar": "تجهز القماش.",
-      "example_zh": "童布、登布机。",
+      "example_zh": "该设备用于织物整理。",
       "level": "C2",
       "scene": "纺织",
-      "note": "原书阿语为图片，按中文词目补标准语；纺织术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；“童布、登布机”未查到可靠现代纺织术语，可能为旧译、音译或 OCR 误识，暂保留原中文并标记待核。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -125958,10 +125962,10 @@
       "vocalization_status": "partial",
       "example_vocalization_status": "partial",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 2904.0,
+      "word_audio_duration_ms": 2904,
       "word_audio_sha256": "1e3f77608087dc0201b883629def56089b47c761c46842000346e24efe549d62",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2352.0,
+      "example_audio_duration_ms": 2352,
       "example_audio_sha256": "1c0bfebd543b4adb09d43d83ec46018216fe04b1f44f851658ca6a103815b785",
       "word_audio": "audio/words/w2925.mp3",
       "example_audio": "audio/examples/w2925-example.mp3"
@@ -127092,17 +127096,17 @@
       "pos": "名词短语",
       "gender": "masc",
       "plural": "—",
-      "meaning_zh": "棉茧调",
+      "meaning_zh": "棉茧调（旧译待核；疑为清棉/除杂）",
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
         "قطن"
       ],
       "example_ar": "إزالة الشوائب.",
-      "example_zh": "棉茧调。",
+      "example_zh": "清棉工序用于去除杂质。",
       "level": "C2",
       "scene": "纺织",
-      "note": "原书阿语为图片，按中文词目补标准语；纺织术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；“棉茧调”未查到可靠现代术语，现有阿语 تنظيف القطن 对应清棉/除杂，需结合原书图片确认。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -127119,10 +127123,10 @@
       "vocalization_status": "partial",
       "example_vocalization_status": "partial",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 2208.0,
+      "word_audio_duration_ms": 2208,
       "word_audio_sha256": "b56a92640b405c48937c311fe8b1ad5f7e6becb89ea17c2dcc6a16f7f982282f",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2376.0,
+      "example_audio_duration_ms": 2376,
       "example_audio_sha256": "864801f1de3fcaaba2811de3f8dffc85161a26039d87ceda172ce1018a08151a",
       "word_audio": "audio/words/w2952.mp3",
       "example_audio": "audio/examples/w2952-example.mp3"
@@ -132725,17 +132729,17 @@
       "pos": "名词短语",
       "gender": "masc",
       "plural": "—",
-      "meaning_zh": "磅纸",
+      "meaning_zh": "磅纸（按令重称呼；可指厚纸/卡纸）",
       "register": "MSA",
       "dialect_variants": [],
       "collocations": [
         "ورق"
       ],
       "example_ar": "سميك.",
-      "example_zh": "磅纸。",
+      "example_zh": "这种纸较厚。",
       "level": "C2",
       "scene": "纺织/造纸",
-      "note": "原书阿语为图片，按中文词目补标准语；纺织、造纸术语按行业常用译法",
+      "note": "原书阿语为图片，按中文词目补标准语；“磅纸”是按令重/磅数称呼的纸，不等同于固定纸种；若原书指厚纸或卡纸，可对应 ورق مقوى。",
       "status": "新词",
       "srs": {
         "due_date": null,
@@ -132752,10 +132756,10 @@
       "vocalization_status": "partial",
       "example_vocalization_status": "partial",
       "word_audio_status": "ready",
-      "word_audio_duration_ms": 2112.0,
+      "word_audio_duration_ms": 2112,
       "word_audio_sha256": "3e8747d25087aab97594096f6dfa3ed05beaacea692c0a3f0f16f27972550f53",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 1704.0,
+      "example_audio_duration_ms": 1704,
       "example_audio_sha256": "87c9f7d47bedf5cc4eb51028f501dda3c00fc4f2890a798ef6f9c4c36c6b0050",
       "word_audio": "audio/words/w3083.mp3",
       "example_audio": "audio/examples/w3083-example.mp3"
@@ -171941,6 +171945,6 @@
     "vocalized_examples": 1704,
     "issues": []
   },
-  "updated_at": "2026-12-27T00:55:00+02:00",
-  "app_version": "14.3.2"
+  "updated_at": "2026-12-27T18:20:00+02:00",
+  "app_version": "14.3.3"
 }
