@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6b66'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='white' font-family='sans-serif'%3E%D8%B9%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f3f7f5">
   <title>阿语商务辞库 · Arabic Business Lexicon</title>
@@ -159,6 +161,7 @@ button, select, input, textarea { font: inherit; }
   overflow-y: auto;
   overscroll-behavior: contain;
 }
+body.study-mode .app-main { overflow: hidden; }
 
 .view { display: none; flex-direction: column; gap: 10px; min-height: 100%; }
 .view.active { display: flex; }
@@ -276,6 +279,9 @@ button, select, input, textarea { font: inherit; }
 /* 复习结算 */
 .review-summary {
   margin: auto 0;
+  max-height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 22px;
@@ -444,7 +450,7 @@ button:disabled { cursor: default; opacity: .55; }
   padding: 18px;
   display: flex;
   flex-direction: column;
-  overflow-y: auto;
+  overflow: hidden;
   overscroll-behavior: contain;
 }
 .card-front {
@@ -985,6 +991,152 @@ button:disabled { cursor: default; opacity: .55; }
 .analyzer-table td.ar { direction: rtl; text-align: right; font-weight: 800; }
 .analyzer-advice { font-size: 13px; line-height: 1.75; }
 
+/* v15：今日任务首页、专注卡片与详情抽屉 */
+.header-chat {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.module-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--surface-2);
+}
+.module-tab {
+  min-height: 38px;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.module-tab.active { background: var(--surface); color: var(--primary); box-shadow: var(--shadow-soft); }
+.today-secondary { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.today-secondary button { min-height: 42px; border-radius: 13px; }
+.scene-quick { display: flex; gap: 7px; overflow-x: auto; padding: 2px 1px 6px; scrollbar-width: none; }
+.scene-quick::-webkit-scrollbar { display: none; }
+.scene-chip {
+  flex: 0 0 auto;
+  min-height: 34px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.scene-chip b { color: var(--primary); margin-inline-start: 4px; }
+#cards.study-mode .today-panel,
+#cards.study-mode .search-row,
+#cards.study-mode .filter-details,
+#cards.study-mode .scene-quick,
+#cards.study-mode .today-secondary { display: none; }
+#cards.study-mode { flex: 1 1 auto; min-height: 0; height: auto; overflow: hidden; }
+#cards.study-mode #card { flex: 1 1 auto; min-height: 0; }
+#cards.study-mode #card-actions { flex: 0 0 auto; }
+#cards.study-mode .card-inner { min-height: 0; }
+.card { min-height: 0; }
+.card-inner { min-height: 0; }
+.card-face {
+  padding: 16px;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 10px;
+}
+.card-front { justify-content: stretch; text-align: center; }
+.front-tags { justify-content: center; }
+.front-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 8px 2px;
+}
+.card-ar { margin: 0; padding: 0; font-size: clamp(28px, 8vw, 38px); line-height: 1.75; }
+.front-action { flex: 0 0 auto; }
+.view-meaning-btn { width: 100%; min-height: 50px; border-radius: 15px; font-size: 15px; font-weight: 900; }
+.card-back { gap: 0; grid-template-rows: minmax(0, 1fr) auto; }
+.back-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 2px 2px 10px;
+}
+.back-footer {
+  flex: 0 0 auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+.back-footer .action-row { margin-top: 0; }
+.card-back .card-meaning { font-size: 18px; line-height: 1.55; }
+.card-back .example-ar { max-height: none; }
+.detail-open-btn { width: 100%; min-height: 42px; border-radius: 13px; font-size: 12.5px; font-weight: 800; }
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: rgba(15, 23, 42, .48);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.drawer {
+  width: 100%;
+  max-width: 480px;
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -18px 50px rgba(0,0,0,.28);
+  animation: drawer-up .22s ease-out;
+}
+@keyframes drawer-up { from { transform: translateY(24px); opacity: .6; } to { transform: translateY(0); opacity: 1; } }
+.drawer-grip { width: 42px; height: 4px; border-radius: 999px; background: var(--border-strong); margin: 9px auto 2px; flex: 0 0 auto; }
+.drawer-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 10px 18px 12px; border-bottom: 1px solid var(--border); flex: 0 0 auto; }
+.drawer-head h3 { margin: 0; font-size: 17px; line-height: 1.4; }
+.drawer-head p { margin: 4px 0 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.drawer-close { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 20px; line-height: 1; cursor: pointer; }
+.drawer-body { overflow-y: auto; overscroll-behavior: contain; padding: 14px 18px calc(22px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 14px; }
+.drawer-section h4 { margin: 0 0 8px; font-size: 12px; color: var(--primary); font-weight: 900; letter-spacing: .04em; }
+.drawer-section p { margin: 0; font-size: 14px; line-height: 1.75; overflow-wrap: anywhere; }
+.drawer-section .chip-row { gap: 7px; }
+.drawer-example { padding: 11px 12px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface-2); margin-bottom: 8px; }
+.drawer-example:last-child { margin-bottom: 0; }
+.drawer-example .ar { direction: rtl; text-align: right; font-size: 15px; line-height: 1.8; font-weight: 800; }
+.drawer-example .zh { margin-top: 5px; color: var(--muted); font-size: 12.5px; line-height: 1.65; }
+.drawer-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.drawer-actions button { min-height: 42px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-2); color: var(--primary); font-size: 12px; font-weight: 800; cursor: pointer; }
+.stats-group-title { margin: 18px 2px 2px; font-size: 13px; color: var(--muted); font-weight: 900; letter-spacing: .06em; }
+.stats-group-title:first-child { margin-top: 2px; }
+
 @media (max-width: 380px) {
   .app-main { padding-inline: 11px; }
   .today-panel { padding: 13px; }
@@ -1014,6 +1166,7 @@ button:disabled { cursor: default; opacity: .55; }
         <p>Arabic Business Lexicon · 合同 · 报价 · 履约</p>
       </div>
     </div>
+    <button class="header-chat" id="header-chat" type="button" title="打开对话记录">对话</button>
     <span class="status-pill"><i></i>离线可用</span>
   </header>
 
@@ -1041,8 +1194,14 @@ button:disabled { cursor: default; opacity: .55; }
     <!-- 词典库页 -->
     <section id="dictionaries" class="view">
       <div class="dict-head">
-        <h2>我的词典</h2>
-        <p class="panel-hint">选择一本词典，浏览它收录的全部词条；后续可继续添加其他词典。</p>
+        <h2>词库与深度</h2>
+        <p class="panel-hint">浏览词典词条，或直接进入近义词、词根词族与原文拆解。</p>
+      </div>
+      <div class="module-tabs" id="dict-module-tabs" role="tablist" aria-label="词库功能切换">
+        <button class="module-tab active" type="button" data-dict-tab="browse">词条浏览</button>
+        <button class="module-tab" type="button" data-dict-tab="distinctions">近义词辨析</button>
+        <button class="module-tab" type="button" data-dict-tab="roots">词根词族</button>
+        <button class="module-tab" type="button" data-dict-tab="analyzer">原文拆解</button>
       </div>
       <div id="dict-grid" class="dict-grid"></div>
 
@@ -1095,20 +1254,28 @@ button:disabled { cursor: default; opacity: .55; }
           <div class="mini-track" aria-hidden="true"><i id="hero-bar"></i></div>
         </div>
         <div class="today-actions">
-          <button id="btn-start-due" class="btn-primary" type="button">开始今日复习</button>
+          <button id="btn-start-due" class="btn-primary" type="button">开始复习</button>
           <button id="btn-start-new" class="btn-secondary" type="button">学习新词</button>
+          <button id="btn-continue" class="btn-secondary hidden" type="button">继续上次</button>
+        </div>
+        <div class="today-secondary">
+          <button id="btn-start-hard" class="btn-ghost" type="button">只复习生疏词</button>
+          <button id="btn-browse-all" class="btn-ghost" type="button">浏览全部</button>
         </div>
       </div>
-      <div class="search-row">
-        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="card-search" dir="auto" placeholder="搜索阿语、中文释义或词根" aria-label="搜索词条">
-      </div>
+      <div id="scene-quick" class="scene-quick" aria-label="按场景复习"></div>
       <details class="filter-details">
         <summary>筛选复习范围</summary>
+        <div class="search-row">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="card-search" dir="auto" placeholder="搜索阿语、中文释义或词根" aria-label="搜索词条">
+        </div>
         <div class="control-row">
           <label class="field-label">复习模式
             <select id="card-mode" aria-label="复习模式">
               <option value="due">到期复习</option>
+              <option value="new">学习新词</option>
+              <option value="hard">生疏词</option>
               <option value="all">全部浏览</option>
             </select>
           </label>
@@ -1142,50 +1309,97 @@ button:disabled { cursor: default; opacity: .55; }
       <div id="card" class="card" tabindex="0">
         <div class="card-inner">
           <div class="card-face card-front" dir="rtl">
-            <div id="card-front-tags" class="tag-row"></div>
-            <div id="card-ar" class="card-ar"></div>
-            <div id="card-translit" class="card-translit"></div>
-            <div class="flip-hint">点击卡片翻转查看释义</div>
+            <div id="card-front-tags" class="tag-row front-tags"></div>
+            <div class="front-scroll">
+              <div id="card-ar" class="card-ar"></div>
+              <div id="card-translit" class="card-translit hidden"></div>
+            </div>
+            <div class="front-action">
+              <button id="btn-flip" class="btn-primary view-meaning-btn" type="button">查看释义</button>
+            </div>
           </div>
           <div class="card-face card-back" dir="ltr">
-            <div id="card-tags" class="tag-row"></div>
-            <div class="card-back-title">
-              <div id="card-back-ar" class="back-ar"></div>
-              <div id="card-back-translit" class="back-translit"></div>
+            <div class="back-scroll">
+              <div id="card-meaning" class="card-meaning"></div>
+              <div class="card-core">
+                <div class="card-section-title">核心搭配</div>
+                <div id="card-core-collocation" class="core-collocation" dir="rtl"></div>
+              </div>
+              <div class="example-head">
+                <div class="card-section-title">商务例句</div>
+                <button id="btn-tts-example" class="mini-btn example-tts" aria-label="朗读阿语例句">
+                  <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12"/></svg>
+                  <span>朗读</span>
+                </button>
+              </div>
+              <div id="card-example-ar" class="example-ar" dir="rtl"></div>
+              <div id="card-example-zh" class="example-zh" dir="ltr"></div>
+              <button id="btn-open-detail" class="btn-secondary detail-open-btn" type="button">完整搭配、方言、词根、备注与深度入口</button>
             </div>
-            <div id="card-meaning" class="card-meaning"></div>
-            <div id="card-meta" class="chip-row meta-row"></div>
-            <div class="card-core">
-              <div class="card-section-title">核心搭配</div>
-              <div id="card-core-collocation" class="core-collocation" dir="rtl"></div>
+            <div class="back-footer">
+              <div id="card-actions" class="action-row">
+                <button id="btn-tts-card" class="icon-btn tts-btn" aria-label="朗读当前词条">
+                  <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12"/></svg>
+                  <span>朗读</span>
+                </button>
+                <button id="btn-forgot" class="grade-btn grade-forgot"><span>生疏</span><small>今天</small></button>
+                <button id="btn-vague" class="grade-btn grade-vague"><span>模糊</span><small>1 天</small></button>
+                <button id="btn-know" class="grade-btn grade-know"><span>认识</span><small>3 天</small></button>
+                <button id="btn-mastered" class="grade-btn grade-mastered"><span>掌握</span><small>本轮</small></button>
+              </div>
             </div>
-            <div class="example-head">
-              <div class="card-section-title">商务例句</div>
-              <button id="btn-tts-example" class="mini-btn example-tts" aria-label="朗读阿语例句">
-                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12"/></svg>
-                <span>朗读</span>
-              </button>
-            </div>
-            <div id="card-example-ar" class="example-ar" dir="rtl"></div>
-            <div id="card-example-zh" class="example-zh" dir="ltr"></div>
-            <details id="card-details" class="card-details">
-              <summary>展开全部搭配、备注与词根信息</summary>
-              <div id="collocations-title" class="card-section-title">常用搭配</div>
-              <div id="card-collocations" class="chip-row"></div>
-              <div id="card-note" class="card-note"></div>
-            </details>
           </div>
         </div>
       </div>
-      <div id="card-actions" class="action-row">
-        <button id="btn-tts-card" class="icon-btn tts-btn" aria-label="朗读当前词条">
-          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12"/></svg>
-          <span>朗读</span>
-        </button>
-        <button id="btn-forgot" class="grade-btn grade-forgot"><span>生疏</span><small>今天</small></button>
-        <button id="btn-vague" class="grade-btn grade-vague"><span>模糊</span><small>1 天</small></button>
-        <button id="btn-know" class="grade-btn grade-know"><span>认识</span><small>3 天</small></button>
-        <button id="btn-mastered" class="grade-btn grade-mastered"><span>掌握</span><small>本轮</small></button>
+      <div id="detail-drawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+        <div class="drawer">
+          <div class="drawer-grip" aria-hidden="true"></div>
+          <div class="drawer-head">
+            <div>
+              <h3 id="drawer-title">词条详情</h3>
+              <p id="drawer-subtitle"></p>
+            </div>
+            <button id="drawer-close" class="drawer-close" type="button" aria-label="关闭详情">×</button>
+          </div>
+          <div class="drawer-body">
+            <section class="drawer-section">
+              <h4>中文释义</h4>
+              <p id="drawer-meaning"></p>
+            </section>
+            <section id="drawer-meta-wrap" class="drawer-section">
+              <h4>词性、等级与场景</h4>
+              <div id="drawer-meta" class="chip-row"></div>
+            </section>
+            <section id="drawer-collocations-wrap" class="drawer-section">
+              <h4>完整搭配</h4>
+              <div id="drawer-collocations" class="chip-row"></div>
+            </section>
+            <section id="drawer-dialects-wrap" class="drawer-section">
+              <h4>方言变体</h4>
+              <div id="drawer-dialects" class="chip-row"></div>
+            </section>
+            <section id="drawer-examples-wrap" class="drawer-section">
+              <h4>全部例句</h4>
+              <div id="drawer-examples"></div>
+            </section>
+            <section id="drawer-root-wrap" class="drawer-section">
+              <h4>词根与词族</h4>
+              <p id="drawer-root"></p>
+            </section>
+            <section id="drawer-note-wrap" class="drawer-section">
+              <h4>备注</h4>
+              <p id="drawer-note"></p>
+            </section>
+            <section class="drawer-section">
+              <h4>深度联动</h4>
+              <div class="drawer-actions">
+                <button type="button" data-depth="distinctions">近义词辨析</button>
+                <button type="button" data-depth="roots">词根词族</button>
+                <button type="button" data-depth="analyzer">原文拆解</button>
+              </div>
+            </section>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1239,6 +1453,7 @@ button:disabled { cursor: default; opacity: .55; }
 
     <!-- 统计页 -->
     <section id="stats" class="view">
+      <h2 class="stats-group-title">学习数据</h2>
       <div class="stat-grid">
         <div class="stat-card"><div id="stat-today" class="stat-num">0</div><div class="stat-label">今日复习</div></div>
         <div class="stat-card"><div id="stat-streak" class="stat-num">0</div><div class="stat-label">连续天数</div></div>
@@ -1262,6 +1477,7 @@ button:disabled { cursor: default; opacity: .55; }
         <div id="level-book" class="level-list"></div>
       </details>
 
+      <h2 class="stats-group-title">系统维护</h2>
       <details id="panel-update" class="panel stats-panel" data-collapsible data-accordion open>
         <summary>
           <h2>版本与更新</h2>
@@ -1351,17 +1567,13 @@ button:disabled { cursor: default; opacity: .55; }
   </main>
 
   <nav class="bottom-nav">
-    <button data-href="#/chat">
-      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9l-4 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M8 10h8M8 13h5"/></svg>
-      <span>对话</span>
+    <button data-href="#/cards" class="active">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="12" height="14" rx="2"/><rect x="3" y="7" width="12" height="14" rx="2"/></svg>
+      <span>复习</span>
     </button>
     <button data-href="#/dictionaries">
       <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M18 19H6a2 2 0 0 0-2 2"/><path d="M8 7h8M8 10h6"/></svg>
-      <span>词典</span>
-    </button>
-    <button data-href="#/cards" class="active">
-      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="12" height="14" rx="2"/><rect x="3" y="7" width="12" height="14" rx="2"/></svg>
-      <span>词卡</span>
+      <span>词库</span>
     </button>
     <button data-href="#/business">
       <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M15 10h.01"/></svg>
@@ -141805,7 +142017,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.3.5',
+  APP_VERSION: '15.0.0',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -142219,19 +142431,25 @@ const App = {
     document.querySelectorAll('.bottom-nav button').forEach((btn) => {
       btn.addEventListener('click', () => { location.hash = btn.dataset.href; });
     });
+    const headerChat = document.getElementById('header-chat');
+    if (headerChat) headerChat.addEventListener('click', () => { location.hash = '#/chat'; });
   },
 
   route() {
     const hash = location.hash || '#/cards';
-    const target = hash.slice(2) || 'cards';
-    document.querySelectorAll('.view').forEach((v) => v.classList.toggle('active', v.id === target));
+    const raw = hash.replace(/^#\/?/, '') || 'cards';
+    const [target, query = ''] = raw.split('?');
+    const params = new URLSearchParams(query);
+    const known = ['cards', 'dictionaries', 'business', 'stats', 'chat'];
+    const view = known.includes(target) ? target : 'cards';
+    document.querySelectorAll('.view').forEach((v) => v.classList.toggle('active', v.id === view));
     document.querySelectorAll('.bottom-nav button').forEach((btn) => {
-      btn.classList.toggle('active', btn.dataset.href === '#' + target);
+      btn.classList.toggle('active', btn.dataset.href === `#/${view}`);
     });
-    if (target === 'cards') Cards.render();
-    else if (target === 'dictionaries') Dictionaries.render();
-    else if (target === 'business') Business.render();
-    else if (target === 'stats') Stats.render();
+    if (view === 'cards') Cards.render(params);
+    else if (view === 'dictionaries') Dictionaries.render(params);
+    else if (view === 'business') Business.render(params);
+    else if (view === 'stats') Stats.render();
     else Chat.render();
   },
 
@@ -142499,11 +142717,36 @@ const Business = {
     { pattern: /استفسار|هل|ما هو|متى|كم|كيف|أين/, label: '询问信息' }
   ],
 
-  render() {
+  render(params) {
     this.bindOnce();
     this.fillFilters();
+    const tab = params?.get('tab') || 'distinctions';
+    const wordId = params?.get('word');
+    const word = wordId ? App.words.find((w) => String(w.id) === String(wordId)) : null;
+    this.switchTab(tab);
+    if (word) this.prefillWord(tab, word);
     this.renderDistinctions();
     this.renderRoots();
+    if (tab === 'analyzer' && word && (word.example_ar || (Array.isArray(word.examples) && word.examples[0]?.ar))) {
+      this.analyze();
+    }
+  },
+
+  prefillWord(tab, word) {
+    if (tab === 'distinctions') {
+      const search = document.getElementById('distinction-search');
+      if (search && word.ar) search.value = word.ar;
+    } else if (tab === 'roots') {
+      const search = document.getElementById('root-search');
+      if (search && word.root && word.root !== '—') search.value = word.root;
+    } else if (tab === 'analyzer') {
+      const input = document.getElementById('analyzer-input');
+      const example = Array.isArray(word.examples)
+        ? (word.examples.find((x) => x.ar || x.example_ar) || word.examples[0])
+        : null;
+      const text = example?.ar || example?.example_ar || word.example_ar || word.ar;
+      if (input && text) input.value = text;
+    }
   },
 
   bindOnce() {
@@ -142544,8 +142787,12 @@ const Business = {
   },
 
   switchTab(name) {
-    document.querySelectorAll('.business-tab').forEach((tab) => tab.classList.toggle('active', tab.dataset.businessTab === name));
-    document.querySelectorAll('.business-panel').forEach((panel) => panel.classList.toggle('hidden', panel.id !== `business-${name}`));
+    const valid = ['distinctions', 'roots', 'analyzer'].includes(name) ? name : 'distinctions';
+    document.querySelectorAll('.business-tab').forEach((tab) => tab.classList.toggle('active', tab.dataset.businessTab === valid));
+    document.querySelectorAll('.business-panel').forEach((panel) => panel.classList.toggle('hidden', panel.id !== `business-${valid}`));
+    if (location.hash !== `#/business?tab=${valid}`) {
+      history.replaceState(null, '', `#/business?tab=${valid}`);
+    }
   },
 
   fillFilters() {
@@ -143086,8 +143333,14 @@ const Dictionaries = {
     return App.words.filter((w) => (w.dictionary_id || 'zh-ar-classified') === dictId);
   },
 
-  render() {
+  render(params) {
     this.bindOnce();
+    const tab = params?.get('tab') || 'browse';
+    if (tab !== 'browse') {
+      location.hash = `#/business?tab=${encodeURIComponent(tab)}`;
+      return;
+    }
+    this.setTab('browse');
     const metas = this.meta();
     if (this.currentId && !metas.some((m) => m.id === this.currentId)) {
       this.currentId = null;
@@ -143095,6 +143348,12 @@ const Dictionaries = {
     }
     if (this.currentId) this.renderDetail();
     else this.renderGrid();
+  },
+
+  setTab(tab) {
+    document.querySelectorAll('[data-dict-tab]').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.dictTab === tab);
+    });
   },
 
   renderGrid() {
@@ -143220,6 +143479,9 @@ const Dictionaries = {
         <div class="modal-actions">
           <button class="btn-secondary" data-act="tts">朗读单词</button>
           ${w.example_ar ? '<button class="btn-secondary" data-act="tts-example">朗读例句</button>' : ''}
+          <button class="btn-secondary" data-act="distinctions">近义词辨析</button>
+          <button class="btn-secondary" data-act="roots">词根词族</button>
+          <button class="btn-secondary" data-act="analyzer">原文拆解</button>
           <button class="btn-primary" data-act="study">去复习</button>
           <button class="btn-ghost" data-act="close">关闭</button>
         </div>
@@ -143236,6 +143498,11 @@ const Dictionaries = {
         modal.remove();
         location.hash = '#/cards';
       }
+      const depthMap = { distinctions: 'distinctions', roots: 'roots', analyzer: 'analyzer' };
+      if (depthMap[e.target.dataset.act]) {
+        modal.remove();
+        location.hash = `#/business?tab=${depthMap[e.target.dataset.act]}&word=${encodeURIComponent(w.id)}`;
+      }
     });
     document.body.appendChild(modal);
   },
@@ -143249,6 +143516,17 @@ const Dictionaries = {
     document.getElementById('dict-status').addEventListener('change', () => this.renderDetail());
     document.getElementById('dict-prev').addEventListener('click', () => { this.page--; this.renderDetail(); });
     document.getElementById('dict-next').addEventListener('click', () => { this.page++; this.renderDetail(); });
+    document.querySelectorAll('[data-dict-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const tab = btn.dataset.dictTab;
+        if (tab === 'browse') {
+          this.setTab('browse');
+          this.render();
+        } else {
+          location.hash = `#/business?tab=${encodeURIComponent(tab)}`;
+        }
+      });
+    });
   }
 };
 
@@ -143259,6 +143537,8 @@ const Cards = {
   _filterKey: '',
   _session: null,
   _touchStart: null,
+  _restoreRequested: false,
+  SESSION_KEY: 'arabic_trade_cards_session_v1',
   registerLabels: {
     MSA: '标准语 MSA',
     Egyptian: '埃及方言',
@@ -143269,14 +143549,23 @@ const Cards = {
   async render() {
     this.bindOnce();
     this.fillFilters();
+
+    let restored = null;
+    if (this._restoreRequested) {
+      restored = this.readSession();
+      this._restoreRequested = false;
+      if (restored && restored.filters) this.applyFilters(restored.filters);
+      if (restored && restored.filterKey) this._filterKey = restored.filterKey;
+    }
+
     const logs = await DB.getAll('review_log');
     const mode = document.getElementById('card-mode').value;
     const scene = document.getElementById('card-scene').value;
     const status = document.getElementById('card-status').value;
     const level = document.getElementById('card-level').value;
-    const key = `${mode}|${scene}|${status}|${level}`;
-
     const search = App.normalizeText(document.getElementById('card-search').value.trim());
+    const key = `${mode}|${scene}|${status}|${level}|${search}`;
+
     let list = [...App.words];
     if (scene !== 'all') list = list.filter((w) => w.scene === scene);
     if (status !== 'all') list = list.filter((w) => w.status === status);
@@ -143285,14 +143574,27 @@ const Cards = {
       list = list.filter((w) => App.normalizeText([w.ar, w.translit, w.root, w.meaning_zh, w.scene].join(' ')).includes(search));
     }
     if (mode === 'due') list = SRS.dueList(list);
+    else if (mode === 'new') list = list.filter((w) => !w.srs || !w.srs.reps);
+    else if (mode === 'hard') list = list.filter((w) => w.srs && w.srs.reps > 0 && w.status !== '已掌握');
     list.sort((a, b) => SRS.dueTime(a) - SRS.dueTime(b));
 
     const preserve = key === this._filterKey;
-    if (!preserve) {
+    if (!preserve && !restored) {
       this.index = 0;
-      this._session = null;
+      if (!this._session || !this._session.active) this._session = null;
     }
     this.queue = list;
+
+    if (restored && Array.isArray(restored.ids) && restored.ids.length) {
+      const byId = new Map(list.map((w) => [w.id, w]));
+      const ordered = restored.ids.map((id) => byId.get(id)).filter(Boolean);
+      if (ordered.length) {
+        this.queue = ordered;
+        this.index = Math.min(Number(restored.index) || 0, ordered.length - 1);
+        this._session = Object.assign({ active: true, total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 }, restored.session || this._session);
+        this._session.active = true;
+      }
+    }
     if (this.index >= this.queue.length) this.index = 0;
     this._filterKey = key;
     this.renderHero(logs);
@@ -143306,9 +143608,18 @@ const Cards = {
       document.getElementById(id).addEventListener('change', () => { this._filterKey = ''; this.render(); });
     });
     document.getElementById('card-search').addEventListener('input', () => { this._filterKey = ''; this.render(); });
-    document.getElementById('card').addEventListener('click', (e) => {
-      if (e.target.closest('button, a, summary, input, select, textarea')) return;
-      this.flip();
+    document.getElementById('btn-flip').addEventListener('click', () => this.flip());
+    document.getElementById('btn-open-detail').addEventListener('click', () => this.openDetail());
+    document.getElementById('drawer-close').addEventListener('click', () => this.closeDetail());
+    document.getElementById('detail-drawer').addEventListener('click', (e) => {
+      if (e.target === e.currentTarget) this.closeDetail();
+    });
+    document.querySelectorAll('[data-depth]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const w = this.queue[this.index];
+        if (!w) return;
+        location.hash = `#/business?tab=${encodeURIComponent(btn.dataset.depth)}&word=${encodeURIComponent(w.id)}`;
+      });
     });
     document.getElementById('btn-forgot').addEventListener('click', () => this.grade('forgot'));
     document.getElementById('btn-vague').addEventListener('click', () => this.grade('vague'));
@@ -143316,12 +143627,15 @@ const Cards = {
     document.getElementById('btn-mastered').addEventListener('click', () => this.grade('mastered'));
     document.getElementById('btn-start-due').addEventListener('click', () => this.startDue());
     document.getElementById('btn-start-new').addEventListener('click', () => this.startNew());
-    document.getElementById('btn-summary-again').addEventListener('click', () => this.restartSession());
-    document.getElementById('btn-summary-browse').addEventListener('click', () => {
-      document.getElementById('card-mode').value = 'all';
-      this._filterKey = '';
-      this.render();
+    document.getElementById('btn-continue').addEventListener('click', () => this.continueLast());
+    document.getElementById('btn-start-hard').addEventListener('click', () => this.startHard());
+    document.getElementById('btn-browse-all').addEventListener('click', () => this.browseAll());
+    document.getElementById('scene-quick').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-scene]');
+      if (btn) this.startScene(btn.dataset.scene);
     });
+    document.getElementById('btn-summary-again').addEventListener('click', () => this.restartSession());
+    document.getElementById('btn-summary-browse').addEventListener('click', () => this.browseAll());
     document.getElementById('btn-tts-card').addEventListener('click', async (e) => {
       e.stopPropagation();
       const w = this.queue[this.index];
@@ -143330,11 +143644,14 @@ const Cards = {
     document.getElementById('btn-tts-example').addEventListener('click', async (e) => {
       e.stopPropagation();
       const w = this.queue[this.index];
-      if (w && w.example_ar) await TTS.speak(w.example_ar, Settings.get().ttsRate, w.register, { word: w, kind: 'example' });
+      const ex = this.primaryExample(w);
+      if (w && ex.ar) await TTS.speak(ex.ar, Settings.get().ttsRate, w.register, { word: w, kind: 'example' });
     });
     const card = document.getElementById('card');
     card.addEventListener('touchstart', (e) => {
-      if (e.target.closest('button, a, summary, input, select, textarea')) return;
+      const inner = document.querySelector('#card .card-inner');
+      if (!inner || !inner.classList.contains('flipped')) return;
+      if (e.target.closest('button, a, summary, input, select, textarea, .back-scroll')) return;
       const t = e.changedTouches[0];
       this._touchStart = { x: t.clientX, y: t.clientY, time: Date.now() };
     }, { passive: true });
@@ -143351,11 +143668,12 @@ const Cards = {
     }, { passive: true });
     document.addEventListener('keydown', (e) => {
       if (!document.getElementById('cards').classList.contains('active')) return;
-      if (e.target.closest('input, select, textarea, button, summary')) return;
+      if (e.target.closest('input, select, textarea, button, summary, .drawer')) return;
+      const inner = document.querySelector('#card .card-inner');
+      if (!inner || !inner.classList.contains('flipped')) return;
       if (e.key === 'ArrowLeft') this.grade('forgot');
       if (e.key === 'ArrowRight') this.grade('know');
       if (e.key === 'ArrowUp') this.grade('mastered');
-      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); this.flip(); }
     });
   },
 
@@ -143385,6 +143703,56 @@ const Cards = {
     return this.dayKey(new Date(ts)) === this.dayKey();
   },
 
+  readSession() {
+    try {
+      const raw = localStorage.getItem(this.SESSION_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) {
+      return null;
+    }
+  },
+
+  saveSession() {
+    if (!this._session || !this.queue.length || this.index >= this.queue.length) return;
+    const filters = {
+      mode: document.getElementById('card-mode').value,
+      scene: document.getElementById('card-scene').value,
+      status: document.getElementById('card-status').value,
+      level: document.getElementById('card-level').value,
+      search: document.getElementById('card-search').value
+    };
+    try {
+      localStorage.setItem(this.SESSION_KEY, JSON.stringify({
+        version: 1,
+        filterKey: this._filterKey,
+        filters,
+        ids: this.queue.map((w) => w.id),
+        index: this.index,
+        session: this._session,
+        updatedAt: Date.now()
+      }));
+    } catch (e) { /* 存储不可用时不影响复习 */ }
+  },
+
+  clearSession() {
+    try { localStorage.removeItem(this.SESSION_KEY); } catch (e) {}
+  },
+
+  applyFilters(filters = {}) {
+    const map = {
+      'card-mode': 'mode',
+      'card-scene': 'scene',
+      'card-status': 'status',
+      'card-level': 'level',
+      'card-search': 'search'
+    };
+    Object.entries(map).forEach(([id, key]) => {
+      const el = document.getElementById(id);
+      if (!el || filters[key] == null) return;
+      el.value = filters[key];
+    });
+  },
+
   async renderHero(logs) {
     const due = SRS.dueList(App.words);
     const newWords = App.words.filter((w) => !w.srs || !w.srs.reps);
@@ -143407,7 +143775,35 @@ const Cards = {
         ? `今天还有 ${due.length} 个词待处理`
         : (newWords.length ? '今日复习已完成，可继续学新词' : '今日任务已完成');
     }
+    this.renderSceneQuick(due);
+    this.updateContinue();
     this.renderProgress();
+  },
+
+  renderSceneQuick(dueWords) {
+    const box = document.getElementById('scene-quick');
+    if (!box) return;
+    const counts = {};
+    (dueWords || []).forEach((w) => {
+      if (w.scene) counts[w.scene] = (counts[w.scene] || 0) + 1;
+    });
+    const entries = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 12);
+    box.innerHTML = entries.map(([scene, count]) =>
+      `<button class="scene-chip" type="button" data-scene="${App.esc(scene)}">${App.esc(scene)}<b>${count}</b></button>`
+    ).join('');
+    box.classList.toggle('hidden', !entries.length);
+  },
+
+  updateContinue() {
+    const btn = document.getElementById('btn-continue');
+    if (!btn) return;
+    const saved = this.readSession();
+    if (saved && Array.isArray(saved.ids) && saved.index < saved.ids.length) {
+      btn.classList.remove('hidden');
+      btn.textContent = `继续上次 · ${saved.index + 1}/${saved.ids.length}`;
+    } else {
+      btn.classList.add('hidden');
+    }
   },
 
   renderProgress() {
@@ -143425,110 +143821,209 @@ const Cards = {
     if (percent) percent.textContent = `${pct}%`;
   },
 
-  startDue() {
-    document.getElementById('card-mode').value = 'due';
+  resetFilters(mode, scene = 'all') {
+    document.getElementById('card-mode').value = mode;
     document.getElementById('card-search').value = '';
-    ['card-scene', 'card-status', 'card-level'].forEach((id) => { document.getElementById(id).value = 'all'; });
+    document.getElementById('card-scene').value = scene;
+    document.getElementById('card-status').value = 'all';
+    document.getElementById('card-level').value = 'all';
     this._filterKey = '';
-    this._session = { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    this._session = { active: true, total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+  },
+
+  startDue() {
+    this.resetFilters('due');
     this.render();
   },
 
   startNew() {
-    document.getElementById('card-mode').value = 'all';
-    document.getElementById('card-status').value = '新词';
-    document.getElementById('card-search').value = '';
-    document.getElementById('card-scene').value = 'all';
-    document.getElementById('card-level').value = 'all';
-    this._filterKey = '';
-    this._session = { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    this.resetFilters('new');
+    this.render();
+  },
+
+  startHard() {
+    this.resetFilters('hard');
+    this.render();
+  },
+
+  browseAll() {
+    this.resetFilters('all');
+    this.render();
+  },
+
+  startScene(scene) {
+    this.resetFilters('due', scene);
+    this.render();
+  },
+
+  continueLast() {
+    const saved = this.readSession();
+    if (!saved) return;
+    this._restoreRequested = true;
     this.render();
   },
 
   restartSession() {
-    this._session = { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    this._session = { active: true, total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
     this.index = 0;
     this.showCurrent();
   },
 
   flip() {
+    const w = this.queue[this.index];
+    if (!w) return;
     const inner = document.querySelector('#card .card-inner');
-    if (inner) inner.classList.toggle('flipped');
+    if (!inner) return;
+    inner.classList.toggle('flipped');
+    document.getElementById('cards').classList.toggle('is-back', inner.classList.contains('flipped'));
+  },
+
+  primaryExample(w) {
+    if (!w) return { ar: '', zh: '' };
+    if (Array.isArray(w.examples) && w.examples.length) {
+      const ex = w.examples.find((x) => x && (x.ar || x.example_ar)) || w.examples[0];
+      return { ar: ex.ar || ex.example_ar || '', zh: ex.zh || ex.example_zh || '' };
+    }
+    return { ar: w.example_ar || '', zh: w.example_zh || '' };
   },
 
   showCurrent() {
+    const section = document.getElementById('cards');
     const empty = document.getElementById('card-empty');
     const card = document.getElementById('card');
-    const actions = document.getElementById('card-actions');
     const summary = document.getElementById('review-summary');
     const w = this.queue[this.index];
+    const session = this._session || {};
+    const active = Boolean(session.active);
+    const hasSummary = Boolean(session.total);
+    const inStudyMode = active || hasSummary;
+    section.classList.toggle('study-mode', inStudyMode);
+    document.body.classList.toggle('study-mode', inStudyMode);
+
+    if (!active) {
+      card.classList.add('hidden');
+      empty.classList.add('hidden');
+      if (hasSummary) {
+        summary.classList.remove('hidden');
+        this.renderSummary();
+      } else {
+        summary.classList.add('hidden');
+      }
+      this.renderProgress();
+      this.updateContinue();
+      return;
+    }
 
     if (!w) {
-      empty.classList.remove('hidden');
       card.classList.add('hidden');
-      actions.classList.add('hidden');
-      if (this._session && this._session.total) {
+      if (hasSummary) {
         summary.classList.remove('hidden');
         empty.classList.add('hidden');
         this.renderSummary();
       } else {
         summary.classList.add('hidden');
-        empty.textContent = '当前筛选下没有词条；可切换到“到期复习”或“全部浏览”。';
+        empty.classList.remove('hidden');
+        empty.textContent = '当前筛选下没有词条；可切换到“到期复习”“学习新词”或“浏览全部”。';
       }
       this.renderProgress();
+      this.updateContinue();
       return;
     }
     empty.classList.add('hidden');
     summary.classList.add('hidden');
     card.classList.remove('hidden');
-    actions.classList.remove('hidden');
-    document.querySelector('#card .card-inner').classList.remove('flipped');
-    const details = document.getElementById('card-details');
-    if (details) details.open = false;
+    const inner = document.querySelector('#card .card-inner');
+    inner.classList.remove('flipped');
+    section.classList.remove('is-back');
 
     document.getElementById('card-ar').textContent = w.ar;
     document.getElementById('card-translit').textContent = '';
     document.getElementById('card-translit').classList.add('hidden');
-    document.getElementById('card-back-ar').textContent = w.ar;
-    document.getElementById('card-back-translit').textContent = '';
-    document.getElementById('card-back-translit').classList.add('hidden');
-
-    const coll = (w.collocations || []).map((c) => `<span class="chip" dir="rtl">${App.esc(c)}</span>`).join('');
-    const vars = (w.dialect_variants || []).map((v) => `<span class="chip" dir="rtl">${App.esc(v)}</span>`).join('');
-    const hasCollocations = Boolean((w.collocations || []).length || (w.dialect_variants || []).length);
-    document.getElementById('collocations-title').classList.toggle('hidden', !hasCollocations);
-    document.getElementById('card-collocations').classList.toggle('hidden', !hasCollocations);
     document.getElementById('card-meaning').textContent = w.meaning_zh;
-    const metaChips = [
-      w.root && w.root !== '—' ? `<span class="chip" dir="rtl">词根 ${App.esc(w.root)}</span>` : '',
-      w.pos ? `<span class="chip">${App.esc(w.pos)}</span>` : '',
-      w.gender ? `<span class="chip">${App.esc(w.gender)}</span>` : '',
-      w.plural && w.plural !== '—' ? `<span class="chip" dir="rtl">复数 ${App.esc(w.plural)}</span>` : ''
-    ].filter(Boolean);
-    document.getElementById('card-meta').innerHTML = metaChips.join('');
 
-    const core = (w.collocations || []).filter(Boolean)[0] || (w.dialect_variants || []).filter(Boolean)[0] || '';
+    const frontTags = [w.scene, w.level].filter(Boolean).map((t) =>
+      `<span class="chip">${App.esc(t)}</span>`
+    ).join('');
+    document.getElementById('card-front-tags').innerHTML = frontTags;
+
+    const core = (w.collocations || []).filter(Boolean)[0] || '';
     const coreEl = document.getElementById('card-core-collocation');
     if (core) {
       coreEl.textContent = core;
       coreEl.classList.remove('empty');
     } else {
-      coreEl.textContent = '暂无核心搭配，可在完整详情中查看词根与备注。';
+      coreEl.textContent = '暂无核心搭配，可打开完整详情查看。';
       coreEl.classList.add('empty');
     }
-    document.getElementById('card-collocations').innerHTML = coll + vars;
-    const exampleBtn = document.getElementById('btn-tts-example');
-    document.getElementById('card-example-ar').textContent = w.example_ar || '';
-    document.getElementById('card-example-zh').textContent = w.example_zh || '';
-    if (exampleBtn) exampleBtn.disabled = !w.example_ar;
-    const noteEl = document.getElementById('card-note');
-    noteEl.textContent = w.note && w.note !== '—' ? w.note : '';
-    noteEl.classList.toggle('hidden', !w.note || w.note === '—');
-    document.getElementById('card-tags').innerHTML =
-      `<span class="chip">${App.esc(w.scene)}</span><span class="chip">${App.esc(this.registerLabels[w.register] || w.register)}</span><span class="chip">${App.esc(w.level || '')}</span><span class="chip">${App.esc(w.status || '')}</span>`;
-    document.getElementById('card-front-tags').innerHTML =
-      `<span class="chip">${App.esc(w.scene)}</span><span class="chip">${App.esc(w.level || '')}</span>`;
+
+    const ex = this.primaryExample(w);
+    const exampleHead = document.querySelector('.card-back .example-head');
+    document.getElementById('card-example-ar').textContent = ex.ar;
+    document.getElementById('card-example-zh').textContent = ex.zh;
+    if (exampleHead) exampleHead.classList.toggle('hidden', !ex.ar);
+    document.getElementById('btn-tts-example').disabled = !ex.ar;
+
+    this.fillDrawer(w);
     this.renderProgress();
+    this.updateContinue();
+    this.saveSession();
+  },
+
+  fillDrawer(w) {
+    document.getElementById('drawer-title').textContent = w.ar || '词条详情';
+    document.getElementById('drawer-subtitle').textContent = w.meaning_zh || '';
+    document.getElementById('drawer-meaning').textContent = w.meaning_zh || '—';
+
+    const meta = [
+      w.pos ? `<span class="chip">${App.esc(w.pos)}</span>` : '',
+      w.gender ? `<span class="chip">${App.esc(w.gender)}</span>` : '',
+      w.plural && w.plural !== '—' ? `<span class="chip" dir="rtl">复数 ${App.esc(w.plural)}</span>` : '',
+      w.register ? `<span class="chip">${App.esc(this.registerLabels[w.register] || w.register)}</span>` : '',
+      w.scene ? `<span class="chip">${App.esc(w.scene)}</span>` : '',
+      w.level ? `<span class="chip">${App.esc(w.level)}</span>` : '',
+      w.status ? `<span class="chip">${App.esc(w.status)}</span>` : ''
+    ].filter(Boolean).join('');
+    document.getElementById('drawer-meta').innerHTML = meta;
+    document.getElementById('drawer-meta-wrap').classList.toggle('hidden', !meta);
+
+    const collocations = (w.collocations || []).filter(Boolean);
+    document.getElementById('drawer-collocations').innerHTML = collocations.map((c) =>
+      `<span class="chip" dir="rtl">${App.esc(c)}</span>`
+    ).join('');
+    document.getElementById('drawer-collocations-wrap').classList.toggle('hidden', !collocations.length);
+
+    const dialects = (w.dialect_variants || []).filter(Boolean);
+    document.getElementById('drawer-dialects').innerHTML = dialects.map((v) =>
+      `<span class="chip" dir="rtl">${App.esc(v)}</span>`
+    ).join('');
+    document.getElementById('drawer-dialects-wrap').classList.toggle('hidden', !dialects.length);
+
+    const examples = Array.isArray(w.examples) && w.examples.length
+      ? w.examples.map((x) => ({ ar: x.ar || x.example_ar || '', zh: x.zh || x.example_zh || '' })).filter((x) => x.ar)
+      : (w.example_ar ? [{ ar: w.example_ar, zh: w.example_zh || '' }] : []);
+    document.getElementById('drawer-examples').innerHTML = examples.map((x) =>
+      `<div class="drawer-example"><div class="ar" dir="rtl">${App.esc(x.ar)}</div>${x.zh ? `<div class="zh">${App.esc(x.zh)}</div>` : ''}</div>`
+    ).join('');
+    document.getElementById('drawer-examples-wrap').classList.toggle('hidden', !examples.length);
+
+    const root = w.root && w.root !== '—' ? w.root : '';
+    document.getElementById('drawer-root').textContent = root || '暂无词根信息；可在“词根词族”中继续检索。';
+    document.getElementById('drawer-root-wrap').classList.remove('hidden');
+
+    const note = w.note && w.note !== '—' ? w.note : '';
+    document.getElementById('drawer-note').textContent = note || '暂无备注。';
+    document.getElementById('drawer-note-wrap').classList.toggle('hidden', !note);
+  },
+
+  openDetail() {
+    const w = this.queue[this.index];
+    if (!w) return;
+    this.fillDrawer(w);
+    document.getElementById('detail-drawer').classList.remove('hidden');
+  },
+
+  closeDetail() {
+    document.getElementById('detail-drawer').classList.add('hidden');
   },
 
   renderSummary() {
@@ -143549,10 +144044,14 @@ const Cards = {
     await DB.put('words', w);
     await DB.put('review_log', { ts: new Date().toISOString(), word_id: w.id, grade: g });
     await App.refreshWords();
-    if (!this._session) this._session = { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    if (!this._session) this._session = { active: true, total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
     this._session.total += 1;
     this._session[g] = (this._session[g] || 0) + 1;
     this.index += 1;
+    if (this.index >= this.queue.length) {
+      this.clearSession();
+      if (this._session) this._session.active = false;
+    }
     this.showCurrent();
     this.renderHero(await DB.getAll('review_log'));
   }
