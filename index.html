@@ -229,6 +229,70 @@ button, select, input, textarea { font: inherit; }
 .mini-track { height: 5px; overflow: hidden; border-radius: 999px; background: var(--chip-2); }
 .mini-track i { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, var(--primary), var(--success)); transition: width .28s ease; }
 
+/* 今日任务面板 */
+.today-panel {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--primary) 12%, var(--surface)), var(--surface));
+  border: 1px solid color-mix(in srgb, var(--primary) 18%, var(--border));
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 12px;
+}
+.today-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.today-kicker { margin: 0 0 4px; color: var(--primary); font-size: 11px; font-weight: 900; letter-spacing: .08em; }
+.today-head h2 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 900; }
+.today-count { flex: 0 0 auto; min-width: 68px; text-align: center; padding: 9px 10px; border-radius: 16px; background: var(--primary); color: var(--primary-contrast); }
+.today-count b { display: block; font-size: 24px; line-height: 1; font-variant-numeric: tabular-nums; }
+.today-count span { display: block; margin-top: 4px; font-size: 10.5px; font-weight: 800; opacity: .86; }
+.today-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; margin: 14px 0 12px; }
+.today-metrics div { background: color-mix(in srgb, var(--surface) 78%, transparent); border: 1px solid var(--border); border-radius: 13px; padding: 9px 6px; text-align: center; }
+.today-metrics b { display: block; font-size: 16px; line-height: 1.1; font-variant-numeric: tabular-nums; color: var(--text); }
+.today-metrics span { display: block; margin-top: 4px; color: var(--muted); font-size: 10px; font-weight: 800; }
+.today-progress-label { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 6px; color: var(--muted); font-size: 11px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.today-actions { display: grid; grid-template-columns: 1.2fr .8fr; gap: 8px; margin-top: 13px; }
+.today-actions button { min-height: 44px; border-radius: 13px; }
+
+/* 卡片核心信息 */
+.card-core { display: flex; flex-direction: column; gap: 7px; }
+.core-collocation {
+  min-height: 42px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--primary) 9%, var(--surface-2));
+  border: 1px solid color-mix(in srgb, var(--primary) 14%, var(--border));
+  font-size: 16px;
+  line-height: 1.75;
+  font-weight: 800;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.core-collocation.empty { color: var(--muted); font-size: 13px; font-weight: 700; }
+.card-details { border-top: 1px dashed var(--border-strong); padding-top: 10px; }
+.card-details summary { cursor: pointer; color: var(--primary); font-size: 12.5px; font-weight: 900; line-height: 1.5; user-select: none; }
+.card-details[open] summary { margin-bottom: 10px; }
+.card-details .card-section-title { margin: 10px 0 7px; }
+.card-details .card-note { margin-top: 10px; }
+
+/* 复习结算 */
+.review-summary {
+  margin: auto 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  padding: 26px 20px;
+  text-align: center;
+}
+.summary-mark { width: 54px; height: 54px; margin: 0 auto 12px; display: grid; place-items: center; border-radius: 50%; background: var(--success-soft); color: var(--success); font-size: 28px; font-weight: 900; }
+.review-summary h3 { margin: 0 0 8px; font-size: 22px; }
+.review-summary p { margin: 0 auto 18px; max-width: 340px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 18px; }
+.summary-grid div { background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; padding: 11px 6px; }
+.summary-grid b { display: block; font-size: 20px; color: var(--primary); font-variant-numeric: tabular-nums; }
+.summary-grid span { display: block; margin-top: 4px; color: var(--muted); font-size: 10.5px; font-weight: 800; }
+.summary-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.summary-actions button { min-height: 44px; border-radius: 13px; }
+
 /* 搜索与筛选 */
 .search-row { position: relative; display: flex; }
 .search-icon {
@@ -439,6 +503,16 @@ button:disabled { cursor: default; opacity: .55; }
   text-align: left;
   gap: 10px;
 }
+.card-back .card-meaning {
+  padding: 11px 13px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--primary) 8%, var(--surface-2));
+  border: 1px solid color-mix(in srgb, var(--primary) 13%, var(--border));
+}
+.card-back .card-core { flex: 0 0 auto; }
+.card-back .example-head { margin-top: 1px; }
+.card-back .example-ar { max-height: 158px; overflow-y: auto; }
+.card-back .card-details { margin-top: 2px; }
 .card-back-title { display: flex; flex-direction: column; gap: 4px; padding-bottom: 11px; border-bottom: 1px solid var(--border); }
 .back-ar { font-size: 21px; font-weight: 800; line-height: 1.9; direction: rtl; text-align: right; overflow-wrap: anywhere; }
 .back-translit { color: var(--muted); font-size: 12px; direction: ltr; text-align: right; font-weight: 650; }
@@ -913,8 +987,10 @@ button:disabled { cursor: default; opacity: .55; }
 
 @media (max-width: 380px) {
   .app-main { padding-inline: 11px; }
-  .review-strip { gap: 8px; padding: 11px; }
-  .strip-progress { width: 92px; }
+  .today-panel { padding: 13px; }
+  .today-metrics { gap: 5px; }
+  .today-metrics b { font-size: 15px; }
+  .today-actions { grid-template-columns: 1fr; }
   .filter-details .control-row { grid-template-columns: 1fr; }
   .stat-grid { grid-template-columns: repeat(2, 1fr); }
   .quick-prompts { grid-template-columns: 1fr; }
@@ -1000,20 +1076,27 @@ button:disabled { cursor: default; opacity: .55; }
 
     <!-- 词卡复习页 -->
     <section id="cards" class="view active">
-      <div class="review-strip">
-        <div class="strip-stat">
-          <b id="hero-due">0</b>
-          <span>待复习</span>
+      <div class="today-panel" id="today-panel">
+        <div class="today-head">
+          <div>
+            <p class="today-kicker">今日复习</p>
+            <h2 id="today-title">准备开始</h2>
+          </div>
+          <div class="today-count"><b id="hero-due">0</b><span>待复习</span></div>
         </div>
-        <div class="strip-sep" aria-hidden="true"></div>
-        <div class="strip-stat">
-          <b id="hero-streak">0</b>
-          <span>连续天数</span>
+        <div class="today-metrics">
+          <div><b id="today-done">0</b><span>已完成</span></div>
+          <div><b id="today-new">0</b><span>新词</span></div>
+          <div><b id="hero-streak">0</b><span>连续天数</span></div>
+          <div><b id="today-minutes">0</b><span>预计分钟</span></div>
         </div>
-        <div class="strip-spacer"></div>
-        <div class="strip-progress">
-          <span id="hero-progress">0 / 0</span>
+        <div class="today-progress">
+          <div class="today-progress-label"><span id="hero-progress">0 / 0</span><span id="today-percent">0%</span></div>
           <div class="mini-track" aria-hidden="true"><i id="hero-bar"></i></div>
+        </div>
+        <div class="today-actions">
+          <button id="btn-start-due" class="btn-primary" type="button">开始今日复习</button>
+          <button id="btn-start-new" class="btn-secondary" type="button">学习新词</button>
         </div>
       </div>
       <div class="search-row">
@@ -1042,6 +1125,20 @@ button:disabled { cursor: default; opacity: .55; }
       </details>
       <div id="card-progress" class="progress sr-only" aria-live="polite"></div>
       <div id="card-empty" class="empty hidden"></div>
+      <div id="review-summary" class="review-summary hidden">
+        <div class="summary-mark">✓</div>
+        <h3 id="summary-title">本轮复习完成</h3>
+        <p id="summary-desc">已记录本次评分，下一轮会按遗忘情况自动安排。</p>
+        <div class="summary-grid">
+          <div><b id="summary-total">0</b><span>本轮词数</span></div>
+          <div><b id="summary-forgot">0</b><span>需要巩固</span></div>
+          <div><b id="summary-mastered">0</b><span>已掌握</span></div>
+        </div>
+        <div class="summary-actions">
+          <button id="btn-summary-again" class="btn-primary" type="button">再练一轮</button>
+          <button id="btn-summary-browse" class="btn-secondary" type="button">浏览词库</button>
+        </div>
+      </div>
       <div id="card" class="card" tabindex="0">
         <div class="card-inner">
           <div class="card-face card-front" dir="rtl">
@@ -1058,10 +1155,12 @@ button:disabled { cursor: default; opacity: .55; }
             </div>
             <div id="card-meaning" class="card-meaning"></div>
             <div id="card-meta" class="chip-row meta-row"></div>
-            <div id="collocations-title" class="card-section-title">常用搭配</div>
-            <div id="card-collocations" class="chip-row"></div>
+            <div class="card-core">
+              <div class="card-section-title">核心搭配</div>
+              <div id="card-core-collocation" class="core-collocation" dir="rtl"></div>
+            </div>
             <div class="example-head">
-              <div class="card-section-title">场景例句</div>
+              <div class="card-section-title">商务例句</div>
               <button id="btn-tts-example" class="mini-btn example-tts" aria-label="朗读阿语例句">
                 <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12"/></svg>
                 <span>朗读</span>
@@ -1069,7 +1168,12 @@ button:disabled { cursor: default; opacity: .55; }
             </div>
             <div id="card-example-ar" class="example-ar" dir="rtl"></div>
             <div id="card-example-zh" class="example-zh" dir="ltr"></div>
-            <div id="card-note" class="card-note"></div>
+            <details id="card-details" class="card-details">
+              <summary>展开全部搭配、备注与词根信息</summary>
+              <div id="collocations-title" class="card-section-title">常用搭配</div>
+              <div id="card-collocations" class="chip-row"></div>
+              <div id="card-note" class="card-note"></div>
+            </details>
           </div>
         </div>
       </div>
@@ -141701,7 +141805,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.3.4',
+  APP_VERSION: '14.3.5',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -143153,6 +143257,8 @@ const Cards = {
   index: 0,
   _bound: false,
   _filterKey: '',
+  _session: null,
+  _touchStart: null,
   registerLabels: {
     MSA: '标准语 MSA',
     Egyptian: '埃及方言',
@@ -143181,14 +143287,14 @@ const Cards = {
     if (mode === 'due') list = SRS.dueList(list);
     list.sort((a, b) => SRS.dueTime(a) - SRS.dueTime(b));
 
-    if (key !== this._filterKey) {
-      this.queue = list;
+    const preserve = key === this._filterKey;
+    if (!preserve) {
       this.index = 0;
-      this._filterKey = key;
-    } else {
-      this.queue = list;
-      if (this.index >= this.queue.length) this.index = 0;
+      this._session = null;
     }
+    this.queue = list;
+    if (this.index >= this.queue.length) this.index = 0;
+    this._filterKey = key;
     this.renderHero(logs);
     this.showCurrent();
   },
@@ -143200,24 +143306,56 @@ const Cards = {
       document.getElementById(id).addEventListener('change', () => { this._filterKey = ''; this.render(); });
     });
     document.getElementById('card-search').addEventListener('input', () => { this._filterKey = ''; this.render(); });
-    document.getElementById('card').addEventListener('click', () => this.flip());
+    document.getElementById('card').addEventListener('click', (e) => {
+      if (e.target.closest('button, a, summary, input, select, textarea')) return;
+      this.flip();
+    });
     document.getElementById('btn-forgot').addEventListener('click', () => this.grade('forgot'));
     document.getElementById('btn-vague').addEventListener('click', () => this.grade('vague'));
     document.getElementById('btn-know').addEventListener('click', () => this.grade('know'));
     document.getElementById('btn-mastered').addEventListener('click', () => this.grade('mastered'));
+    document.getElementById('btn-start-due').addEventListener('click', () => this.startDue());
+    document.getElementById('btn-start-new').addEventListener('click', () => this.startNew());
+    document.getElementById('btn-summary-again').addEventListener('click', () => this.restartSession());
+    document.getElementById('btn-summary-browse').addEventListener('click', () => {
+      document.getElementById('card-mode').value = 'all';
+      this._filterKey = '';
+      this.render();
+    });
     document.getElementById('btn-tts-card').addEventListener('click', async (e) => {
       e.stopPropagation();
       const w = this.queue[this.index];
-      if (w) {
-        await TTS.speak(w.ar, Settings.get().ttsRate, w.register, { word: w, kind: 'word' });
-      }
+      if (w) await TTS.speak(w.ar, Settings.get().ttsRate, w.register, { word: w, kind: 'word' });
     });
     document.getElementById('btn-tts-example').addEventListener('click', async (e) => {
       e.stopPropagation();
       const w = this.queue[this.index];
-      if (w && w.example_ar) {
-        await TTS.speak(w.example_ar, Settings.get().ttsRate, w.register, { word: w, kind: 'example' });
-      }
+      if (w && w.example_ar) await TTS.speak(w.example_ar, Settings.get().ttsRate, w.register, { word: w, kind: 'example' });
+    });
+    const card = document.getElementById('card');
+    card.addEventListener('touchstart', (e) => {
+      if (e.target.closest('button, a, summary, input, select, textarea')) return;
+      const t = e.changedTouches[0];
+      this._touchStart = { x: t.clientX, y: t.clientY, time: Date.now() };
+    }, { passive: true });
+    card.addEventListener('touchend', (e) => {
+      if (!this._touchStart) return;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - this._touchStart.x;
+      const dy = t.clientY - this._touchStart.y;
+      const dt = Date.now() - this._touchStart.time;
+      this._touchStart = null;
+      if (dt > 650 || Math.abs(dx) < 58 || Math.abs(dx) < Math.abs(dy) * 1.3) return;
+      if (dx < 0) this.grade('forgot');
+      else this.grade('know');
+    }, { passive: true });
+    document.addEventListener('keydown', (e) => {
+      if (!document.getElementById('cards').classList.contains('active')) return;
+      if (e.target.closest('input, select, textarea, button, summary')) return;
+      if (e.key === 'ArrowLeft') this.grade('forgot');
+      if (e.key === 'ArrowRight') this.grade('know');
+      if (e.key === 'ArrowUp') this.grade('mastered');
+      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); this.flip(); }
     });
   },
 
@@ -143235,12 +143373,40 @@ const Cards = {
     }
   },
 
-  renderHero(logs) {
-    const due = SRS.dueList(App.words).length;
+  dayKey(date = new Date()) {
+    const y = date.getFullYear();
+    const m = String(date.getMonth() + 1).padStart(2, '0');
+    const d = String(date.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  },
+
+  isToday(ts) {
+    if (!ts) return false;
+    return this.dayKey(new Date(ts)) === this.dayKey();
+  },
+
+  async renderHero(logs) {
+    const due = SRS.dueList(App.words);
+    const newWords = App.words.filter((w) => !w.srs || !w.srs.reps);
+    const todayLogs = (logs || []).filter((l) => this.isToday(l.ts));
+    const done = todayLogs.length;
+    const streak = Stats.streak(logs || []);
     const dueEl = document.getElementById('hero-due');
     const streakEl = document.getElementById('hero-streak');
-    if (dueEl) dueEl.textContent = due;
-    if (streakEl) streakEl.textContent = Stats.streak(logs || []);
+    const doneEl = document.getElementById('today-done');
+    const newEl = document.getElementById('today-new');
+    const minEl = document.getElementById('today-minutes');
+    const titleEl = document.getElementById('today-title');
+    if (dueEl) dueEl.textContent = due.length;
+    if (streakEl) streakEl.textContent = streak;
+    if (doneEl) doneEl.textContent = done;
+    if (newEl) newEl.textContent = newWords.length;
+    if (minEl) minEl.textContent = Math.max(1, Math.ceil(due.length * 0.35));
+    if (titleEl) {
+      titleEl.textContent = due.length
+        ? `今天还有 ${due.length} 个词待处理`
+        : (newWords.length ? '今日复习已完成，可继续学新词' : '今日任务已完成');
+    }
     this.renderProgress();
   },
 
@@ -143251,9 +143417,38 @@ const Cards = {
     const progress = document.getElementById('card-progress');
     const hero = document.getElementById('hero-progress');
     const bar = document.getElementById('hero-bar');
+    const percent = document.getElementById('today-percent');
     if (progress) progress.textContent = text;
     if (hero) hero.textContent = text;
-    if (bar) bar.style.width = total ? `${(current / total) * 100}%` : '0%';
+    const pct = total ? Math.round((current / total) * 100) : 0;
+    if (bar) bar.style.width = `${pct}%`;
+    if (percent) percent.textContent = `${pct}%`;
+  },
+
+  startDue() {
+    document.getElementById('card-mode').value = 'due';
+    document.getElementById('card-search').value = '';
+    ['card-scene', 'card-status', 'card-level'].forEach((id) => { document.getElementById(id).value = 'all'; });
+    this._filterKey = '';
+    this._session = { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    this.render();
+  },
+
+  startNew() {
+    document.getElementById('card-mode').value = 'all';
+    document.getElementById('card-status').value = '新词';
+    document.getElementById('card-search').value = '';
+    document.getElementById('card-scene').value = 'all';
+    document.getElementById('card-level').value = 'all';
+    this._filterKey = '';
+    this._session = { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    this.render();
+  },
+
+  restartSession() {
+    this._session = { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    this.index = 0;
+    this.showCurrent();
   },
 
   flip() {
@@ -143265,19 +143460,31 @@ const Cards = {
     const empty = document.getElementById('card-empty');
     const card = document.getElementById('card');
     const actions = document.getElementById('card-actions');
+    const summary = document.getElementById('review-summary');
     const w = this.queue[this.index];
 
     if (!w) {
       empty.classList.remove('hidden');
       card.classList.add('hidden');
       actions.classList.add('hidden');
-      empty.textContent = '当前筛选下没有词条；切换筛选或回到“到期复习”查看。';
+      if (this._session && this._session.total) {
+        summary.classList.remove('hidden');
+        empty.classList.add('hidden');
+        this.renderSummary();
+      } else {
+        summary.classList.add('hidden');
+        empty.textContent = '当前筛选下没有词条；可切换到“到期复习”或“全部浏览”。';
+      }
+      this.renderProgress();
       return;
     }
     empty.classList.add('hidden');
+    summary.classList.add('hidden');
     card.classList.remove('hidden');
     actions.classList.remove('hidden');
     document.querySelector('#card .card-inner').classList.remove('flipped');
+    const details = document.getElementById('card-details');
+    if (details) details.open = false;
 
     document.getElementById('card-ar').textContent = w.ar;
     document.getElementById('card-translit').textContent = '';
@@ -143299,18 +143506,40 @@ const Cards = {
       w.plural && w.plural !== '—' ? `<span class="chip" dir="rtl">复数 ${App.esc(w.plural)}</span>` : ''
     ].filter(Boolean);
     document.getElementById('card-meta').innerHTML = metaChips.join('');
+
+    const core = (w.collocations || []).filter(Boolean)[0] || (w.dialect_variants || []).filter(Boolean)[0] || '';
+    const coreEl = document.getElementById('card-core-collocation');
+    if (core) {
+      coreEl.textContent = core;
+      coreEl.classList.remove('empty');
+    } else {
+      coreEl.textContent = '暂无核心搭配，可在完整详情中查看词根与备注。';
+      coreEl.classList.add('empty');
+    }
     document.getElementById('card-collocations').innerHTML = coll + vars;
     const exampleBtn = document.getElementById('btn-tts-example');
     document.getElementById('card-example-ar').textContent = w.example_ar || '';
     document.getElementById('card-example-zh').textContent = w.example_zh || '';
     if (exampleBtn) exampleBtn.disabled = !w.example_ar;
-    document.getElementById('card-note').textContent = w.note && w.note !== '—' ? w.note : '';
-    document.getElementById('card-note').classList.toggle('hidden', !w.note || w.note === '—');
+    const noteEl = document.getElementById('card-note');
+    noteEl.textContent = w.note && w.note !== '—' ? w.note : '';
+    noteEl.classList.toggle('hidden', !w.note || w.note === '—');
     document.getElementById('card-tags').innerHTML =
       `<span class="chip">${App.esc(w.scene)}</span><span class="chip">${App.esc(this.registerLabels[w.register] || w.register)}</span><span class="chip">${App.esc(w.level || '')}</span><span class="chip">${App.esc(w.status || '')}</span>`;
     document.getElementById('card-front-tags').innerHTML =
       `<span class="chip">${App.esc(w.scene)}</span><span class="chip">${App.esc(w.level || '')}</span>`;
     this.renderProgress();
+  },
+
+  renderSummary() {
+    const s = this._session || { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    document.getElementById('summary-total').textContent = s.total;
+    document.getElementById('summary-forgot').textContent = s.forgot + s.vague;
+    document.getElementById('summary-mastered').textContent = s.mastered;
+    document.getElementById('summary-title').textContent = s.forgot + s.vague ? '本轮已完成，重点巩固易忘词' : '本轮复习完成';
+    document.getElementById('summary-desc').textContent = s.forgot + s.vague
+      ? `有 ${s.forgot + s.vague} 个词被标记为生疏或模糊，系统会按更短间隔再次安排。`
+      : '本次评分已记录，下一轮会按遗忘曲线自动安排。';
   },
 
   async grade(g) {
@@ -143320,8 +143549,12 @@ const Cards = {
     await DB.put('words', w);
     await DB.put('review_log', { ts: new Date().toISOString(), word_id: w.id, grade: g });
     await App.refreshWords();
+    if (!this._session) this._session = { total: 0, forgot: 0, vague: 0, know: 0, mastered: 0 };
+    this._session.total += 1;
+    this._session[g] = (this._session[g] || 0) + 1;
     this.index += 1;
     this.showCurrent();
+    this.renderHero(await DB.getAll('review_log'));
   }
 };
 
