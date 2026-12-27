@@ -1,7 +1,7 @@
 {
-  "name": "阿语外贸词卡",
-  "short_name": "阿语词卡",
-  "description": "设备、灯具、报价、物流场景阿拉伯语词卡",
+  "name": "阿语商务辞库",
+  "short_name": "商务辞库",
+  "description": "面向外贸谈判、合同、报价、付款、交期、索赔与物流的阿拉伯语商务词汇数据库",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

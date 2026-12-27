@@ -5,7 +5,7 @@
   <link rel="manifest" href="manifest.webmanifest">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f3f7f5">
-  <title>阿语外贸口语词卡</title>
+  <title>阿语商务辞库 · Arabic Business Lexicon</title>
         <style>
 :root {
   --bg: #f4f7f6;
@@ -875,12 +875,18 @@ button:disabled { cursor: default; opacity: .55; }
 .distinction-title, .root-title { margin: 0; font-size: 15.5px; line-height: 1.45; }
 .distinction-domain, .root-domain { flex: 0 0 auto; font-size: 11px; font-weight: 800; color: var(--accent); background: var(--soft); border-radius: 999px; padding: 4px 8px; }
 .distinction-rows { display: flex; flex-direction: column; gap: 8px; }
-.distinction-row { border-top: 1px dashed var(--border); padding-top: 9px; display: grid; grid-template-columns: minmax(112px, 0.8fr) minmax(0, 1.2fr); gap: 8px 12px; }
-.distinction-word { font-size: 17px; font-weight: 900; direction: rtl; text-align: right; line-height: 1.6; }
+.distinction-item { border: 1px solid var(--border); border-radius: 13px; overflow: hidden; background: var(--surface); }
+.distinction-trigger { width: 100%; min-height: 54px; border: 0; background: transparent; color: var(--text); padding: 10px 12px; display: grid; grid-template-columns: minmax(0, 1fr) 22px; align-items: center; gap: 10px; text-align: right; }
+.distinction-trigger:hover { background: var(--chip); }
+.distinction-word { font-size: 18px; font-weight: 900; direction: rtl; text-align: right; line-height: 1.55; overflow-wrap: anywhere; }
 .distinction-word small { display: block; margin-top: 2px; font-size: 11.5px; color: var(--muted); font-weight: 700; direction: ltr; text-align: left; }
-.distinction-body { font-size: 13px; line-height: 1.65; color: var(--text); }
+.distinction-chevron { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; color: var(--primary); background: var(--soft); font-size: 15px; font-weight: 900; transition: transform .18s ease; }
+.distinction-item.open .distinction-chevron { transform: rotate(180deg); }
+.distinction-detail { display: none; padding: 0 12px 12px; border-top: 1px dashed var(--border); }
+.distinction-item.open .distinction-detail { display: block; }
+.distinction-body { padding-top: 10px; font-size: 13px; line-height: 1.65; color: var(--text); }
 .distinction-body b { color: var(--primary); }
-.example-line { margin-top: 5px; padding: 8px 10px; border-radius: 10px; background: var(--soft); direction: rtl; text-align: right; font-size: 13px; line-height: 1.7; }
+.example-line { margin-top: 7px; padding: 9px 10px; border-radius: 10px; background: var(--soft); direction: rtl; text-align: right; font-size: 13px; line-height: 1.7; }
 .root-words { display: flex; flex-wrap: wrap; gap: 7px; }
 .root-chip { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; padding: 6px 10px; font-size: 13px; font-weight: 800; direction: rtl; }
 .root-chip small { color: var(--muted); font-weight: 700; margin-inline-start: 5px; }
@@ -922,8 +928,8 @@ button:disabled { cursor: default; opacity: .55; }
     <div class="brand">
       <div class="brand-mark" aria-hidden="true">ع</div>
       <div class="brand-text">
-        <h1>阿语外贸词卡</h1>
-        <p>设备 · 灯具 · 报价 · 物流</p>
+        <h1>阿语商务辞库</h1>
+        <p>Arabic Business Lexicon · 合同 · 报价 · 履约</p>
       </div>
     </div>
     <span class="status-pill"><i></i>离线可用</span>
@@ -141689,7 +141695,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.3.0',
+  APP_VERSION: '14.3.1',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -142400,6 +142406,13 @@ const Business = {
     document.getElementById('distinction-domain').addEventListener('change', () => this.renderDistinctions());
     document.getElementById('root-search').addEventListener('input', () => this.renderRoots());
     document.getElementById('root-domain').addEventListener('change', () => this.renderRoots());
+    document.getElementById('distinction-list').addEventListener('click', (event) => {
+      const trigger = event.target.closest('.distinction-trigger');
+      if (!trigger) return;
+      const item = trigger.closest('.distinction-item');
+      const open = item.classList.toggle('open');
+      trigger.setAttribute('aria-expanded', String(open));
+    });
     document.getElementById('btn-analyze').addEventListener('click', () => this.analyze());
     document.getElementById('btn-analyze-clear').addEventListener('click', () => {
       document.getElementById('analyzer-input').value = '';
@@ -142439,6 +142452,7 @@ const Business = {
       list.innerHTML = `<div class="empty-hint"><p>没有匹配的辨析项。</p></div>`;
       return;
     }
+    const shouldExpand = Boolean(q);
     list.innerHTML = items.map((group) => `
       <article class="distinction-card">
         <div class="distinction-head">
@@ -142446,13 +142460,18 @@ const Business = {
           <span class="distinction-domain">${App.esc(group.domain)}</span>
         </div>
         <div class="distinction-rows">
-          ${group.rows.map((row) => `
-            <div class="distinction-row">
-              <div class="distinction-word">${App.esc(row.ar)}<small>${App.esc(row.en)}</small></div>
-              <div class="distinction-body">
-                <b>区别：</b>${App.esc(row.zh)}<br>
-                <b>用法：</b>${App.esc(row.use)}
-                <div class="example-line">${App.esc(row.example)}</div>
+          ${group.rows.map((row, index) => `
+            <div class="distinction-item${shouldExpand ? ' open' : ''}" data-distinction-item="${group.domain}-${index}">
+              <button class="distinction-trigger" type="button" aria-expanded="${shouldExpand}" aria-controls="distinction-detail-${group.domain}-${index}">
+                <span class="distinction-word">${App.esc(row.ar)}<small>${App.esc(row.en)}</small></span>
+                <span class="distinction-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div class="distinction-detail" id="distinction-detail-${group.domain}-${index}">
+                <div class="distinction-body">
+                  <b>区别：</b>${App.esc(row.zh)}<br>
+                  <b>用法：</b>${App.esc(row.use)}
+                  <div class="example-line">${App.esc(row.example)}</div>
+                </div>
               </div>
             </div>`).join('')}
         </div>
