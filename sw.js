@@ -1,4 +1,4 @@
-const CACHE = 'arabic-trade-cards-v81';
+const CACHE = 'arabic-trade-cards-v82';
 const CORE = [
   './index.html',
   './lexicon.json',
