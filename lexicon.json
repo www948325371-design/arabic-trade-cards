@@ -71745,7 +71745,7 @@
     },
     {
       "id": "w1665",
-      "ar": "حديد على شكل حرف I / قناة حديدية",
+      "ar": "حديد على شكل الحرف اللاتيني آي / قناة حديدية",
       "translit": "hadid 'ala shakl harf I / qana hadidiyya",
       "root": "ق-ن-ا-ة",
       "pos": "名词短语",
@@ -71757,8 +71757,8 @@
       "collocations": [
         "حديد"
       ],
-      "example_ar": "يُستخدم في الهياكل.",
-      "example_zh": "工字铁、槽铁。",
+      "example_ar": "يُستخدم الحديد على شكل الحرف اللاتيني آي في الهياكل المعدنية.",
+      "example_zh": "工字铁、槽铁用于金属结构中。",
       "level": "C2",
       "scene": "工业",
       "note": "原书阿语为图片，按中文词目补标准语；冶金术语按行业常用译法",
@@ -71773,16 +71773,16 @@
         "grade": null
       },
       "dictionary_id": "zh-ar-classified",
-      "ar_plain": "حديد على شكل حرف I / قناة حديدية",
-      "example_ar_plain": "يستخدم في الهياكل.",
+      "ar_plain": "حديد على شكل الحرف اللاتيني آي / قناة حديدية",
+      "example_ar_plain": "يستخدم الحديد على شكل الحرف اللاتيني آي في الهياكل المعدنية.",
       "vocalization_status": "partial",
       "example_vocalization_status": "full",
       "word_audio_status": "ready",
       "word_audio_duration_ms": 4752.0,
       "word_audio_sha256": "e910f65855b037460834847769f397a00c9bd2935aafef735714ed0d243bffc9",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2688.0,
-      "example_audio_sha256": "8335b0eebb03ecc1051d8f275b64de530c17390c059357431e3586478e4dfb88",
+      "example_audio_duration_ms": 5376,
+      "example_audio_sha256": "9d128d55291a6fe7f0fcfa19f4be8e833758050d35a5a249bedb9461ebe36d1e",
       "word_audio": "audio/words/w1665.mp3",
       "example_audio": "audio/examples/w1665-example.mp3"
     },
@@ -81334,7 +81334,7 @@
     },
     {
       "id": "w1888",
-      "ar": "سيارة هونغqi",
+      "ar": "سيارة هونغ تشي",
       "translit": "sayyara hongqi",
       "root": "ه-و-ن-غ-ق-ي",
       "pos": "专有名词",
@@ -81346,8 +81346,8 @@
       "collocations": [
         "علامة تجارية"
       ],
-      "example_ar": "هونغqi علامة صينية.",
-      "example_zh": "红旗牌轿车。",
+      "example_ar": "هونغ تشي علامة تجارية صينية.",
+      "example_zh": "红旗是中国品牌。",
       "level": "C1",
       "scene": "工业",
       "note": "原书阿语为图片，按中文词目补标准语；汽车术语按行业常用译法",
@@ -81362,16 +81362,16 @@
         "grade": null
       },
       "dictionary_id": "zh-ar-classified",
-      "ar_plain": "سيارة هونغqi",
-      "example_ar_plain": "هونغqi علامة صينية.",
+      "ar_plain": "سيارة هونغ تشي",
+      "example_ar_plain": "هونغ تشي علامة تجارية صينية.",
       "vocalization_status": "partial",
-      "example_vocalization_status": "partial",
+      "example_vocalization_status": "full",
       "word_audio_status": "ready",
       "word_audio_duration_ms": 2208.0,
       "word_audio_sha256": "d0016c7f067a56f2ff92e703b85f8bdc552ff4e865b61ef3e6ef28f3ea7d7b8d",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2808.0,
-      "example_audio_sha256": "f8b7c889d46ed70a0cb6734351ebf2245222a4e53aa9e7a9450d888869f2a665",
+      "example_audio_duration_ms": 3864,
+      "example_audio_sha256": "ffce93881ae771f423f7680393a6015622f7c5a70f717b4433e7a983122905a7",
       "word_audio": "audio/words/w1888.mp3",
       "example_audio": "audio/examples/w1888-example.mp3"
     },
@@ -86064,7 +86064,7 @@
     },
     {
       "id": "w1998",
-      "ar": "سير على شكل حرف V",
+      "ar": "سير على شكل الحرف اللاتيني في",
       "translit": "sayr 'ala shakl harf V",
       "root": "ش-ك-ل",
       "pos": "名词短语",
@@ -86076,8 +86076,8 @@
       "collocations": [
         "سير"
       ],
-      "example_ar": "ينقل الحركة بين البكرات.",
-      "example_zh": "V形扇带。",
+      "example_ar": "ينقل السير على شكل الحرف اللاتيني في الحركة بين البكرات.",
+      "example_zh": "V 形带在带轮之间传递动力。",
       "level": "C2",
       "scene": "工业",
       "note": "原书阿语为图片，按中文词目补标准语；汽车术语按行业常用译法",
@@ -86092,16 +86092,16 @@
         "grade": null
       },
       "dictionary_id": "zh-ar-classified",
-      "ar_plain": "سير على شكل حرف V",
-      "example_ar_plain": "ينقل الحركة بين البكرات.",
+      "ar_plain": "سير على شكل الحرف اللاتيني في",
+      "example_ar_plain": "ينقل السير على شكل الحرف اللاتيني في الحركة بين البكرات.",
       "vocalization_status": "partial",
-      "example_vocalization_status": "partial",
+      "example_vocalization_status": "full",
       "word_audio_status": "ready",
       "word_audio_duration_ms": 2928.0,
       "word_audio_sha256": "3893012cbb261cda9a0a207657c1f214e9cb444f487051692b509ed2de05d83c",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 3240.0,
-      "example_audio_sha256": "24310d6fd7cfd09c3907f84ccfcd4395fd37a4234f0f0cec461354318b89f915",
+      "example_audio_duration_ms": 5184,
+      "example_audio_sha256": "321314058a20f37d4e26569ea56849a5e5d0a03a6d0c552c43c28f8eed7c0772",
       "word_audio": "audio/words/w1998.mp3",
       "example_audio": "audio/examples/w1998-example.mp3"
     },
@@ -104222,8 +104222,8 @@
       "collocations": [
         "هيدروكسيد"
       ],
-      "example_ar": "مركب يحتوي على OH.",
-      "example_zh": "氢氧化物。",
+      "example_ar": "مركب كيميائي يحتوي على مجموعة الهيدروكسيل.",
+      "example_zh": "含有羟基的化合物。",
       "level": "C2",
       "scene": "工业",
       "note": "原书阿语为图片，按中文词目补标准语；化工术语按行业常用译法",
@@ -104239,15 +104239,15 @@
       },
       "dictionary_id": "zh-ar-classified",
       "ar_plain": "هيدروكسيد",
-      "example_ar_plain": "مركب يحتوي على OH.",
+      "example_ar_plain": "مركب كيميائي يحتوي على مجموعة الهيدروكسيل.",
       "vocalization_status": "partial",
-      "example_vocalization_status": "partial",
+      "example_vocalization_status": "full",
       "word_audio_status": "ready",
       "word_audio_duration_ms": 2040.0,
       "word_audio_sha256": "6dc5c6eebd3022c16dcc6cc753d2f99dbc6b58991bf567e987e87ea8bd503661",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2976.0,
-      "example_audio_sha256": "470997edc4ace60d6481db4ddd0db42e01371f05b00ce0ffc9d194d91e2d61cd",
+      "example_audio_duration_ms": 4656,
+      "example_audio_sha256": "79e29ff0a4f8e2c2e5d73b3023ae74626d8d0c226a7a0e7f262892a379bf94a1",
       "word_audio": "audio/words/w2420.mp3",
       "example_audio": "audio/examples/w2420-example.mp3"
     },
@@ -112736,8 +112736,8 @@
       "collocations": [
         "جص"
       ],
-      "example_ar": "ي plaster الجدران.",
-      "example_zh": "泥工。",
+      "example_ar": "يَطْلِي العاملُ الجدرانَ بالجصّ.",
+      "example_zh": "工人用灰泥涂抹墙面。",
       "level": "C2",
       "scene": "建筑",
       "note": "原书阿语为图片，按中文词目补标准语；建筑术语按行业常用译法",
@@ -112753,15 +112753,15 @@
       },
       "dictionary_id": "zh-ar-classified",
       "ar_plain": "عامل الجص",
-      "example_ar_plain": "ي plaster الجدران.",
+      "example_ar_plain": "يطلي العامل الجدران بالجص.",
       "vocalization_status": "partial",
-      "example_vocalization_status": "partial",
+      "example_vocalization_status": "full",
       "word_audio_status": "ready",
       "word_audio_duration_ms": 2160.0,
       "word_audio_sha256": "4028da9db9e15d660bfc4eeb2a73957fcb82bdcc11bc1034972022edb6f52efa",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2712.0,
-      "example_audio_sha256": "1e003d6631ecdccb41d26f3523314e31927168fdcc22f46cfc5ec5db74ca9176",
+      "example_audio_duration_ms": 3048,
+      "example_audio_sha256": "b9cbeb47fe56ef4a1fc2baccf2b182ed4ee863b8b11d565d4141a4ab1a727060",
       "word_audio": "audio/words/w2618.mp3",
       "example_audio": "audio/examples/w2618-example.mp3"
     },
@@ -142222,7 +142222,7 @@
     },
     {
       "id": "w3304",
-      "ar": "طباعة كولوtype",
+      "ar": "طباعة الكولوتايب",
       "translit": "tiba'a kolotype",
       "root": "ك-و-ل-و-ت-ي-ب",
       "pos": "名词短语",
@@ -142234,8 +142234,8 @@
       "collocations": [
         "طباعة"
       ],
-      "example_ar": "طباعة فوتوغرافية.",
-      "example_zh": "珂罗版。",
+      "example_ar": "تُستخدم طباعة الكولوتايب في إنتاج الصور الفوتوغرافية.",
+      "example_zh": "珂罗版印刷用于制作摄影图像。",
       "level": "C2",
       "scene": "电子/印刷/自行车",
       "note": "原书阿语为图片，按中文词目补标准语；印刷、电子、自行车术语按行业常用译法",
@@ -142250,16 +142250,16 @@
         "grade": null
       },
       "dictionary_id": "zh-ar-classified",
-      "ar_plain": "طباعة كولوtype",
-      "example_ar_plain": "طباعة فوتوغرافية.",
+      "ar_plain": "طباعة الكولوتايب",
+      "example_ar_plain": "تستخدم طباعة الكولوتايب في إنتاج الصور الفوتوغرافية.",
       "vocalization_status": "partial",
-      "example_vocalization_status": "partial",
+      "example_vocalization_status": "full",
       "word_audio_status": "ready",
       "word_audio_duration_ms": 2280.0,
       "word_audio_sha256": "21153274bbc5d09d04e4104c7365c4dc5c526caa4ff075a09b6460d538457d83",
       "example_audio_status": "ready",
-      "example_audio_duration_ms": 2568.0,
-      "example_audio_sha256": "4e3481b66392a908160668c16f68b4830f8fdf402d561f4f6c0a9bbe56c299bb",
+      "example_audio_duration_ms": 5040,
+      "example_audio_sha256": "c7e2845f5bca4ffec28317d4e589281026dc7f220baeebaf9d9ac5250f5a6384",
       "word_audio": "audio/words/w3304.mp3",
       "example_audio": "audio/examples/w3304-example.mp3"
     },
@@ -171935,41 +171935,12 @@
     }
   ],
   "health": {
-    "checked_at": "2026-12-26T00:00:00+02:00",
+    "checked_at": "2026-12-27T09:26:00+02:00",
     "total": 3994,
     "vocalized_words": 336,
-    "vocalized_examples": 1698,
-    "issues": [
-      {
-        "type": "duplicate_ar",
-        "id": [
-          "zh-ar-classified",
-          "الطبقه المستغله"
-        ],
-        "detail": 2
-      },
-      {
-        "type": "latin_in_ar",
-        "id": "w1665",
-        "detail": "حديد على شكل حرف I / قناة حديدية"
-      },
-      {
-        "type": "latin_in_ar",
-        "id": "w1888",
-        "detail": "سيارة هونغqi"
-      },
-      {
-        "type": "latin_in_ar",
-        "id": "w1998",
-        "detail": "سير على شكل حرف V"
-      },
-      {
-        "type": "latin_in_ar",
-        "id": "w3304",
-        "detail": "طباعة كولوtype"
-      }
-    ]
+    "vocalized_examples": 1704,
+    "issues": []
   },
   "updated_at": "2026-12-27T00:55:00+02:00",
-  "app_version": "14.2.3"
+  "app_version": "14.3.2"
 }

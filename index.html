@@ -886,7 +886,13 @@ button:disabled { cursor: default; opacity: .55; }
 .distinction-item.open .distinction-detail { display: block; }
 .distinction-body { padding-top: 10px; font-size: 13px; line-height: 1.65; color: var(--text); }
 .distinction-body b { color: var(--primary); }
-.example-line { margin-top: 7px; padding: 9px 10px; border-radius: 10px; background: var(--soft); direction: rtl; text-align: right; font-size: 13px; line-height: 1.7; }
+.distinction-meta { display: grid; gap: 7px; }
+.distinction-meta p { margin: 0; }
+.distinction-example { margin-top: 9px; padding: 10px 11px; border-inline-start: 3px solid var(--primary); border-radius: 0 10px 10px 0; background: var(--soft); direction: rtl; text-align: right; font-size: 13.5px; line-height: 1.8; }
+.distinction-example small { display: block; margin-top: 5px; color: var(--muted); direction: ltr; text-align: left; font-size: 11.5px; font-weight: 700; }
+.distinction-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+.mini-action { border: 1px solid var(--border); background: var(--surface); color: var(--primary); border-radius: 999px; padding: 6px 10px; font-size: 12px; font-weight: 800; cursor: pointer; }
+.mini-action:hover { background: var(--chip); }
 .root-words { display: flex; flex-wrap: wrap; gap: 7px; }
 .root-chip { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; padding: 6px 10px; font-size: 13px; font-weight: 800; direction: rtl; }
 .root-chip small { color: var(--muted); font-weight: 700; margin-inline-start: 5px; }
@@ -141695,7 +141701,7 @@ const TTS = {
 /* backup.js */
 /* 备份与恢复：导出 词库+进度+对话记录+复习日志+设置；导入前做字段校验。 */
 const Backup = {
-  APP_VERSION: '14.3.1',
+  APP_VERSION: '14.3.2',
   // 可在“偏好设置”里覆盖；默认使用与 index.html 同目录的词库文件。
   UPDATE_ENDPOINT: './lexicon.json',
 
@@ -142173,60 +142179,60 @@ const Business = {
       domain: '报价',
       title: '报价、单价、总价与优惠',
       rows: [
-        { ar: 'عرض السعر', en: 'price offer / quotation', zh: '报价单、报价行为；偏正式商务文件。', use: '适合邮件标题、PI 与报价有效期。', example: 'نرسل لكم عرض السعر النهائي خلال 24 ساعة.' },
-        { ar: 'عرض الأسعار', en: 'price list / quotation', zh: '价格表或报价清单；复数概念更常见。', use: '适合多型号、多规格的价格表。', example: 'يرجى مراجعة عرض الأسعار المرفق.' },
-        { ar: 'سعر الوحدة', en: 'unit price', zh: '单价，强调每一件/每一套的价格。', use: '报价表中与数量、折扣、币种并列。', example: 'سعر الوحدة شامل التغليف ولا يشمل الشحن.' },
-        { ar: 'السعر الإجمالي', en: 'total price', zh: '总价，通常是数量乘单价后的金额。', use: '不要与“总金额”的合同口径混用。', example: 'السعر الإجمالي للطلب هو 12,500 دولار.' },
-        { ar: 'خصم', en: 'discount', zh: '折扣、减让；可指数量折扣或谈判让利。', use: '明确折扣比例、适用数量和有效期。', example: 'يمكننا منح خصم 5% عند تجاوز الكمية المذكورة.' },
-        { ar: 'تخفيض', en: 'reduction / price cut', zh: '降价、下调；更强调价格被压低的结果。', use: '谈判中避免把“申请降价”写成无条件要求。', example: 'نأمل في تخفيض إضافي بسبب حجم الطلب.' }
+        { ar: 'عرض السعر', en: 'price offer / quotation', zh: '报价单、报价行为；偏正式商务文件。', use: '适合邮件标题、PI 与报价有效期。', example: 'نرسل لكم عرض السعر النهائي خلال 24 ساعة.', exampleZh: '我们将在 24 小时内发送最终报价。' },
+        { ar: 'عرض الأسعار', en: 'price list / quotation', zh: '价格表或报价清单；复数概念更常见。', use: '适合多型号、多规格的价格表。', example: 'يرجى مراجعة عرض الأسعار المرفق.', exampleZh: '请查收附件中的价格表。' },
+        { ar: 'سعر الوحدة', en: 'unit price', zh: '单价，强调每一件/每一套的价格。', use: '报价表中与数量、折扣、币种并列。', example: 'سعر الوحدة شامل التغليف ولا يشمل الشحن.', exampleZh: '单价含包装，不含运费。' },
+        { ar: 'السعر الإجمالي', en: 'total price', zh: '总价，通常是数量乘单价后的金额。', use: '不要与“总金额”的合同口径混用。', example: 'السعر الإجمالي للطلب هو 12,500 دولار.', exampleZh: '订单总价为 12,500 美元。' },
+        { ar: 'خصم', en: 'discount', zh: '折扣、减让；可指数量折扣或谈判让利。', use: '明确折扣比例、适用数量和有效期。', example: 'يمكننا منح خصم 5% عند تجاوز الكمية المذكورة.', exampleZh: '达到指定数量后，我们可给予 5% 折扣。' },
+        { ar: 'تخفيض', en: 'reduction / price cut', zh: '降价、下调；更强调价格被压低的结果。', use: '谈判中避免把“申请降价”写成无条件要求。', example: 'نأمل في تخفيض إضافي بسبب حجم الطلب.', exampleZh: '由于订单量较大，希望再降价。' }
       ]
     },
     {
       domain: '付款',
       title: '付款方式、定金、尾款与账期',
       rows: [
-        { ar: 'دفعة مقدمة', en: 'advance payment / deposit', zh: '预付款、定金；是否可退取决于合同条款。', use: 'PI 中应写清比例、到账时间和订单生效条件。', example: 'يبدأ الإنتاج بعد استلام دفعة مقدمة بنسبة 30%.' },
-        { ar: 'الدفعة الأخيرة', en: 'final payment / balance', zh: '尾款、最后一笔款；常指发货前或见单支付。', use: '与“尾款到账后放单”的风控条款配合。', example: 'يُدفع المبلغ المتبقي قبل إصدار وثائق الشحن.' },
-        { ar: 'اعتماد مستندي', en: 'letter of credit / L/C', zh: '信用证；强调银行信用和单据相符。', use: '必须核对交单期、有效期、装期和软条款。', example: 'نقبل الاعتماد المستندي القابل للإلغاء؟ لا، نفضل اعتمادًا غير قابل للإلغاء.' },
-        { ar: 'تحويل برقي', en: 'telegraphic transfer / T/T', zh: '电汇；外贸最常见的付款方式之一。', use: '写清费用承担、到账银行和水单确认。', example: 'يتم التحويل البرقي بالدولار الأمريكي إلى الحساب المرفق.' },
-        { ar: 'آجل', en: 'credit period / deferred payment', zh: '账期、延期付款；风险高于即期付款。', use: '必须明确天数、起算日、逾期利息和担保。', example: 'نطلب سداد المبلغ خلال 30 يومًا من تاريخ الفاتورة.' },
-        { ar: 'مستحق', en: 'due / payable', zh: '到期应付；可用于发票、汇票和账期。', use: '“مستحق الدفع”比单纯“يجب الدفع”更书面。', example: 'المبلغ المستحق قبل الشحن هو 70% من قيمة الطلب.' }
+        { ar: 'دفعة مقدمة', en: 'advance payment / deposit', zh: '预付款、定金；是否可退取决于合同条款。', use: 'PI 中应写清比例、到账时间和订单生效条件。', example: 'يبدأ الإنتاج بعد استلام دفعة مقدمة بنسبة 30%.', exampleZh: '收到 30% 预付款后开始生产。' },
+        { ar: 'الدفعة الأخيرة', en: 'final payment / balance', zh: '尾款、最后一笔款；常指发货前或见单支付。', use: '与“尾款到账后放单”的风控条款配合。', example: 'يُدفع المبلغ المتبقي قبل إصدار وثائق الشحن.', exampleZh: '尾款在签发装运单据前支付。' },
+        { ar: 'اعتماد مستندي', en: 'letter of credit / L/C', zh: '信用证；强调银行信用和单据相符。', use: '必须核对交单期、有效期、装期和软条款。', example: 'نقبل الاعتماد المستندي القابل للإلغاء؟ لا، نفضل اعتمادًا غير قابل للإلغاء.', exampleZh: '我们接受可撤销信用证吗？不，我们更倾向不可撤销信用证。' },
+        { ar: 'تحويل برقي', en: 'telegraphic transfer / T/T', zh: '电汇；外贸最常见的付款方式之一。', use: '写清费用承担、到账银行和水单确认。', example: 'يتم التحويل البرقي بالدولار الأمريكي إلى الحساب المرفق.', exampleZh: '电汇以美元支付至所附账户。' },
+        { ar: 'آجل', en: 'credit period / deferred payment', zh: '账期、延期付款；风险高于即期付款。', use: '必须明确天数、起算日、逾期利息和担保。', example: 'نطلب سداد المبلغ خلال 30 يومًا من تاريخ الفاتورة.', exampleZh: '请自发票日期起 30 天内付款。' },
+        { ar: 'مستحق', en: 'due / payable', zh: '到期应付；可用于发票、汇票和账期。', use: '“مستحق الدفع”比单纯“يجب الدفع”更书面。', example: 'المبلغ المستحق قبل الشحن هو 70% من قيمة الطلب.', exampleZh: '发货前应付金额为订单金额的 70%。' }
       ]
     },
     {
       domain: '交期',
       title: '交期、生产周期、发货与延期',
       rows: [
-        { ar: 'مدة التسليم', en: 'delivery time', zh: '交货期；可能指工厂交货、港交或到港，需写清贸易术语。', use: '不要只写“30 天”，要写起算点和交货地点。', example: 'مدة التسليم 35 يومًا بعد استلام الدفعة المقدمة وتأكيد العينات.' },
-        { ar: 'مهلة الإنتاج', en: 'lead time / production period', zh: '生产周期；从订单确认到可出货的时间。', use: '适合解释排产、备料、检验和包装所需时间。', example: 'مهلة الإنتاج تشمل التجميع والفحص النهائي والتغليف.' },
-        { ar: 'موعد الشحن', en: 'shipment date', zh: '装运日期、船期；不等于客户收到货的日期。', use: '与“预计到港日”分开写，避免承诺错误。', example: 'من المتوقع أن يكون موعد الشحن في نهاية الأسبوع القادم.' },
-        { ar: 'تأخير التسليم', en: 'delivery delay', zh: '交货延误；中性描述事实。', use: '通知客户时应同时给原因、影响和新计划。', example: 'نأسف لتأخير التسليم بسبب تأخر وصول المواد الخام.' },
-        { ar: 'تأجيل', en: 'postponement / deferral', zh: '推迟、延期；可指双方协商后的调整。', use: '若为客户原因，应保留书面确认和费用责任。', example: 'نرجو تأجيل موعد الشحن حتى استلام تأكيد التغليف النهائي.' },
-        { ar: 'مستعجل', en: 'urgent / expedited', zh: '紧急、加急；常伴随额外成本和排产风险。', use: '回复时应说明是否可插单、费用和新交期。', example: 'يمكننا محاولة التسليم المستعجل، لكن ذلك يتطلب تأكيد التكلفة الإضافية.' }
+        { ar: 'مدة التسليم', en: 'delivery time', zh: '交货期；可能指工厂交货、港交或到港，需写清贸易术语。', use: '不要只写“30 天”，要写起算点和交货地点。', example: 'مدة التسليم 35 يومًا بعد استلام الدفعة المقدمة وتأكيد العينات.', exampleZh: '收到预付款并确认样品后 35 天交货。' },
+        { ar: 'مهلة الإنتاج', en: 'lead time / production period', zh: '生产周期；从订单确认到可出货的时间。', use: '适合解释排产、备料、检验和包装所需时间。', example: 'مهلة الإنتاج تشمل التجميع والفحص النهائي والتغليف.', exampleZh: '生产周期包括组装、终检和包装。' },
+        { ar: 'موعد الشحن', en: 'shipment date', zh: '装运日期、船期；不等于客户收到货的日期。', use: '与“预计到港日”分开写，避免承诺错误。', example: 'من المتوقع أن يكون موعد الشحن في نهاية الأسبوع القادم.', exampleZh: '预计装运日期为下周末。' },
+        { ar: 'تأخير التسليم', en: 'delivery delay', zh: '交货延误；中性描述事实。', use: '通知客户时应同时给原因、影响和新计划。', example: 'نأسف لتأخير التسليم بسبب تأخر وصول المواد الخام.', exampleZh: '因原材料到货延迟，我们对交货延误表示歉意。' },
+        { ar: 'تأجيل', en: 'postponement / deferral', zh: '推迟、延期；可指双方协商后的调整。', use: '若为客户原因，应保留书面确认和费用责任。', example: 'نرجو تأجيل موعد الشحن حتى استلام تأكيد التغليف النهائي.', exampleZh: '请将装运日期推迟至收到最终包装确认。' },
+        { ar: 'مستعجل', en: 'urgent / expedited', zh: '紧急、加急；常伴随额外成本和排产风险。', use: '回复时应说明是否可插单、费用和新交期。', example: 'يمكننا محاولة التسليم المستعجل، لكن ذلك يتطلب تأكيد التكلفة الإضافية.', exampleZh: '我们可以尝试加急交货，但需确认额外费用。' }
       ]
     },
     {
       domain: '索赔',
       title: '质量异议、索赔、补偿与责任限制',
       rows: [
-        { ar: 'مطالبة', en: 'claim', zh: '索赔、主张权利；可指质量、短装、延误等正式要求。', use: '索赔函应写明订单号、批次、证据、金额和期限。', example: 'يرجى تقديم المطالبة خلال 15 يومًا من استلام البضاعة.' },
-        { ar: 'شكوى', en: 'complaint', zh: '投诉；语气更偏客户不满，不一定构成法律索赔。', use: '先区分“投诉”与“正式索赔”，避免过早承认责任。', example: 'تلقينا شكوى بخصوص اثنتين من العينات، وسنراجعها بالصور والفيديو.' },
-        { ar: 'تعويض', en: 'compensation', zh: '赔偿、补偿；通常对应实际损失或约定责任。', use: '必须核对合同责任上限、免责事项和举证要求。', example: 'أي تعويض يجب أن يكون مدعومًا بفواتير وأدلة واضحة.' },
-        { ar: 'إرجاع', en: 'return', zh: '退货；可能涉及运费、检验、重新包装和残值。', use: '先确认是退货、换货、补货还是折价处理。', example: 'لا يمكن قبول الإرجاع قبل فحص المنتجات وتحديد سبب العيب.' },
-        { ar: 'استبدال', en: 'replacement', zh: '换货、替换；强调以合格产品替换问题产品。', use: '写清替换数量、运费承担、交期和旧品处理。', example: 'سنرسل وحدات بديلة بعد تأكيد العدد وسبب العيب.' },
-        { ar: 'مسؤولية', en: 'liability', zh: '责任；合同中常与“责任上限”“间接损失”一起出现。', use: '谈判时重点看是否排除间接损失、利润损失和第三方索赔。', example: 'تقتصر المسؤولية على قيمة البضاعة المعيبة ما لم ينص العقد على خلاف ذلك.' }
+        { ar: 'مطالبة', en: 'claim', zh: '索赔、主张权利；可指质量、短装、延误等正式要求。', use: '索赔函应写明订单号、批次、证据、金额和期限。', example: 'يرجى تقديم المطالبة خلال 15 يومًا من استلام البضاعة.', exampleZh: '请在收到货物后 15 天内提出索赔。' },
+        { ar: 'شكوى', en: 'complaint', zh: '投诉；语气更偏客户不满，不一定构成法律索赔。', use: '先区分“投诉”与“正式索赔”，避免过早承认责任。', example: 'تلقينا شكوى بخصوص اثنتين من العينات، وسنراجعها بالصور والفيديو.', exampleZh: '我们收到关于两件样品的投诉，将结合照片和视频核查。' },
+        { ar: 'تعويض', en: 'compensation', zh: '赔偿、补偿；通常对应实际损失或约定责任。', use: '必须核对合同责任上限、免责事项和举证要求。', example: 'أي تعويض يجب أن يكون مدعومًا بفواتير وأدلة واضحة.', exampleZh: '任何赔偿均应有发票和清晰证据支持。' },
+        { ar: 'إرجاع', en: 'return', zh: '退货；可能涉及运费、检验、重新包装和残值。', use: '先确认是退货、换货、补货还是折价处理。', example: 'لا يمكن قبول الإرجاع قبل فحص المنتجات وتحديد سبب العيب.', exampleZh: '在检查产品并确定缺陷原因前，无法接受退货。' },
+        { ar: 'استبدال', en: 'replacement', zh: '换货、替换；强调以合格产品替换问题产品。', use: '写清替换数量、运费承担、交期和旧品处理。', example: 'سنرسل وحدات بديلة بعد تأكيد العدد وسبب العيب.', exampleZh: '确认数量和缺陷原因后，我们将发送替换产品。' },
+        { ar: 'مسؤولية', en: 'liability', zh: '责任；合同中常与“责任上限”“间接损失”一起出现。', use: '谈判时重点看是否排除间接损失、利润损失和第三方索赔。', example: 'تقتصر المسؤولية على قيمة البضاعة المعيبة ما لم ينص العقد على خلاف ذلك.', exampleZh: '除合同另有规定外，责任以缺陷货物价值为限。' }
       ]
     },
     {
       domain: '物流',
       title: '装运、清关、运费、提单与仓储',
       rows: [
-        { ar: 'شحن', en: 'shipping / shipment', zh: '装运、运输；可作动作或货物批次。', use: '区分“已发货”“已装船”“已到港”，不要混用。', example: 'تم تسليم الشحنة إلى وكيل الشحن وسيتم إصدار بوليصة الشحن قريبًا.' },
-        { ar: 'بوليصة الشحن', en: 'bill of lading / B/L', zh: '提单；物权凭证和运输合同证明。', use: '核对收货人、通知方、唛头、件数、重量和运费条款。', example: 'يرجى مراجعة بوليصة الشحن قبل إصدار النسخة الأصلية.' },
-        { ar: 'تخليص جمركي', en: 'customs clearance', zh: '清关；涉及进口许可、关税、检验和单证。', use: '不要承诺“包清关”，除非明确包含当地税费和责任。', example: 'يتحمل المشتري رسوم التخليص الجمركي والضرائب المحلية وفق شروط التسليم.' },
-        { ar: 'رسوم الشحن', en: 'freight charges', zh: '运费；可分预付、到付、空运、海运和附加费。', use: '报价中写清贸易术语，避免目的港费用争议。', example: 'رسوم الشحن مدفوعة مسبقًا، بينما تُدفع رسوم الميناء في الوجهة.' },
-        { ar: 'تخزين', en: 'storage / warehousing', zh: '仓储；可能产生滞港、堆存和仓租费用。', use: '客户延迟提货时，应明确免费期和逾期费用。', example: 'تبدأ رسوم التخزين بعد انتهاء فترة التخزين المجانية.' },
-        { ar: 'تسليم', en: 'delivery', zh: '交付；在贸易术语中可能指货物风险转移点。', use: 'FOB、CIF、DDP 等术语决定风险、运费和清关责任。', example: 'يتم التسليم وفق شرط FOB، وتنتقل المخاطر عند تحميل البضاعة على السفينة.' }
+        { ar: 'شحن', en: 'shipping / shipment', zh: '装运、运输；可作动作或货物批次。', use: '区分“已发货”“已装船”“已到港”，不要混用。', example: 'تم تسليم الشحنة إلى وكيل الشحن وسيتم إصدار بوليصة الشحن قريبًا.', exampleZh: '货物已交付货代，提单即将签发。' },
+        { ar: 'بوليصة الشحن', en: 'bill of lading / B/L', zh: '提单；物权凭证和运输合同证明。', use: '核对收货人、通知方、唛头、件数、重量和运费条款。', example: 'يرجى مراجعة بوليصة الشحن قبل إصدار النسخة الأصلية.', exampleZh: '签发正本提单前请核对提单。' },
+        { ar: 'تخليص جمركي', en: 'customs clearance', zh: '清关；涉及进口许可、关税、检验和单证。', use: '不要承诺“包清关”，除非明确包含当地税费和责任。', example: 'يتحمل المشتري رسوم التخليص الجمركي والضرائب المحلية وفق شروط التسليم.', exampleZh: '根据交货条件，买方承担清关费用和当地税费。' },
+        { ar: 'رسوم الشحن', en: 'freight charges', zh: '运费；可分预付、到付、空运、海运和附加费。', use: '报价中写清贸易术语，避免目的港费用争议。', example: 'رسوم الشحن مدفوعة مسبقًا، بينما تُدفع رسوم الميناء في الوجهة.', exampleZh: '运费已预付，目的港费用在目的地支付。' },
+        { ar: 'تخزين', en: 'storage / warehousing', zh: '仓储；可能产生滞港、堆存和仓租费用。', use: '客户延迟提货时，应明确免费期和逾期费用。', example: 'تبدأ رسوم التخزين بعد انتهاء فترة التخزين المجانية.', exampleZh: '免费仓储期结束后开始计收仓储费。' },
+        { ar: 'تسليم', en: 'delivery', zh: '交付；在贸易术语中可能指货物风险转移点。', use: 'FOB、CIF、DDP 等术语决定风险、运费和清关责任。', example: 'يتم التسليم وفق شرط FOB، وتنتقل المخاطر عند تحميل البضاعة على السفينة.', exampleZh: '按 FOB 条件交付，货物装上船时风险转移。' }
       ]
     }
   ],
@@ -142406,7 +142412,19 @@ const Business = {
     document.getElementById('distinction-domain').addEventListener('change', () => this.renderDistinctions());
     document.getElementById('root-search').addEventListener('input', () => this.renderRoots());
     document.getElementById('root-domain').addEventListener('change', () => this.renderRoots());
-    document.getElementById('distinction-list').addEventListener('click', (event) => {
+    document.getElementById('distinction-list').addEventListener('click', async (event) => {
+      const speakBtn = event.target.closest('[data-speak-text]');
+      if (speakBtn) {
+        event.stopPropagation();
+        await this.speakText(speakBtn.dataset.speakText, speakBtn.dataset.speakKind);
+        return;
+      }
+      const copyBtn = event.target.closest('[data-copy-text]');
+      if (copyBtn) {
+        event.stopPropagation();
+        await this.copyText(copyBtn.dataset.copyText);
+        return;
+      }
       const trigger = event.target.closest('.distinction-trigger');
       if (!trigger) return;
       const item = trigger.closest('.distinction-item');
@@ -142436,6 +142454,46 @@ const Business = {
 
   norm(text) {
     return App.normalizeText(text);
+  },
+
+  async speakText(text, kind) {
+    const rate = Settings.get().ttsRate || 0.9;
+    const audioUrl = kind === 'distinction-example'
+      ? `audio/distinctions/${this.normalizeAudioKey(text)}-example.mp3`
+      : `audio/distinctions/${this.normalizeAudioKey(text)}.mp3`;
+    const exists = await TTS.audioExists(audioUrl);
+    if (!exists) {
+      App.toast('该辨析音频尚未生成，当前不使用在线翻译或系统语音');
+      return;
+    }
+    await TTS.playUrl(audioUrl, rate);
+  },
+
+  normalizeAudioKey(text) {
+    return String(text || '').trim().toLowerCase()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+      .replace(/[^\p{L}\p{N}]+/gu, '-')
+      .replace(/^-+|-+$/g, '').slice(0, 80) || 'distinction';
+  },
+
+  async copyText(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      App.toast('已复制阿语例句');
+    } catch (e) {
+      App.toast('复制失败，请长按文本手动复制');
+    }
   },
 
   renderDistinctions() {
@@ -142468,9 +142526,16 @@ const Business = {
               </button>
               <div class="distinction-detail" id="distinction-detail-${group.domain}-${index}">
                 <div class="distinction-body">
-                  <b>区别：</b>${App.esc(row.zh)}<br>
-                  <b>用法：</b>${App.esc(row.use)}
-                  <div class="example-line">${App.esc(row.example)}</div>
+                  <div class="distinction-meta">
+                    <p><b>区别：</b>${App.esc(row.zh)}</p>
+                    <p><b>用法：</b>${App.esc(row.use)}</p>
+                  </div>
+                  <div class="distinction-example" dir="rtl">${App.esc(row.example)}<small>${App.esc(row.exampleZh || '')}</small></div>
+                  <div class="distinction-actions">
+                    <button class="mini-action" type="button" data-speak-text="${App.esc(row.ar)}" data-speak-kind="distinction-word">朗读词</button>
+                    <button class="mini-action" type="button" data-speak-text="${App.esc(row.example)}" data-speak-kind="distinction-example">朗读例句</button>
+                    <button class="mini-action" type="button" data-copy-text="${App.esc(row.example)}">复制例句</button>
+                  </div>
                 </div>
               </div>
             </div>`).join('')}
