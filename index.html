@@ -143597,13 +143597,15 @@ const Dictionaries = {
   /* 加密词典：按原书行式结构渲染详情（不套用通用模板字段） */
   openWordBook(w) {
     const esc = App.esc;
+    const DIG = '٠١٢٣٤٥٦٧٨٩';
+    const arnum = (k) => String(k).split('').map((d) => DIG[+d] || d).join('');
     const senses = (w.senses || []).map((s, i) => {
       const rows = (s.rows || []).map((r) => {
         if (r.k === 'num') return `<div class="bk-subnum">${esc(r.t)}</div>`;
         if (r.k === 'ex') return `<div class="bk-row bk-ex"><span class="bk-ar">${esc(r.ar)}</span><span class="bk-zh"><i>例</i>${esc(r.zh)}</span></div>`;
         return `<div class="bk-row bk-pair"><span class="bk-ar">${esc(r.ar)}</span><span class="bk-zh">${esc(r.zh)}</span></div>`;
       }).join('');
-      return `<div class="bk-sense"><div class="bk-num">${esc(s.n || (i + 1))}</div><div class="bk-rows">${rows}</div></div>`;
+      return `<div class="bk-sense"><div class="bk-num">${esc(s.n || ('(' + arnum(i + 1) + ')'))}</div><div class="bk-rows">${rows}</div></div>`;
     }).join('');
     const ders = (w.derived || []).filter(Boolean);
     const folded = ders.length > 3;
