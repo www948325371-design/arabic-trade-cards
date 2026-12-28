@@ -1211,6 +1211,12 @@ button:disabled { cursor: default; opacity: .55; }
 .crypt-letters button.loaded{border-color:rgba(15,107,102,.5)}
 .crypt-letters button.active{background:var(--primary,#0f6b66);color:#fff;border-color:transparent}
 
+/* 书版词条列表行：词头单独一行靠右，释义居中截两行 */
+.dict-row.book { display: block; }
+.dict-row.book .dr-ar { font-size: 22px; font-weight: 700; text-align: right; line-height: 1.9; margin-bottom: 4px; }
+.dict-row.book .dr-zh { text-align: center; color: var(--muted); font-size: 14px; line-height: 1.55;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
 </style>
 </head>
 <body>
@@ -144752,7 +144758,7 @@ const CryptDict = {
     slice.forEach((w) => {
       const row = document.createElement('button');
       row.type = 'button';
-      row.className = 'dict-row';
+      row.className = 'dict-row book';
       row.innerHTML = `
         <div class="dr-ar">${App.esc(w.ar)}</div>
         ${(w.__stub || w.dictionary_id === this.id) ? '' : `<span class="dr-status">${App.esc(w.status || '新词')}</span>`}
