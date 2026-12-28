@@ -9,7 +9,7 @@
  "kdf": {
   "name": "PBKDF2-SHA256",
   "iterations": 300000,
-  "salt": "1mr+Ad5CfdEifnVhOetUIA=="
+  "salt": "bRNTluRQBxeF/2GmHGyAWg=="
  },
  "cipher": "AES-256-GCM",
  "canary": {
@@ -23,12 +23,12 @@
    "count": 9057,
    "index": {
     "file": "dict/arzh/ix/s01.enc",
-    "bytes": 1288954
+    "bytes": 1288952
    },
    "files": [
     {
      "file": "dict/arzh/s01-1.enc",
-     "bytes": 2538906,
+     "bytes": 2538838,
      "count": 2007
     },
     {
@@ -38,17 +38,17 @@
     },
     {
      "file": "dict/arzh/s01-3.enc",
-     "bytes": 2576332,
+     "bytes": 2576258,
      "count": 1952
     },
     {
      "file": "dict/arzh/s01-4.enc",
-     "bytes": 2521476,
+     "bytes": 2521509,
      "count": 2104
     },
     {
      "file": "dict/arzh/s01-5.enc",
-     "bytes": 1023429,
+     "bytes": 1023358,
      "count": 887
     }
    ]
@@ -63,7 +63,7 @@
    "files": [
     {
      "file": "dict/arzh/s02-1.enc",
-     "bytes": 2505982,
+     "bytes": 2505949,
      "count": 2103
     },
     {
@@ -78,12 +78,12 @@
    "count": 5018,
    "index": {
     "file": "dict/arzh/ix/s03.enc",
-    "bytes": 634590
+    "bytes": 634589
    },
    "files": [
     {
      "file": "dict/arzh/s03-1.enc",
-     "bytes": 2483924,
+     "bytes": 2483886,
      "count": 2223
     },
     {
@@ -143,7 +143,7 @@
     },
     {
      "file": "dict/arzh/s06-2.enc",
-     "bytes": 309937,
+     "bytes": 309904,
      "count": 266
     }
    ]
@@ -168,12 +168,12 @@
    "count": 1593,
    "index": {
     "file": "dict/arzh/ix/s08.enc",
-    "bytes": 193959
+    "bytes": 193957
    },
    "files": [
     {
      "file": "dict/arzh/s08-1.enc",
-     "bytes": 1831380,
+     "bytes": 1831207,
      "count": 1593
     }
    ]
@@ -183,12 +183,12 @@
    "count": 382,
    "index": {
     "file": "dict/arzh/ix/s09.enc",
-    "bytes": 56616
+    "bytes": 56620
    },
    "files": [
     {
      "file": "dict/arzh/s09-1.enc",
-     "bytes": 493292,
+     "bytes": 493226,
      "count": 382
     }
    ]
@@ -198,12 +198,12 @@
    "count": 1948,
    "index": {
     "file": "dict/arzh/ix/s10.enc",
-    "bytes": 265080
+    "bytes": 265078
    },
    "files": [
     {
      "file": "dict/arzh/s10-1.enc",
-     "bytes": 2412894,
+     "bytes": 2412812,
      "count": 1948
     }
    ]
@@ -228,18 +228,18 @@
    "count": 2311,
    "index": {
     "file": "dict/arzh/ix/s12.enc",
-    "bytes": 322476
+    "bytes": 322478
    },
    "files": [
     {
      "file": "dict/arzh/s12-1.enc",
-     "bytes": 2535869,
-     "count": 2032
+     "bytes": 2537387,
+     "count": 2033
     },
     {
      "file": "dict/arzh/s12-2.enc",
-     "bytes": 338121,
-     "count": 279
+     "bytes": 336724,
+     "count": 278
     }
    ]
   },
@@ -268,7 +268,7 @@
    "files": [
     {
      "file": "dict/arzh/s14-1.enc",
-     "bytes": 1486864,
+     "bytes": 1486827,
      "count": 1185
     }
    ]
@@ -293,12 +293,12 @@
    "count": 1017,
    "index": {
     "file": "dict/arzh/ix/s16.enc",
-    "bytes": 140600
+    "bytes": 140603
    },
    "files": [
     {
      "file": "dict/arzh/s16-1.enc",
-     "bytes": 1401453,
+     "bytes": 1401433,
      "count": 1017
     }
    ]
@@ -328,7 +328,7 @@
    "files": [
     {
      "file": "dict/arzh/s18-1.enc",
-     "bytes": 2669062,
+     "bytes": 2668951,
      "count": 1823
     },
     {
@@ -348,7 +348,7 @@
    "files": [
     {
      "file": "dict/arzh/s19-1.enc",
-     "bytes": 1226936,
+     "bytes": 1226899,
      "count": 1018
     }
    ]
@@ -358,12 +358,12 @@
    "count": 1571,
    "index": {
     "file": "dict/arzh/ix/s20.enc",
-    "bytes": 205947
+    "bytes": 205956
    },
    "files": [
     {
      "file": "dict/arzh/s20-1.enc",
-     "bytes": 1829248,
+     "bytes": 1829218,
      "count": 1571
     }
    ]
@@ -373,17 +373,17 @@
    "count": 2383,
    "index": {
     "file": "dict/arzh/ix/s21.enc",
-    "bytes": 331166
+    "bytes": 331162
    },
    "files": [
     {
      "file": "dict/arzh/s21-1.enc",
-     "bytes": 2544706,
+     "bytes": 2544805,
      "count": 1966
     },
     {
      "file": "dict/arzh/s21-2.enc",
-     "bytes": 471436,
+     "bytes": 471434,
      "count": 417
     }
    ]
@@ -423,7 +423,7 @@
    "count": 8240,
    "index": {
     "file": "dict/arzh/ix/s24.enc",
-    "bytes": 995645
+    "bytes": 995646
    },
    "files": [
     {
@@ -438,12 +438,12 @@
     },
     {
      "file": "dict/arzh/s24-3.enc",
-     "bytes": 2469947,
+     "bytes": 2470115,
      "count": 2291
     },
     {
      "file": "dict/arzh/s24-4.enc",
-     "bytes": 1440813,
+     "bytes": 1440772,
      "count": 1379
     }
    ]
@@ -453,12 +453,12 @@
    "count": 2509,
    "index": {
     "file": "dict/arzh/ix/s25.enc",
-    "bytes": 341835
+    "bytes": 341840
    },
    "files": [
     {
      "file": "dict/arzh/s25-1.enc",
-     "bytes": 2513752,
+     "bytes": 2513721,
      "count": 1995
     },
     {
@@ -488,12 +488,12 @@
    "count": 1363,
    "index": {
     "file": "dict/arzh/ix/s27.enc",
-    "bytes": 189875
+    "bytes": 189874
    },
    "files": [
     {
      "file": "dict/arzh/s27-1.enc",
-     "bytes": 1645276,
+     "bytes": 1645168,
      "count": 1363
     }
    ]
