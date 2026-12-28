@@ -1,4 +1,4 @@
-const CACHE = 'arabic-trade-cards-v86';
+const CACHE = 'arabic-trade-cards-v87';
 const CORE = [
   './index.html',
   './lexicon.json',
@@ -43,6 +43,12 @@ self.addEventListener('fetch', (event) => {
         })
         .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
     );
+    return;
+  }
+
+  // 加密词典分片（dict/）不入 Cache Storage：全量约 76MB，且解密后才可读，缓存无意义
+  if (url.pathname.includes('/dict/')) {
+    event.respondWith(fetch(req, { cache: 'no-store' }));
     return;
   }
 
