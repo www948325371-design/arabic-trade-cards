@@ -144741,8 +144741,9 @@ const CryptDict = {
     let slice = [];
     if (L) {
       if (!this.cache[L.l] && !this._ixLoading[L.l]) {
-        App.toast(`正在解密 ${L.l} 组索引…`);
+        const slow = setTimeout(() => App.toast(`正在解密 ${L.l} 组…`), 900);
         try { await this.indexOf(L); } catch (err) { App.toast('索引读取失败，请联网后重试'); }
+        clearTimeout(slow);
       }
       slice = await this.pageOf(L, start, size);
     }
