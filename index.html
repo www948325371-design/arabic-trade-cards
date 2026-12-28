@@ -144755,7 +144755,7 @@ const CryptDict = {
       row.className = 'dict-row';
       row.innerHTML = `
         <div class="dr-ar">${App.esc(w.ar)}</div>
-        ${w.__stub ? '' : `<span class="dr-status">${App.esc(w.status || '新词')}</span>`}
+        ${(w.__stub || w.dictionary_id === this.id) ? '' : `<span class="dr-status">${App.esc(w.status || '新词')}</span>`}
         <div class="dr-zh">${App.esc(w.meaning_zh)}</div>`;
       row.addEventListener('click', () => this.openRow(D, w, L));
       listEl.appendChild(row);
